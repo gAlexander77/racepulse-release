@@ -85,7 +85,7 @@ RacePulse supports Assetto Corsa EVO too. EVO has its own shared memory, separat
 ## Why RacePulse for Assetto Corsa
 
 - **Free** — No subscription, no paid features
-- **Single executable** — One 20MB file, no installer needed
+- **Single executable** — One 21MB file, no installer needed
 - **VR overlays** — Your widgets in your headset through SteamVR (experimental). See the [VR Guide](/vr/)
 - **No plugin setup** — No launcher apps, no scripts, no dashboards to import
 - **Lightweight** — Minimal resource usage, won't impact your FPS

@@ -63,7 +63,7 @@ ogImage: "assets/application-preview.jpg"
       "name": "Does RacePulse require an installer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. RacePulse is a single portable executable (about 20MB). Download RacePulse.exe, run it, and you're ready. No installation, no dependencies, no runtime to install."
+        "text": "No. RacePulse is a single portable executable (about 21MB). Download RacePulse.exe, run it, and you're ready. No installation, no dependencies, no runtime to install."
       }
     },
     {
@@ -134,7 +134,7 @@ Yes. RacePulse is completely free — no subscription, no trial period, no premi
 
 ### Does RacePulse require an installer?
 
-No. RacePulse is a single portable executable, about 20MB. Download `RacePulse.exe`, run it, and you're ready. No installation wizard and no runtimes to install. To remove it, see the [Uninstall Guide](/uninstall/).
+No. RacePulse is a single portable executable, about 21MB. Download `RacePulse.exe`, run it, and you're ready. No installation wizard and no runtimes to install. To remove it, see the [Uninstall Guide](/uninstall/).
 
 ### What operating system does RacePulse run on?
 
