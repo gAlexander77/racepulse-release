@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#0B0B0B">
   <script>document.documentElement.classList.add('js');</script>
 
-  {{- $title := cond .IsHome "RacePulse — Free Sim Racing Overlays for iRacing, Assetto Corsa, LMU & F1" (printf "%s — RacePulse" .Title) -}}
+  {{- $title := cond .IsHome "RacePulse — Free Sim Racing Telemetry Overlays for iRacing, Assetto Corsa, LMU & F1" (printf "%s — RacePulse" .Title) -}}
   {{- $descRaw := .Params.description | default .Params.subtitle | default .Site.Params.description -}}
   {{- $desc := $descRaw | plainify | htmlUnescape | strings.TrimSpace -}}
   {{- $url := .Permalink -}}
