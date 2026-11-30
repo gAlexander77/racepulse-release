@@ -105,6 +105,8 @@ RacePulse also updates itself: it checks for new versions when it starts and off
 | **F1 25**                      | UDP           | Enable UDP telemetry in game settings and set the port to 22025, 22024, 22023, or 20777 (format 2025)   |
 | **F1 24**                      | UDP           | Enable UDP telemetry in game settings and set the port to 22025, 22024, 22023, or 20777 (format 2024)   |
 
+Per-game guides: [iRacing](https://racepulse.racing/iracing-overlay/) · [ACC](https://racepulse.racing/acc-overlay/) · [Assetto Corsa](https://racepulse.racing/assetto-corsa-overlay/) · [Assetto Corsa EVO](https://racepulse.racing/assetto-corsa-evo-overlay/) · [Le Mans Ultimate](https://racepulse.racing/lmu-overlay/) · [F1 25](https://racepulse.racing/f1-25-overlay/) · [F1 24](https://racepulse.racing/f1-24-overlay/)
+
 RacePulse automatically detects which game is running and begins capturing telemetry. If F1 doesn't connect, another app may be using that port: pick another of these ports in the game.
 
 Relative, Standings, and Flat Track Map work in iRacing, Le Mans Ultimate, and F1. Delta works in iRacing, Le Mans Ultimate, ACC, and Assetto Corsa EVO. Every other widget works in all seven games.
