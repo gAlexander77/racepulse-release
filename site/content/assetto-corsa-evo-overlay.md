@@ -91,7 +91,7 @@ RacePulse only reads the buffers the game creates; it never creates or changes t
 ## Why RacePulse for Assetto Corsa EVO
 
 - **Free** — No subscription, no paid features
-- **Single executable** — One 20MB file, no installer needed
+- **Single executable** — One 21MB file, no installer needed
 - **No mods** — Nothing to install inside EVO, no in-game apps, no dashboards to import
 - **Lightweight** — Minimal resource usage, won't impact your FPS
 - **Multi-sim** — Same overlay app works across iRacing, ACC, Assetto Corsa, Le Mans Ultimate, F1 25, and F1 24

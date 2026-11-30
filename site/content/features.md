@@ -128,7 +128,7 @@ Show your widgets inside your VR headset in iRacing, ACC, Assetto Corsa, and Le 
 ## Quality of Life
 
 - Single executable — no installer, no dependencies
-- Compact distribution (~20MB)
+- Compact distribution (~21MB)
 - Easy to remove: delete the file, and the [Uninstall Guide](/uninstall/) covers your settings
 - Widgets open as windows of RacePulse itself, with no separate helper programs
 - Widget positions, sizes, and settings persist across sessions

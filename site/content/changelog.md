@@ -5,6 +5,22 @@ description: "Track RacePulse release history, feature additions, fixes, and tel
 ogImage: "assets/application-preview.jpg"
 ---
 
+## v0.4.6 <span class="changelog-date">2026-11-30</span>
+
+RacePulse 0.4.6 lets you put your own wheel picture in Inputs Telemetry, and moves RacePulse to the newest version of the framework its windows are built on.
+
+### New
+
+- **Your own wheel picture in Inputs Telemetry:** on the widget's Customize page, click **Choose picture…** under Show Steering Wheel to use your own picture in place of RacePulse's wheel. It turns with your wheel, in the preview and on your screen.
+  - **Pictures:** PNG, JPG, WebP, or SVG, up to 5 MB. A square picture with a clear background works best.
+  - **Wheel Image Size** sets how large it's drawn, from 50 to 125, where 100 matches RacePulse's wheel.
+  - **Your picture stays:** RacePulse keeps its own copy, so it's still there after you move or delete the original.
+  - **Use RacePulse's wheel** goes back to the built-in wheel.
+
+### Improved
+
+- **Under the hood:** RacePulse's windows now run on the newest stable version of their framework, which brings a number of fixes for Windows.
+
 ## v0.4.5 <span class="changelog-date">2026-11-25</span>
 
 RacePulse 0.4.5 adds Assetto Corsa EVO and the Flag Panel, an LED flag box for your screen, and fixes two confusing connection errors.
