@@ -1,7 +1,7 @@
 ---
 title: "Free Assetto Corsa EVO Overlay"
 subtitle: "Lightweight telemetry overlay for Assetto Corsa EVO with automatic shared memory detection, customizable widgets, and zero configuration."
-description: "Free Assetto Corsa EVO telemetry overlay with real-time speed, RPM, inputs, lap times, delta, fuel, G-force, lap log, and LED flag panel widgets. No plugins, no mods — just download and drive."
+description: "Free Assetto Corsa EVO telemetry overlay, no plugins or mods: speed, RPM, inputs, lap times, delta, fuel, G-force, lap log, and an LED flag panel."
 ogImage: "assets/assetto-corsa-evo-overlay-preview.jpg"
 videoUploadDate: "2026-11-25"
 ---

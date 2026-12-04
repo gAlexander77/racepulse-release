@@ -2,7 +2,7 @@
 title: "Features"
 seoTitle: "Sim Racing Overlay Widgets & Features"
 subtitle: "15 overlay widgets, per-widget customization, widget layouts, multi-game support, and session recording (coming soon) for iRacing, Assetto Corsa Competizione, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, F1 25, and F1 24."
-description: "Explore RacePulse features: 15 overlay widgets, including an LED Flag Panel, per-widget customization, and unified telemetry support for iRacing, Assetto Corsa Competizione, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, F1 25, and F1 24."
+description: "RacePulse features: 15 free sim racing overlay widgets, including Relative, Standings, Inputs Telemetry, Fuel, Delta, Lap Log, and an LED Flag Panel."
 ogImage: "assets/widget-customization-preview.jpg"
 ---
 
