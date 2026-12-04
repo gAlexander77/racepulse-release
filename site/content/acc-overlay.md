@@ -1,5 +1,6 @@
 ---
 title: "Free ACC Overlay"
+seoTitle: "Free ACC Overlay: Assetto Corsa Competizione Telemetry"
 subtitle: "Lightweight telemetry overlay for Assetto Corsa Competizione with automatic shared memory detection, 12 customizable widgets, and zero configuration."
 description: "Free ACC telemetry overlay with real-time speed, RPM, inputs, lap times, delta, fuel, G-force, and lap log widgets for Assetto Corsa Competizione. No plugins needed."
 ogImage: "assets/application-preview.jpg"

@@ -1,5 +1,6 @@
 ---
 title: "Free Assetto Corsa Overlay"
+seoTitle: "Free Assetto Corsa Telemetry Overlay with Pedal Inputs"
 subtitle: "Lightweight telemetry overlay for Assetto Corsa with automatic shared memory detection, customizable widgets, and zero configuration."
 description: "Free Assetto Corsa telemetry overlay with real-time speed, RPM, inputs, lap times, fuel, and G-force widgets. No plugins, no launcher setup — just download and drive."
 ogImage: "assets/application-preview.jpg"

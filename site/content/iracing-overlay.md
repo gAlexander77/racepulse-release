@@ -1,5 +1,6 @@
 ---
 title: "Free iRacing Overlay"
+seoTitle: "Free iRacing Overlay: Relative, Standings & Telemetry"
 subtitle: "Lightweight telemetry overlay for iRacing with automatic shared memory detection, 15 customizable widgets, and zero configuration."
 description: "Free iRacing telemetry overlay with real-time speed, RPM, inputs, lap times, delta, fuel, G-force, relative, standings, and track map widgets. No plugins, no configuration — just download and race."
 ogImage: "assets/iracing-overlay-preview.jpg"
