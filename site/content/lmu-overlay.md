@@ -1,7 +1,7 @@
 ---
 title: "Free Le Mans Ultimate Overlay"
 seoTitle: "Free LMU Overlay: Le Mans Ultimate Telemetry & Standings"
-subtitle: "Lightweight telemetry overlay for Le Mans Ultimate with automatic shared memory detection, 15 customizable widgets, and zero configuration."
+subtitle: "Lightweight telemetry overlay for Le Mans Ultimate with automatic shared memory detection, 15 customizable widgets, and one setting to turn on in the game."
 description: "Free Le Mans Ultimate telemetry overlay with real-time speed, RPM, inputs, lap times, delta, fuel, G-force, standings, and track map widgets for LMU. No plugins to install."
 ogImage: "assets/lmu-overlay-preview.jpg"
 ---
