@@ -85,6 +85,10 @@ ACC exposes telemetry through three Windows shared memory buffers:
 
 RacePulse reads these buffers directly using Windows API calls. The connection is read-only and adds minimal overhead. Each widget runs as a separate transparent window that floats over ACC, passing through mouse clicks so they never interfere with the game.
 
+## Racing in Assetto Corsa or Assetto Corsa EVO?
+
+RacePulse supports the original Assetto Corsa and Assetto Corsa EVO too, each with its own setup and widgets. See the [Assetto Corsa overlay page](/assetto-corsa-overlay/) or the [Assetto Corsa EVO overlay page](/assetto-corsa-evo-overlay/).
+
 ## Why RacePulse for ACC
 
 - **Free** — No subscription, no premium tier, no feature locks

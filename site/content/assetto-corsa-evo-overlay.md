@@ -88,6 +88,10 @@ Assetto Corsa EVO exposes telemetry through three Windows shared memory buffers 
 
 RacePulse only reads the buffers the game creates; it never creates or changes them. Each widget is a separate transparent, always-on-top, click-through window. There is no performance impact on the game beyond standard shared memory reads.
 
+## Racing in Assetto Corsa or ACC?
+
+RacePulse supports the original Assetto Corsa and Assetto Corsa Competizione too, each with its own setup and widgets. See the [Assetto Corsa overlay page](/assetto-corsa-overlay/) or the [ACC overlay page](/acc-overlay/).
+
 ## Why RacePulse for Assetto Corsa EVO
 
 - **Free** — No subscription, no paid features

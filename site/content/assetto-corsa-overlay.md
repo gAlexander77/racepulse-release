@@ -83,6 +83,10 @@ RacePulse reads these buffers directly. Each widget is a separate transparent, a
 
 RacePulse supports Assetto Corsa EVO too. EVO has its own shared memory, separate from the original game's, and RacePulse reads it from game version 0.6. See the [Assetto Corsa EVO overlay page](/assetto-corsa-evo-overlay/) for its setup and widgets.
 
+## Racing in Assetto Corsa Competizione?
+
+RacePulse supports Assetto Corsa Competizione too. See the [ACC overlay page](/acc-overlay/) for its setup and widgets.
+
 ## Why RacePulse for Assetto Corsa
 
 - **Free** — No subscription, no paid features
