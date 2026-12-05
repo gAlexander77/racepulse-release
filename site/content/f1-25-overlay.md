@@ -2,12 +2,20 @@
 title: "Free F1 25 Overlay"
 subtitle: "Lightweight telemetry overlay for F1 25 with automatic UDP detection, 14 customizable widgets, and simple one-time setup."
 description: "Free F1 25 telemetry overlay with real-time speed, RPM, inputs, lap times, relative, fuel, G-force, and track map widgets. Enable UDP telemetry and go."
-ogImage: "assets/application-preview.jpg"
+ogImage: "assets/f1-25-overlay-preview.jpg"
+videoUploadDate: "2026-12-04"
 ---
 
 ## Free Telemetry Overlay for F1 25
 
 RacePulse is a free telemetry overlay for EA Sports F1 25. It listens for F1 25's UDP telemetry broadcast to display real-time speed, RPM, inputs, lap times, standings, fuel, and more as transparent overlay widgets floating over your game.
+
+<div style="margin: 2rem 0; overflow: hidden; border: 1px solid #232323;">
+  <video playsinline autoplay muted loop preload="metadata" poster="/assets/f1-25-overlay-preview.jpg" style="width: 100%; display: block;" aria-label="The RacePulse Inputs Telemetry widget showing throttle, brake, gear, speed, and steering as an overlay in F1 25, driving a Red Bull RB22 at the Circuit of the Americas">
+    <source src="/assets/f1-25-overlay-preview.mp4" type="video/mp4">
+    <img src="/assets/f1-25-overlay-preview.gif" alt="The RacePulse Inputs Telemetry widget showing throttle, brake, gear, speed, and steering as an overlay in F1 25, driving a Red Bull RB22 at the Circuit of the Americas" style="width: 100%; display: block; margin: 0; border: 0;">
+  </video>
+</div>
 
 Setup takes less than a minute: enable UDP telemetry in F1 25's settings, launch RacePulse, and your overlays appear automatically. No additional software, no web dashboards, no JSON configuration.
 
