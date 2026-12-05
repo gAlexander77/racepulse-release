@@ -3,12 +3,20 @@ title: "Free Assetto Corsa Overlay"
 seoTitle: "Free Assetto Corsa Telemetry Overlay with Pedal Inputs"
 subtitle: "Lightweight telemetry overlay for Assetto Corsa with automatic shared memory detection, customizable widgets, and zero configuration."
 description: "Free Assetto Corsa telemetry overlay with real-time speed, RPM, inputs, lap times, fuel, and G-force widgets. No plugins, no launcher setup — just download and drive."
-ogImage: "assets/application-preview.jpg"
+ogImage: "assets/assetto-corsa-overlay-preview.jpg"
+videoUploadDate: "2026-12-04"
 ---
 
 ## Free Telemetry Overlay for Assetto Corsa
 
 RacePulse is a free telemetry overlay for Assetto Corsa. It connects directly to AC's shared memory buffers to display real-time speed, RPM, inputs, lap times, fuel, and more as transparent overlay widgets floating over the game.
+
+<div style="margin: 2rem 0; overflow: hidden; border: 1px solid #232323;">
+  <video playsinline autoplay muted loop preload="metadata" poster="/assets/assetto-corsa-overlay-preview.jpg" style="width: 100%; display: block;" aria-label="The RacePulse Inputs Telemetry widget showing throttle, brake, gear, speed, and steering as an overlay in Assetto Corsa, driving a Honda S2000 at Laguna Seca">
+    <source src="/assets/assetto-corsa-overlay-preview.mp4" type="video/mp4">
+    <img src="/assets/assetto-corsa-overlay-preview.gif" alt="The RacePulse Inputs Telemetry widget showing throttle, brake, gear, speed, and steering as an overlay in Assetto Corsa, driving a Honda S2000 at Laguna Seca" style="width: 100%; display: block; margin: 0; border: 0;">
+  </video>
+</div>
 
 No launcher plugins, no dashboards to import, no in-game apps. RacePulse reads AC's shared memory natively — the same interface that AC exposes for any external tool. Download, launch, and drive.
 
