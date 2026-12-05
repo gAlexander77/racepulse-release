@@ -6,7 +6,7 @@ enableGitInfo = true
 disableKinds = ["taxonomy", "term"]
 
 [params]
-  description = "Real-time sim racing telemetry overlays for iRacing, Assetto Corsa Competizione, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, F1 25, and F1 24"
+  description = "Free real-time sim racing telemetry overlays for Windows. Works with iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, F1 25, and F1 24."
   # og:image must be a small static image — social scrapers reject the multi-MB GIFs
   # (X/Twitter caps cards at 5 MB), so point at the .jpg stills, not the .gif previews.
   ogImage = "assets/application-preview.jpg"

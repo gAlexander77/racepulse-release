@@ -1,5 +1,6 @@
 ---
 title: "Free Assetto Corsa Overlay"
+seoTitle: "Free Assetto Corsa Telemetry Overlay with Pedal Inputs"
 subtitle: "Lightweight telemetry overlay for Assetto Corsa with automatic shared memory detection, customizable widgets, and zero configuration."
 description: "Free Assetto Corsa telemetry overlay with real-time speed, RPM, inputs, lap times, fuel, and G-force widgets. No plugins, no launcher setup — just download and drive."
 ogImage: "assets/application-preview.jpg"
@@ -81,6 +82,10 @@ RacePulse reads these buffers directly. Each widget is a separate transparent, a
 ## Racing in Assetto Corsa EVO?
 
 RacePulse supports Assetto Corsa EVO too. EVO has its own shared memory, separate from the original game's, and RacePulse reads it from game version 0.6. See the [Assetto Corsa EVO overlay page](/assetto-corsa-evo-overlay/) for its setup and widgets.
+
+## Racing in Assetto Corsa Competizione?
+
+RacePulse supports Assetto Corsa Competizione too. See the [ACC overlay page](/acc-overlay/) for its setup and widgets.
 
 ## Why RacePulse for Assetto Corsa
 

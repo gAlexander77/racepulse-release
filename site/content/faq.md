@@ -154,6 +154,12 @@ In `%USERPROFILE%\.racepulse`. It holds your widgets' places, sizes, and setting
 
 RacePulse has no installer, so there's no uninstaller either. If you used VR widgets, turn off **Show widgets in VR** first. Then close RacePulse and delete `RacePulse.exe`. Your settings stay in `%USERPROFILE%\.racepulse` until you delete that folder too. The [Uninstall Guide](/uninstall/) lists every folder RacePulse uses and has a PowerShell command that removes them.
 
+### Is RacePulse allowed in online races and leagues?
+
+RacePulse gets its data from the telemetry each game makes available to other programs: shared memory in iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, and Le Mans Ultimate, and UDP telemetry in F1 25 and F1 24. It reads that data and never changes it.
+
+Rules on overlays and third-party tools vary between games, series, and organizers, and they can change. Don't use RacePulse where overlays or telemetry tools are prohibited, and if you're unsure, check with the organizer first. The [Terms of Use](/terms/) have the details.
+
 ---
 
 ## Supported Games

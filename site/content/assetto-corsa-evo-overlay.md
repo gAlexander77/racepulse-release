@@ -1,7 +1,7 @@
 ---
 title: "Free Assetto Corsa EVO Overlay"
 subtitle: "Lightweight telemetry overlay for Assetto Corsa EVO with automatic shared memory detection, customizable widgets, and zero configuration."
-description: "Free Assetto Corsa EVO telemetry overlay with real-time speed, RPM, inputs, lap times, delta, fuel, G-force, lap log, and LED flag panel widgets. No plugins, no mods — just download and drive."
+description: "Free Assetto Corsa EVO telemetry overlay, no plugins or mods: speed, RPM, inputs, lap times, delta, fuel, G-force, lap log, and an LED flag panel."
 ogImage: "assets/assetto-corsa-evo-overlay-preview.jpg"
 videoUploadDate: "2026-11-25"
 ---
@@ -87,6 +87,10 @@ Assetto Corsa EVO exposes telemetry through three Windows shared memory buffers 
 - **Static** — track, session type, and track length
 
 RacePulse only reads the buffers the game creates; it never creates or changes them. Each widget is a separate transparent, always-on-top, click-through window. There is no performance impact on the game beyond standard shared memory reads.
+
+## Racing in Assetto Corsa or ACC?
+
+RacePulse supports the original Assetto Corsa and Assetto Corsa Competizione too, each with its own setup and widgets. See the [Assetto Corsa overlay page](/assetto-corsa-overlay/) or the [ACC overlay page](/acc-overlay/).
 
 ## Why RacePulse for Assetto Corsa EVO
 

@@ -1,13 +1,22 @@
 ---
 title: "Free ACC Overlay"
+seoTitle: "Free ACC Overlay: Assetto Corsa Competizione Telemetry"
 subtitle: "Lightweight telemetry overlay for Assetto Corsa Competizione with automatic shared memory detection, 12 customizable widgets, and zero configuration."
 description: "Free ACC telemetry overlay with real-time speed, RPM, inputs, lap times, delta, fuel, G-force, and lap log widgets for Assetto Corsa Competizione. No plugins needed."
-ogImage: "assets/application-preview.jpg"
+ogImage: "assets/acc-overlay-preview.jpg"
+videoUploadDate: "2026-12-04"
 ---
 
 ## Free Telemetry Overlay for Assetto Corsa Competizione
 
 RacePulse is a free, standalone telemetry overlay for Assetto Corsa Competizione. It reads telemetry directly from ACC's shared memory buffers — the same interface the game uses to expose physics, graphics, and session data. No plugins, no dashboards to import, no configuration. Download and race.
+
+<div style="margin: 2rem 0; overflow: hidden; border: 1px solid #232323;">
+  <video playsinline autoplay muted loop preload="metadata" poster="/assets/acc-overlay-preview.jpg" style="width: 100%; display: block;" aria-label="The RacePulse Inputs Telemetry widget showing throttle, brake, gear, speed, and steering as an overlay in Assetto Corsa Competizione at Spa-Francorchamps">
+    <source src="/assets/acc-overlay-preview.mp4" type="video/mp4">
+    <img src="/assets/acc-overlay-preview.gif" alt="The RacePulse Inputs Telemetry widget showing throttle, brake, gear, speed, and steering as an overlay in Assetto Corsa Competizione at Spa-Francorchamps" style="width: 100%; display: block; margin: 0; border: 0;">
+  </video>
+</div>
 
 Unlike overlay tools that require importing dashboard layouts or installing additional software, RacePulse works immediately. ACC exposes three shared memory buffers (Physics, Graphics, and Static) while you're in a session, and RacePulse reads them directly at up to 60Hz.
 
@@ -83,6 +92,10 @@ ACC exposes telemetry through three Windows shared memory buffers:
 - **Static** (once on connect) — car model, track name, max RPM, pit window
 
 RacePulse reads these buffers directly using Windows API calls. The connection is read-only and adds minimal overhead. Each widget runs as a separate transparent window that floats over ACC, passing through mouse clicks so they never interfere with the game.
+
+## Racing in Assetto Corsa or Assetto Corsa EVO?
+
+RacePulse supports the original Assetto Corsa and Assetto Corsa EVO too, each with its own setup and widgets. See the [Assetto Corsa overlay page](/assetto-corsa-overlay/) or the [Assetto Corsa EVO overlay page](/assetto-corsa-evo-overlay/).
 
 ## Why RacePulse for ACC
 
