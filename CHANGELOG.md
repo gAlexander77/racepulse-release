@@ -2,6 +2,18 @@
 
 All notable changes to RacePulse releases are documented here.
 
+## [v0.4.7] — 2026-12-07
+
+RacePulse 0.4.7 tells you when another app is taking F1's telemetry, and fixes VR widgets that could stop showing in the headset.
+
+### Improved
+
+- **F1 25 and F1 24:** when another app on your PC is taking the game's telemetry, RacePulse now tells you in the header, instead of looking as if the game isn't running. Close that app, or switch the game's UDP port to the free one RacePulse suggests, and it connects by itself.
+
+### Fixed
+
+- In VR, the headset could stop showing your widgets with "Couldn't capture the widgets for the headset (capture error 0x80070057)" and not recover. RacePulse now brings the widget back by itself.
+
 ## [v0.4.6] — 2026-11-30
 
 RacePulse 0.4.6 lets you put your own wheel picture in Inputs Telemetry, and moves RacePulse to the newest version of the framework its windows are built on.
