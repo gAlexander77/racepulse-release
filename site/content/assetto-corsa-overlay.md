@@ -47,16 +47,16 @@ Assetto Corsa supports 12 of the 16 RacePulse widgets:
 
 ### Advanced Widgets
 
-- **Telemetry Core** — All-in-one display with rev lights, gear, and readouts you choose, such as speed, RPM, position, track temperature, and lap count. AC doesn't send elapsed session time, so that reading shows a dash.
-- **Inputs Telemetry** — Live scrolling graph of throttle and brake inputs with pedal bars, a steering wheel, gear, and speed
-- **Track Map** — The circuit's shape with its turns numbered, the turn you're coming to under it, and your car on it (Assetto Corsa doesn't send the other cars)
-- **Lap Log** — Every lap you drive with its delta and sectors, under your best lap, with the track's readable name
-- **Flag Panel** — An LED flag box that lights with Assetto Corsa's flag: green, yellow, blue, white, black, the meatball, and checkered. Run a second one with Flag Panel II.
+- **[Telemetry Core](/widgets/telemetry-core/)** — All-in-one display with rev lights, gear, and readouts you choose, such as speed, RPM, position, track temperature, and lap count. AC doesn't send elapsed session time, so that reading shows a dash.
+- **[Inputs Telemetry](/widgets/inputs-telemetry/)** — Live scrolling graph of throttle and brake inputs with pedal bars, a steering wheel, gear, and speed
+- **[Track Map](/widgets/track-map/)** — The circuit's shape with its turns numbered, the turn you're coming to under it, and your car on it (Assetto Corsa doesn't send the other cars)
+- **[Lap Log](/widgets/lap-log/)** — Every lap you drive with its delta and sectors, under your best lap, with the track's readable name
+- **[Flag Panel](/widgets/flag-panel/)** — An LED flag box that lights with Assetto Corsa's flag: green, yellow, blue, white, black, the meatball, and checkered. Run a second one with Flag Panel II.
 
 ### Not Available
 
 - **Delta** — AC does not send a live delta to your best lap, so the Delta widget isn't offered. The Lap Log still compares each finished lap with your best.
-- **Flat Track Map** — Not supported for AC (requires competitor data in a compatible format)
+- **[Flat Track Map](/widgets/flat-track-map/)** — Not supported for AC (requires competitor data in a compatible format)
 - **Relative** and **Standings** — Not supported for AC, for the same reason. If one is open when you connect AC, it hides with a notice and comes back when you switch to a supported sim.
 
 ## AC-Specific Data

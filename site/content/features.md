@@ -63,29 +63,43 @@ Fuel left and laps left, with fuel use averaged over your recent laps (pit and r
 
 ## Advanced Widgets
 
+Each of these has its own page with pictures, and all 16 widgets are on [Widgets](/widgets/).
+
 ### Telemetry Core
 
 All-in-one display combining animated rev lights, a large gear, two readouts beside it, and an info row of four slots. Each readout and slot is your choice of 19 readings, such as speed, RPM, position, lap, time left, delta, fuel, temperatures, brake bias, and ERS. Supports metric and imperial units. Optional delta bar, pedal bars, fuel bar, flags, and ABS light.
+
+More about [Telemetry Core](/widgets/telemetry-core/), with pictures.
 
 ### Inputs Telemetry
 
 Live scrolling graph of throttle and brake inputs (and optionally clutch) with color-coded traces, combined with real-time pedal bars, gear, speed, and a steering wheel that turns with yours. The brake line can change color while ABS is working (iRacing, ACC, and Assetto Corsa EVO).
 
+More about the [Inputs Telemetry overlay](/widgets/inputs-telemetry/), with pictures.
+
 ### Flat Track Map
 
 Every car on one line of the lap, across the screen or down its edge, in one lane or a lane per class. Markers can be dots or tags with each car's position, class position, number, or initials. Optional sector lines, yellow flag zones, a pit lane row, lapped-car marks, and a warning when a faster class closes on you. Supports iRacing, LMU, and F1.
+
+More about the [Flat Track Map overlay](/widgets/flat-track-map/), with pictures.
 
 ### Track Map
 
 The circuit's shape with its turns numbered, the turn you're coming to under it, and every car on it. More than 500 layouts are built in; on a track RacePulse doesn't know, it draws the map from a lap you saved in Sessions, without turn numbers. Track line and outline width and color, text size, car marker size, and your marker's color; car markers with position, class position, number, or initials; leader and lapped-car marks, yellow flags (LMU and F1), and sector lines (iRacing, LMU, and F1). At Background Opacity 0 the map floats with no frame. Works in every supported game; the other cars show in iRacing, LMU, and F1.
 
+More about the [Track Map overlay](/widgets/track-map/), with pictures.
+
 ### Relative
 
 Nearby drivers sorted by track proximity with live gap times, class colors, car numbers, country flags, and pit/out lap indicators. In iRacing it also shows iRating, safety rating, license class, and who's talking on the radio; projected iRating change is in beta. An optional header shows strength of field or the session. Supports iRacing, LMU, and F1.
 
+More about the [Relative overlay](/widgets/relative/), with pictures.
+
 ### Standings
 
 The whole field by class in six layouts: Classic Multiclass, Timing Tower, Class Columns, Battle View, Analyst, and Practice and Qualifying. Each column can follow the layout or be shown or hidden. Purple marks a class's fastest lap and green a personal best. Fill Window lists more drivers when the window has room. Supports iRacing, LMU, and F1.
+
+More about the [Standings overlay](/widgets/standings/), with a picture of each layout.
 
 In Relative and Standings, country flags come from each driver's profile flair in iRacing, their nationality in F1, and their nationality on Le Mans Ultimate online servers. LMU single-player sessions have no flags.
 
@@ -93,9 +107,13 @@ In Relative and Standings, country flags come from each driver's profile flair i
 
 Every lap under a banner of the session best and your best, with its delta to your best, the session best, the previous lap, or the average of your last five. IN and OUT pit tags, and optional sectors, fuel used, track and air temperature, top speed, and position. A live row shows the lap you're driving. Works in every supported game.
 
+More about the [Lap Log overlay](/widgets/lap-log/), with pictures.
+
 ### Flag Panel
 
 An LED flag box that lights with the flag the sim is showing you, like a hardware flag box on your rig. Yellow and red flash, blue flashes slower, the checkered flag is a checkerboard, and the safety car, virtual safety car, and full course yellow show as SC, VSC, and FCY. When two flags are out, the more urgent one shows. Choose an 8 × 8, 16 × 8, or 16 × 16 grid, round or square LEDs, glow, brightness, and how fast it flashes, or Steady for no flashing at all. Green shows for 3 seconds by default, and by default the panel hides while no flag is out. Turn on **Flag Panel II** for a second panel with its own place and settings, for example one on each side of the screen. Works in every supported game; the Customize page previews every flag and shows which sims send it.
+
+More about the [Flag Panel](/widgets/flag-panel/), with a picture of every flag.
 
 ## Widget Support by Game
 

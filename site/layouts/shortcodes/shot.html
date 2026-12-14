@@ -1,0 +1,11 @@
+{{- /* A widget's picture, cut out to the widget alone: {{< shot "relative" "alt text" "optional caption" >}}.
+       The pictures are drawn 2.5 times the widget's size (scripts/widget-shots.mjs in the app's
+       source), so the width set here shows the widget at its real size. */ -}}
+{{- $name := .Get 0 -}}
+{{- $img := imageConfig (printf "static/assets/widgets/%s.webp" $name) -}}
+<figure class="shot">
+  <img src="{{ printf "assets/widgets/%s.webp" $name | absURL }}" alt="{{ .Get 1 }}" width="{{ $img.Width }}" height="{{ $img.Height }}" style="width: {{ math.Round (div (float $img.Width) 2.5) }}px" loading="lazy" decoding="async">
+  {{- with .Get 2 }}
+  <figcaption>{{ . }}</figcaption>
+  {{- end }}
+</figure>

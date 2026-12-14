@@ -1,5 +1,7 @@
 {{ define "main" }}
 {{ $hasToc := gt (len .Fragments.Identifiers) 1 }}
+{{- /* A page in a section (Widgets) names the section between Home and itself. */}}
+{{ $section := and .Parent (not .Parent.IsHome) }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -11,9 +13,17 @@
       "name": {{ .Site.Title | jsonify | safeJS }},
       "item": "{{ .Site.BaseURL }}"
     },
+    {{- if $section }}
     {
       "@type": "ListItem",
       "position": 2,
+      "name": {{ .Parent.Title | jsonify | safeJS }},
+      "item": "{{ .Parent.Permalink }}"
+    },
+    {{- end }}
+    {
+      "@type": "ListItem",
+      "position": {{ cond $section 3 2 }},
       "name": {{ .Title | jsonify | safeJS }},
       "item": "{{ .Permalink }}"
     }
@@ -49,6 +59,10 @@
       <span class="crumb">
         <a class="home" href="{{ .Site.BaseURL }}">{{ .Site.Title }}</a>
         <span class="sep" aria-hidden="true">/</span>
+        {{- if $section }}
+        <a class="home" href="{{ .Parent.Permalink }}">{{ .Parent.Title }}</a>
+        <span class="sep" aria-hidden="true">/</span>
+        {{- end }}
         <span class="here">{{ .Title }}</span>
       </span>
     </div>
