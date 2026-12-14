@@ -42,7 +42,7 @@
   <div class="wscreen" role="img" aria-label="{{ .Params.screenAlt }}">
     {{- range .Params.screen }}
     <img src="{{ printf "assets/widgets/%s.webp" .image | absURL }}" alt="" loading="lazy" decoding="async"
-         style="left: {{ div (mul (float .x) 100) 1920 | printf "%.3f" }}%; top: {{ div (mul (float .y) 100) 1080 | printf "%.3f" }}%; width: {{ div (mul (float .w) 100) 1920 | printf "%.3f" }}%">
+         style="left: {{ div (mul (float .left) 100) 1920 | printf "%.3f" }}%; top: {{ div (mul (float .top) 100) 1080 | printf "%.3f" }}%; width: {{ div (mul (float .width) 100) 1920 | printf "%.3f" }}%">
     {{- end }}
   </div>
   <p class="wscreen-note">{{ .Params.screenNote }}</p>

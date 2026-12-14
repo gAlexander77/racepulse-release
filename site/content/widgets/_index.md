@@ -8,23 +8,23 @@ screenAlt: "All 16 RacePulse widgets arranged on one screen: Standings, Relative
 screenNote: "Every widget at its default size on a 1920 × 1080 screen. You choose which are on and where they sit."
 # Where each widget sits on the 1920 × 1080 screen at the top of the page: its left, top, and width in pixels.
 screen:
-  - { image: "standings", x: 24, y: 24, w: 654 }
-  - { image: "relative", x: 1376, y: 388, w: 520 }
-  - { image: "lap-log", x: 24, y: 687, w: 438 }
-  - { image: "flat-track-map", x: 702, y: 24, w: 638 }
-  - { image: "flag-panel-yellow", x: 726, y: 84, w: 148 }
-  - { image: "flag-panel-2", x: 1192, y: 84, w: 148 }
-  - { image: "delta", x: 944, y: 90, w: 152 }
-  - { image: "track-map", x: 1556, y: 24, w: 340 }
-  - { image: "lap-times", x: 1762, y: 642, w: 134 }
-  - { image: "fuel", x: 1728, y: 729, w: 168 }
-  - { image: "telemetry-core", x: 780, y: 744, w: 358 }
-  - { image: "inputs-telemetry", x: 600, y: 907, w: 718 }
-  - { image: "speed", x: 1344, y: 922, w: 131 }
-  - { image: "rpm", x: 1344, y: 998, w: 172 }
-  - { image: "gear", x: 1540, y: 964, w: 60 }
-  - { image: "inputs", x: 1614, y: 916, w: 110 }
-  - { image: "g-force", x: 1736, y: 899, w: 160 }
+  - { image: "standings", left: 24, top: 24, width: 654 }
+  - { image: "relative", left: 1376, top: 388, width: 520 }
+  - { image: "lap-log", left: 24, top: 687, width: 438 }
+  - { image: "flat-track-map", left: 702, top: 24, width: 638 }
+  - { image: "flag-panel-yellow", left: 726, top: 84, width: 148 }
+  - { image: "flag-panel-2", left: 1192, top: 84, width: 148 }
+  - { image: "delta", left: 944, top: 90, width: 152 }
+  - { image: "track-map", left: 1556, top: 24, width: 340 }
+  - { image: "lap-times", left: 1762, top: 642, width: 134 }
+  - { image: "fuel", left: 1728, top: 729, width: 168 }
+  - { image: "telemetry-core", left: 780, top: 744, width: 358 }
+  - { image: "inputs-telemetry", left: 600, top: 907, width: 718 }
+  - { image: "speed", left: 1344, top: 922, width: 131 }
+  - { image: "rpm", left: 1344, top: 998, width: 172 }
+  - { image: "gear", left: 1540, top: 964, width: 60 }
+  - { image: "inputs", left: 1614, top: 916, width: 110 }
+  - { image: "g-force", left: 1736, top: 899, width: 160 }
 basic:
   - { name: "Speed", image: "speed", anchor: "speed", alt: "RacePulse Speed widget showing 234 KPH", desc: "Live speed in KPH or MPH, as a number or a small pill." }
   - { name: "Gear", image: "gear", anchor: "gear", alt: "RacePulse Gear widget showing sixth gear", desc: "A large gear number, with its own colors for neutral and reverse." }
