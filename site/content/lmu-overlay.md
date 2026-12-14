@@ -1,7 +1,7 @@
 ---
 title: "Free Le Mans Ultimate Overlay"
 seoTitle: "Free LMU Overlay: Le Mans Ultimate Telemetry & Standings"
-subtitle: "Lightweight telemetry overlay for Le Mans Ultimate with automatic shared memory detection, 15 customizable widgets, and one setting to turn on in the game."
+subtitle: "Lightweight telemetry overlay for Le Mans Ultimate with automatic shared memory detection, 16 customizable widgets, and one setting to turn on in the game."
 description: "Free Le Mans Ultimate telemetry overlay with real-time speed, RPM, inputs, lap times, delta, fuel, G-force, standings, and track map widgets for LMU. No plugins to install."
 ogImage: "assets/lmu-overlay-preview.jpg"
 ---
@@ -32,7 +32,7 @@ That's the whole setup. RacePulse reads the shared memory interface built into L
 
 ## Available Widgets for Le Mans Ultimate
 
-LMU supports all 15 RacePulse widgets:
+LMU supports all 16 RacePulse widgets:
 
 ### Core Widgets
 
@@ -52,8 +52,9 @@ LMU supports all 15 RacePulse widgets:
 - **Flat Track Map** — Every car on one line of the lap, with class-colored markers, a lane per class if you like, and your position highlighted
 - **Relative** — Nearby drivers sorted by gap on track, with class colors, car numbers, country flags, and pit/out lap indicators. From the pits it follows the best-placed car on track until you head out.
 - **Standings** — The field by class in six layouts, with class headers, gaps, laps, and pit stops
+- **Track Map** — The circuit's shape with its turns numbered, the turn you're coming to under it, and every car on it
 - **Lap Log** — Every lap you drive with its delta and sectors, under the session best and your best
-- **Flag Panel** — An LED flag box that lights with LMU's flag: green, yellow (including a local yellow on your part of the track), blue, checkered, and FCY during a full course yellow. Run a second one with Flag Panel 2.
+- **Flag Panel** — An LED flag box that lights with LMU's flag: green, yellow (including a local yellow on your part of the track), blue, checkered, and FCY during a full course yellow. Run a second one with Flag Panel II.
 
 > **Note:** On LMU online servers, Relative and Standings show each driver's country flag. LMU sends no nationality in single-player sessions, so those show no flags.
 
@@ -92,7 +93,7 @@ Every widget is independently configurable:
 ## Why RacePulse for Le Mans Ultimate
 
 - **Free** — No subscription, no paid tier
-- **Single executable** — 21MB `.exe`, no installer required
+- **Single executable** — 26MB `.exe`, no installer required
 - **VR overlays** — Your widgets in your headset through SteamVR (experimental). See the [VR Guide](/vr/)
 - **One-time setup** — Turn on Enable Plugins in LMU once, then forget about it
 - **Endurance-ready** — Fuel estimation, multi-class standings, and a multi-class track map for long races

@@ -21,9 +21,9 @@ If RacePulse improves your setup, please consider giving this repo a star. It he
 ## Free Features (Current)
 
 - iRacing, Assetto Corsa Competizione, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, F1 25, and F1 24 support with auto-detection
-- 15 overlay widgets
+- 16 overlay widgets
   - Basic: Speed, Gear, RPM, Lap Times, Delta, Inputs, Fuel, and G-Force
-  - Advanced: Telemetry Core, Inputs Telemetry, Flat Track Map, Relative, Standings, Lap Log, and Flag Panel
+  - Advanced: Telemetry Core, Inputs Telemetry, Flat Track Map, Track Map, Relative, Standings, Lap Log, and Flag Panel
 - Flag Panel: an LED flag box that lights with the sim's flag, including SC, VSC, and FCY; run two, one on each side of the screen
 - Per-widget customization on a Customize page with a live preview
 - Widget layouts: save the widgets on screen and switch between setups
@@ -31,7 +31,9 @@ If RacePulse improves your setup, please consider giving this repo a star. It he
 - Widgets hide while no game is sending telemetry (Only show with telemetry, on by default)
 - Country flags in Relative and Standings (iRacing, F1, and Le Mans Ultimate online servers)
 - US or UK English, a Settings window, and a getting-started Help guide
-- Telemetry dashboard for a second screen (experimental)
+- Sessions (experimental): turn on Record sessions to save your laps on your PC, then compare any two and see where the time went, turn by turn. See the [Sessions page](https://racepulse.racing/sessions/)
+- Dashboards for a second screen: Telemetry, Standings, and Relative, in their own windows or in a browser on your network (browser view is experimental)
+- VR widgets in your headset through SteamVR (experimental). See the [VR Guide](https://racepulse.racing/vr/)
 - Single executable download (no installer)
 
 ## Quick Start
@@ -109,16 +111,16 @@ Per-game guides: [iRacing](https://racepulse.racing/iracing-overlay/) · [ACC](h
 
 RacePulse automatically detects which game is running and begins capturing telemetry. If F1 doesn't connect, another app may be using that port: pick another of these ports in the game.
 
-Relative, Standings, and Flat Track Map work in iRacing, Le Mans Ultimate, and F1. Delta works in iRacing, Le Mans Ultimate, ACC, and Assetto Corsa EVO. Every other widget works in all seven games.
+Relative, Standings, and Flat Track Map work in iRacing, Le Mans Ultimate, and F1. Delta works in iRacing, Le Mans Ultimate, ACC, and Assetto Corsa EVO. Every other widget works in all seven games; Track Map shows the other cars in iRacing, Le Mans Ultimate, and F1.
 
 ## Core Features
 
 - Real-time racing telemetry overlays for iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, F1 25, and F1 24
-- Modular widget system (speed, gear, RPM, delta, inputs, fuel, G-force, relative, standings, lap log, flag panel, and more)
+- Modular widget system (speed, gear, RPM, delta, inputs, fuel, G-force, relative, standings, track map, lap log, flag panel, and more)
 - Per-widget customization with persistent settings
 - Widget layouts that remember their widgets, places, sizes, settings, and monitors
 - Arrange and Lock for racing (click-through), with an Overlay menu for Only show with telemetry, Recenter, and Turn all off
-- Session recording to local storage
+- Sessions: your laps saved on your PC once you turn on Record sessions, with lap comparison (experimental)
 - Single executable distribution — no installer required
 
 ## System Requirements

@@ -31,7 +31,7 @@ ogImage: "assets/application-preview.jpg"
       "name": "Does RacePulse support Assetto Corsa EVO?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, from RacePulse 0.4.5. It reads the shared memory built into Assetto Corsa EVO, from game version 0.6, with nothing to install or turn on in the game. Load into a session and RacePulse connects. 12 of the 15 widgets work in EVO, including Delta, Lap Log, Inputs Telemetry, and the Flag Panel. Relative, Standings, and Flat Track Map need other drivers' data that EVO doesn't share."
+        "text": "Yes, from RacePulse 0.4.5. It reads the shared memory built into Assetto Corsa EVO, from game version 0.6, with nothing to install or turn on in the game. Load into a session and RacePulse connects. 13 of the 16 widgets work in EVO, including Delta, Lap Log, Inputs Telemetry, and the Flag Panel. Relative, Standings, and Flat Track Map need other drivers' data that EVO doesn't share."
       }
     },
     {
@@ -55,7 +55,7 @@ ogImage: "assets/application-preview.jpg"
       "name": "How many widgets does RacePulse have?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "RacePulse has 15 overlay widgets: Speed, Gear, RPM, Lap Times, Delta, Inputs, Fuel, G-Force, Telemetry Core (all-in-one display), Inputs Telemetry (scrolling input graph), Flat Track Map (car positions on track), Relative (nearby drivers with gap times), Standings (the whole field by class), Lap Log (every lap with its delta), and Flag Panel (an LED flag box; you can run two)."
+        "text": "RacePulse has 16 overlay widgets: Speed, Gear, RPM, Lap Times, Delta, Inputs, Fuel, G-Force, Telemetry Core (all-in-one display), Inputs Telemetry (scrolling input graph), Flat Track Map (car positions on track), Track Map (the circuit with its turns and cars), Relative (nearby drivers with gap times), Standings (the whole field by class), Lap Log (every lap with its delta), and Flag Panel (an LED flag box; you can run two)."
       }
     },
     {
@@ -63,7 +63,7 @@ ogImage: "assets/application-preview.jpg"
       "name": "Does RacePulse require an installer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. RacePulse is a single portable executable (about 21MB). Download RacePulse.exe, run it, and you're ready. No installation, no dependencies, no runtime to install."
+        "text": "No. RacePulse is a single portable executable (about 26MB). Download RacePulse.exe, run it, and you're ready. No installation, no dependencies, no runtime to install."
       }
     },
     {
@@ -108,10 +108,18 @@ ogImage: "assets/application-preview.jpg"
     },
     {
       "@type": "Question",
+      "name": "Can RacePulse save my laps?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, from RacePulse 0.5.0, with Sessions (experimental, free). It's off until you turn on Record sessions on the Sessions page or in Settings > Sessions. RacePulse then saves each complete lap on your PC and compares any two: where the time went, turn by turn, with charts of your speed and inputs. Laps aren't uploaded."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Where does RacePulse keep my settings?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In the .racepulse folder in your Windows user profile. It holds your widgets' places, sizes, and settings, your widget layouts, your VR layouts, and the dashboards' settings. Settings > Advanced in RacePulse opens the folder. Updating or replacing RacePulse.exe doesn't touch it."
+        "text": "In the .racepulse folder in your Windows user profile. It holds your widgets' places, sizes, and settings, your widget layouts, your VR layouts, the dashboards' settings, and the laps Sessions saves once you turn on Record sessions. Settings > Advanced in RacePulse opens the folder. Updating or replacing RacePulse.exe doesn't touch it."
       }
     },
     {
@@ -134,7 +142,7 @@ Yes. RacePulse is completely free — no subscription, no trial period, no premi
 
 ### Does RacePulse require an installer?
 
-No. RacePulse is a single portable executable, about 21MB. Download `RacePulse.exe`, run it, and you're ready. No installation wizard and no runtimes to install. To remove it, see the [Uninstall Guide](/uninstall/).
+No. RacePulse is a single portable executable, about 26MB. Download `RacePulse.exe`, run it, and you're ready. No installation wizard and no runtimes to install. To remove it, see the [Uninstall Guide](/uninstall/).
 
 ### What operating system does RacePulse run on?
 
@@ -148,7 +156,7 @@ To update by hand, download the latest `RacePulse.exe` from the [Releases page](
 
 ### Where does RacePulse keep my settings?
 
-In `%USERPROFILE%\.racepulse`. It holds your widgets' places, sizes, and settings, your widget layouts, your VR layouts, and the dashboards' settings. **Settings › Advanced** in RacePulse opens the folder. Updating or replacing `RacePulse.exe` doesn't touch it. Close RacePulse before backing it up or editing its files.
+In `%USERPROFILE%\.racepulse`. It holds your widgets' places, sizes, and settings, your widget layouts, your VR layouts, the dashboards' settings, and the laps Sessions saves once you turn on **Record sessions**. **Settings › Advanced** in RacePulse opens the folder. Updating or replacing `RacePulse.exe` doesn't touch it. Close RacePulse before backing it up or editing its files.
 
 ### How do I uninstall RacePulse?
 
@@ -178,7 +186,7 @@ RacePulse supports seven games:
 
 ### Does RacePulse support Assetto Corsa EVO?
 
-Yes, from RacePulse 0.4.5. RacePulse reads the shared memory built into Assetto Corsa EVO, from game version 0.6, with nothing to install or turn on in the game. Load into a session and it connects. 12 of the 15 widgets work in EVO, including Delta, Lap Log, Inputs Telemetry, and the Flag Panel. Relative, Standings, and Flat Track Map need other drivers' data that EVO doesn't share. See the [Assetto Corsa EVO page](/assetto-corsa-evo-overlay/).
+Yes, from RacePulse 0.4.5. RacePulse reads the shared memory built into Assetto Corsa EVO, from game version 0.6, with nothing to install or turn on in the game. Load into a session and it connects. 13 of the 16 widgets work in EVO, including Delta, Lap Log, Inputs Telemetry, and the Flag Panel. Relative, Standings, and Flat Track Map need other drivers' data that EVO doesn't share. See the [Assetto Corsa EVO page](/assetto-corsa-evo-overlay/).
 
 ### Do I need to install plugins or configure anything?
 
@@ -202,10 +210,10 @@ Yes. From version 0.4.1, RacePulse can show its widgets inside your VR headset i
 
 ### How many widgets does RacePulse have?
 
-RacePulse has **15 overlay widgets**:
+RacePulse has **16 overlay widgets**:
 
 - **Core (8):** Speed, Gear, RPM, Lap Times, Delta, Inputs, Fuel, G-Force (listed as Basic in the app)
-- **Advanced (7):** Telemetry Core (all-in-one display), Inputs Telemetry (scrolling input graph), Flat Track Map (car positions), Relative (nearby drivers with gaps), Standings (the whole field by class, in six layouts), Lap Log (every lap with its delta), Flag Panel (an LED flag box; turn on Flag Panel 2 for a second one)
+- **Advanced (8):** Telemetry Core (all-in-one display), Inputs Telemetry (scrolling input graph), Flat Track Map (car positions), Track Map (the circuit with its turns and cars), Relative (nearby drivers with gaps), Standings (the whole field by class, in six layouts), Lap Log (every lap with its delta), Flag Panel (an LED flag box; turn on Flag Panel II for a second one)
 
 See the full [features page](/features/) for details on each widget.
 
@@ -215,6 +223,7 @@ Most widgets work across all seven supported games. The exceptions:
 
 - **Relative, Standings, and Flat Track Map** — iRacing, Le Mans Ultimate, and F1 (they need data about every car that ACC, Assetto Corsa, and Assetto Corsa EVO don't send)
 - **Delta** — iRacing, Le Mans Ultimate, ACC, and Assetto Corsa EVO (F1 and Assetto Corsa don't send a live delta)
+- **Track Map** — every game; the other cars show in iRacing, Le Mans Ultimate, and F1
 
 Some settings depend on the game too. iRating, license, and who's talking in Relative and Standings are iRacing only, and country flags show in iRacing, F1, and Le Mans Ultimate online servers. The app marks each widget and setting with the sims it works in.
 
@@ -244,6 +253,10 @@ To keep widgets on screen all the time, open the **Overlay** menu in RacePulse's
 
 ---
 
+### Can RacePulse save my laps?
+
+Yes, from RacePulse 0.5.0, with **Sessions** (experimental, free). It's off until you turn on **Record sessions** on the Sessions page or in **Settings › Sessions**. RacePulse then saves each complete lap on your PC and compares any two: where the time went, turn by turn, with charts of your speed and inputs. Laps aren't uploaded. See the [Sessions page](/sessions/).
+
 ## Performance & Streaming
 
 ### Will RacePulse affect my game performance?
@@ -260,7 +273,7 @@ Yes. RacePulse widgets are standard windows that streaming and recording softwar
 
 ### Privacy & Data Collection
 
-RacePulse processes racing telemetry locally on your device. It does not upload racing telemetry, lap times, racing inputs, session recordings, driver names, iRacing IDs, or detailed driving data to RacePulse servers.
+RacePulse processes racing telemetry locally on your device. It does not upload racing telemetry, lap times, racing inputs, session recordings, driver names, iRacing IDs, or detailed driving data to RacePulse servers. Sessions saves laps only after you turn on **Record sessions**, and keeps them on your PC.
 
 RacePulse does collect limited app usage analytics to understand whether the app is being used, which features and supported games need the most development attention, and whether updates and connections work. This may include app startup events, app version, operating system and Windows version, supported game detected, and a randomly generated installation ID. The installation ID is not based on hardware information and is used only to measure app usage. From version 0.4.1, RacePulse also sends a short summary of each time you use it the next time it starts, such as how long it was open, which widgets and features were used, and whether it closed normally. The [Privacy Policy](/privacy/) lists exactly what it includes.
 

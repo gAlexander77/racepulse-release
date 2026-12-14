@@ -1,8 +1,8 @@
 ---
 title: "Features"
 seoTitle: "Sim Racing Overlay Widgets & Features"
-subtitle: "15 overlay widgets, per-widget customization, widget layouts, multi-game support, and session recording (coming soon) for iRacing, Assetto Corsa Competizione, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, F1 25, and F1 24."
-description: "RacePulse features: 15 free sim racing overlay widgets, including Relative, Standings, Inputs Telemetry, Fuel, Delta, Lap Log, and an LED Flag Panel."
+subtitle: "16 overlay widgets, per-widget customization, widget layouts, multi-game support, and lap analysis in Sessions for iRacing, Assetto Corsa Competizione, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, F1 25, and F1 24."
+description: "RacePulse features: 16 free sim racing overlay widgets, including Relative, Standings, Inputs Telemetry, Track Map, Fuel, Delta, Lap Log, and an LED Flag Panel."
 ogImage: "assets/widget-customization-preview.jpg"
 ---
 
@@ -75,6 +75,10 @@ Live scrolling graph of throttle and brake inputs (and optionally clutch) with c
 
 Every car on one line of the lap, across the screen or down its edge, in one lane or a lane per class. Markers can be dots or tags with each car's position, class position, number, or initials. Optional sector lines, yellow flag zones, a pit lane row, lapped-car marks, and a warning when a faster class closes on you. Supports iRacing, LMU, and F1.
 
+### Track Map
+
+The circuit's shape with its turns numbered, the turn you're coming to under it, and every car on it. More than 500 layouts are built in; on a track RacePulse doesn't know, it draws the map from a lap you saved in Sessions, without turn numbers. Track line and outline width and color, text size, car marker size, and your marker's color; car markers with position, class position, number, or initials; leader and lapped-car marks, yellow flags (LMU and F1), and sector lines (iRacing, LMU, and F1). At Background Opacity 0 the map floats with no frame. Works in every supported game; the other cars show in iRacing, LMU, and F1.
+
 ### Relative
 
 Nearby drivers sorted by track proximity with live gap times, class colors, car numbers, country flags, and pit/out lap indicators. In iRacing it also shows iRating, safety rating, license class, and who's talking on the radio; projected iRating change is in beta. An optional header shows strength of field or the session. Supports iRacing, LMU, and F1.
@@ -91,7 +95,7 @@ Every lap under a banner of the session best and your best, with its delta to yo
 
 ### Flag Panel
 
-An LED flag box that lights with the flag the sim is showing you, like a hardware flag box on your rig. Yellow and red flash, blue flashes slower, the checkered flag is a checkerboard, and the safety car, virtual safety car, and full course yellow show as SC, VSC, and FCY. When two flags are out, the more urgent one shows. Choose an 8 × 8, 16 × 8, or 16 × 16 grid, round or square LEDs, glow, brightness, and how fast it flashes, or Steady for no flashing at all. Green shows for 3 seconds by default, and by default the panel hides while no flag is out. Turn on **Flag Panel 2** for a second panel with its own place and settings, for example one on each side of the screen. Works in every supported game; the Customize page previews every flag and shows which sims send it.
+An LED flag box that lights with the flag the sim is showing you, like a hardware flag box on your rig. Yellow and red flash, blue flashes slower, the checkered flag is a checkerboard, and the safety car, virtual safety car, and full course yellow show as SC, VSC, and FCY. When two flags are out, the more urgent one shows. Choose an 8 × 8, 16 × 8, or 16 × 16 grid, round or square LEDs, glow, brightness, and how fast it flashes, or Steady for no flashing at all. Green shows for 3 seconds by default, and by default the panel hides while no flag is out. Turn on **Flag Panel II** for a second panel with its own place and settings, for example one on each side of the screen. Works in every supported game; the Customize page previews every flag and shows which sims send it.
 
 ## Widget Support by Game
 
@@ -101,6 +105,7 @@ An LED flag box that lights with the flag the sim is showing you, like a hardwar
 | Delta | Yes | Yes | No | Yes | No | Yes |
 | Telemetry Core, Inputs Telemetry, Lap Log, Flag Panel | Yes | Yes | Yes | Yes | Yes | Yes |
 | Flat Track Map, Relative, Standings | Yes | Yes | Yes | No | No | No |
+| Track Map | Yes | Yes | Yes | Your car only | Your car only | Your car only |
 
 F1 and Assetto Corsa don't send a live delta, so Delta isn't offered there. Some settings also depend on the game, such as iRating and license in Relative (iRacing only). Each widget card shows the sims it works in, and settings that only some sims support are marked with those sims.
 
@@ -140,7 +145,7 @@ Save the widgets on screen as a named layout: which widgets are on, where they s
 
 ## Settings, Language, and Help
 
-- **Settings** (the gear at the top of the window, or Ctrl+,) gathers RacePulse's settings in one place: language, the compact sidebar, Only show with telemetry, Recenter, the selected layout, the connection and each sim's setup, the dashboard, updates, and the data folder. Search filters every page, and changes apply at once.
+- **Settings** (the gear at the top of the window, or Ctrl+,) gathers RacePulse's settings in one place: language, the compact sidebar, Only show with telemetry, Recenter, the selected layout, the connection and each sim's setup, recording sessions and your saved laps, the dashboard, VR widgets, updates, and the data folder. Search filters every page, and changes apply at once.
 - **Language** (Settings › General) is English (US), English (UK), or Automatic. English (UK) uses British spelling, such as colour, tyre, and licence, in the main window and every widget. Automatic decides from your Windows language and time zone, on your computer; nothing is sent anywhere.
 - **Help** (the ? at the top of the window) walks you through getting started in four steps: connect your sim, turn on widgets, place and lock them, and save a layout. Each step ticks off as you do it. It also has tips and the setup for each sim.
 
@@ -162,17 +167,22 @@ Open **Dashboards** in the side menu to preview each one and change its settings
 
 Show your widgets inside your VR headset in iRacing, ACC, Assetto Corsa, and Le Mans Ultimate. VR has its own layouts and its own widget settings, kept apart from the desktop, and you can show, move, resize, and set up widgets from RacePulse's tab in the SteamVR dashboard. While you're in VR, your desktop widgets hide, and they come back when you leave. VR widgets are free and off by default; the [VR Guide](/vr/) has the recommended SteamVR setup.
 
-## Session Recording (Coming Soon)
+## Sessions (Experimental)
 
-- Telemetry sessions will be recorded to local storage automatically
-- Captures session metadata (game, track, car, duration)
-- Records lap times and validity
-- Stores full telemetry frame history
+Save your laps and see where you gain and lose time. Free, and on your PC only. The [Sessions page](/sessions/) has the details.
+
+- **Off until you turn it on:** turn on **Record sessions** on the Sessions page or in Settings › Sessions, and RacePulse saves each complete lap. Out laps and in laps aren't saved, and nothing is uploaded.
+- **Your laps by track and car,** in sessions, with your best lap and your best possible lap from your best sectors
+- **Compare any two laps:** where the time went, each turn's braking point, slowest speed, full throttle, and exit speed, and charts of speed, throttle, brake, steering, and gear beside the track map, with zoom
+- **A whole session in one table:** every lap's sectors, gap, fuel, top speed, and tires
+- **Your reference lap in Inputs Telemetry:** its throttle and brake behind yours as you drive, the gap to it, and what it does next
+- **Save as a file:** a `.lap` file for another RacePulse driver, or a spreadsheet (CSV); **Import a lap** opens `.lap` files
+- **Settings › Sessions** shows the space your laps take and deletes sessions, some or all. A two-minute lap takes about 50 KB.
 
 ## Quality of Life
 
 - Single executable — no installer, no dependencies
-- Compact distribution (~21MB)
+- Compact distribution (~26MB)
 - Easy to remove: delete the file, and the [Uninstall Guide](/uninstall/) covers your settings
 - Widgets open as windows of RacePulse itself, with no separate helper programs
 - Widget positions, sizes, and settings persist across sessions

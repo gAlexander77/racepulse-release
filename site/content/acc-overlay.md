@@ -33,7 +33,7 @@ No plugins to enable, no ports to configure. ACC can't be detected from the main
 
 ## Available Widgets for ACC
 
-ACC supports 12 of the 15 RacePulse widgets:
+ACC supports 13 of the 16 RacePulse widgets:
 
 ### Core Widgets
 
@@ -50,8 +50,9 @@ ACC supports 12 of the 15 RacePulse widgets:
 
 - **Telemetry Core** — Combined display with rev lights, gear, and readouts you choose, such as speed, RPM, position, track temperature, and lap count. ACC doesn't send elapsed session time, so that reading shows a dash.
 - **Inputs Telemetry** — Scrolling input graph with pedal bars, a steering wheel, gear, and speed. ABS can color the brake line.
+- **Track Map** — The circuit's shape with its turns numbered, the turn you're coming to under it, and your car on it (the other cars show in iRacing, LMU, and F1)
 - **Lap Log** — Every lap you drive with its delta, sectors, and lap validity, under your best lap
-- **Flag Panel** — An LED flag box that lights with ACC's flag: green, yellow, blue, white, red, black, the meatball, and checkered. Run a second one with Flag Panel 2.
+- **Flag Panel** — An LED flag box that lights with ACC's flag: green, yellow, blue, white, red, black, the meatball, and checkered. Run a second one with Flag Panel II.
 
 ### Partial Support
 
@@ -100,7 +101,7 @@ RacePulse supports the original Assetto Corsa and Assetto Corsa EVO too, each wi
 ## Why RacePulse for ACC
 
 - **Free** — No subscription, no premium tier, no feature locks
-- **Single executable** — 21MB `.exe`, no installer, no runtime dependencies
+- **Single executable** — 26MB `.exe`, no installer, no runtime dependencies
 - **VR overlays** — Your widgets in your headset through SteamVR (experimental). See the [VR Guide](/vr/)
 - **Zero configuration** — No imports, no plugin setup, no dashboard files
 - **Lightweight** — Designed to run alongside demanding sims without impacting FPS

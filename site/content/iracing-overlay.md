@@ -1,7 +1,7 @@
 ---
 title: "Free iRacing Overlay"
 seoTitle: "Free iRacing Overlay: Relative, Standings & Telemetry"
-subtitle: "Lightweight telemetry overlay for iRacing with automatic shared memory detection, 15 customizable widgets, and zero configuration."
+subtitle: "Lightweight telemetry overlay for iRacing with automatic shared memory detection, 16 customizable widgets, and zero configuration."
 description: "Free iRacing telemetry overlay, no plugins or configuration: relative, standings, track map, delta, fuel, inputs, and lap times. Download and race."
 ogImage: "assets/iracing-overlay-preview.jpg"
 ---
@@ -32,7 +32,7 @@ That's it. No shared memory plugins to install, no ports to configure, no config
 
 ## Available Widgets for iRacing
 
-iRacing has full support for all 15 RacePulse widgets:
+iRacing has full support for all 16 RacePulse widgets:
 
 ### Core Widgets
 
@@ -52,8 +52,9 @@ iRacing has full support for all 15 RacePulse widgets:
 - **Flat Track Map** — Every car on one line of the lap, with class-colored markers, your position highlighted, and optional faster-class warnings and who's talking on the radio
 - **Relative** — Nearby drivers sorted by track proximity with live gap times, iRating, safety rating, license class, country flags, and pit/out lap indicators. Gaps between classes are measured on your class's lap, and a headset marks the driver talking on the radio.
 - **Standings** — The whole field by class in six layouts, with strength of field per class, gaps, best and last laps, pit stops, stints, and positions gained
+- **Track Map** — The circuit's shape with its turns numbered, the turn you're coming to under it, and every car on it
 - **Lap Log** — Every lap you drive with its delta, under the session best and your best
-- **Flag Panel** — An LED flag box that lights with iRacing's flag: green, yellow, blue, white on the last lap, red, black, the meatball, debris, checkered, and SC during a caution. Run a second one with Flag Panel 2.
+- **Flag Panel** — An LED flag box that lights with iRacing's flag: green, yellow, blue, white on the last lap, red, black, the meatball, debris, checkered, and SC during a caution. Run a second one with Flag Panel II.
 
 > **Note:** iRating, safety rating, license class, and who's talking are iRacing-only parts of Relative and Standings. Country flags come from each driver's profile flair. Projected iRating change is in beta.
 
@@ -84,7 +85,7 @@ Telemetry is captured at up to 60Hz and normalized into a unified format. Each w
 ## Why RacePulse for iRacing
 
 - **Free** — No subscription, no trial period, no feature gates
-- **Single executable** — One 21MB `.exe` file, no installer, no dependencies
+- **Single executable** — One 26MB `.exe` file, no installer, no dependencies
 - **VR overlays** — Your widgets in your headset through SteamVR (experimental). See the [VR Guide](/vr/)
 - **Zero configuration** — No plugins to install, no ports to open, no JSON files to edit
 - **Lightweight** — Minimal CPU and memory footprint designed for racing

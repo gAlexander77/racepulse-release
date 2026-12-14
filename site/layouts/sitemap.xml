@@ -12,7 +12,7 @@
     {{- $priority = "0.9" }}
   {{- else if in .RelPermalink "-overlay" }}
     {{- $priority = "0.8" }}
-  {{- else if or (in .RelPermalink "/features") (in .RelPermalink "/install") (in .RelPermalink "/vr/") }}
+  {{- else if or (in .RelPermalink "/features") (in .RelPermalink "/install") (in .RelPermalink "/vr/") (in .RelPermalink "/sessions/") }}
     {{- $priority = "0.7" }}
   {{- else if in .RelPermalink "/changelog" }}
     {{- $priority = "0.6" }}
