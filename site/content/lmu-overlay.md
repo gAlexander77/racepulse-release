@@ -47,14 +47,14 @@ LMU supports all 16 RacePulse widgets:
 
 ### Advanced Widgets
 
-- **Telemetry Core** — Combined display with rev lights, gear, and readouts you choose, such as speed, RPM, position, class position, time left, ERS, and track temperature
-- **Inputs Telemetry** — Scrolling input graph with pedal bars, gear, speed, and a steering wheel that uses your car's own steering lock
-- **Flat Track Map** — Every car on one line of the lap, with class-colored markers, a lane per class if you like, and your position highlighted
-- **Relative** — Nearby drivers sorted by gap on track, with class colors, car numbers, country flags, and pit/out lap indicators. From the pits it follows the best-placed car on track until you head out.
-- **Standings** — The field by class in six layouts, with class headers, gaps, laps, and pit stops
-- **Track Map** — The circuit's shape with its turns numbered, the turn you're coming to under it, and every car on it
-- **Lap Log** — Every lap you drive with its delta and sectors, under the session best and your best
-- **Flag Panel** — An LED flag box that lights with LMU's flag: green, yellow (including a local yellow on your part of the track), blue, checkered, and FCY during a full course yellow. Run a second one with Flag Panel II.
+- **[Telemetry Core](/widgets/telemetry-core/)** — Combined display with rev lights, gear, and readouts you choose, such as speed, RPM, position, class position, time left, ERS, and track temperature
+- **[Inputs Telemetry](/widgets/inputs-telemetry/)** — Scrolling input graph with pedal bars, gear, speed, and a steering wheel that uses your car's own steering lock
+- **[Flat Track Map](/widgets/flat-track-map/)** — Every car on one line of the lap, with class-colored markers, a lane per class if you like, and your position highlighted
+- **[Relative](/widgets/relative/)** — Nearby drivers sorted by gap on track, with class colors, car numbers, country flags, and pit/out lap indicators. From the pits it follows the best-placed car on track until you head out.
+- **[Standings](/widgets/standings/)** — The field by class in six layouts, with class headers, gaps, laps, and pit stops
+- **[Track Map](/widgets/track-map/)** — The circuit's shape with its turns numbered, the turn you're coming to under it, and every car on it
+- **[Lap Log](/widgets/lap-log/)** — Every lap you drive with its delta and sectors, under the session best and your best
+- **[Flag Panel](/widgets/flag-panel/)** — An LED flag box that lights with LMU's flag: green, yellow (including a local yellow on your part of the track), blue, checkered, and FCY during a full course yellow. Run a second one with Flag Panel II.
 
 > **Note:** On LMU online servers, Relative and Standings show each driver's country flag. LMU sends no nationality in single-player sessions, so those show no flags.
 

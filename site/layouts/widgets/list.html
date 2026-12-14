@@ -1,0 +1,100 @@
+{{ define "main" }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": {{ .Site.Title | jsonify | safeJS }},
+      "item": "{{ .Site.BaseURL }}"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": {{ .Title | jsonify | safeJS }},
+      "item": "{{ .Permalink }}"
+    }
+  ]
+}
+</script>
+<header class="page-hero">
+  <div class="inner">
+    <div class="eyebrow">
+      <span class="red-bar"></span>
+      <span class="crumb">
+        <a class="home" href="{{ .Site.BaseURL }}">{{ .Site.Title }}</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <span class="here">{{ .Title }}</span>
+      </span>
+    </div>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.subtitle }}
+      <p class="subtitle">{{ . }}</p>
+    {{ end }}
+  </div>
+</header>
+
+{{- /* Every widget on one 1920 × 1080 screen, each at its default size. The places are in
+       content/widgets/_index.md; a picture's height follows from its width. */}}
+<section class="dark-panel wscreen-panel">
+  <div class="wscreen" role="img" aria-label="{{ .Params.screenAlt }}">
+    {{- range .Params.screen }}
+    <img src="{{ printf "assets/widgets/%s.webp" .image | absURL }}" alt="" loading="lazy" decoding="async"
+         style="left: {{ div (mul (float .x) 100) 1920 | printf "%.3f" }}%; top: {{ div (mul (float .y) 100) 1080 | printf "%.3f" }}%; width: {{ div (mul (float .w) 100) 1920 | printf "%.3f" }}%">
+    {{- end }}
+  </div>
+  <p class="wscreen-note">{{ .Params.screenNote }}</p>
+</section>
+
+<section class="dark-panel">
+  <div class="sec-head">
+    <span class="num">{{ len .Pages }} widgets</span>
+    <h2>Advanced</h2>
+  </div>
+  <div class="wcards">
+    {{- range .Pages.ByWeight }}
+    {{- $img := imageConfig (printf "static/assets/widgets/%s.webp" .Params.image) }}
+    <a class="wcard" href="{{ .Permalink }}">
+      <span class="stage">
+        <img src="{{ printf "assets/widgets/%s.webp" .Params.image | absURL }}" alt="{{ .Params.imageAlt }}" width="{{ $img.Width }}" height="{{ $img.Height }}" style="width: {{ math.Round (div (float $img.Width) 2.5) }}px" loading="lazy" decoding="async">
+      </span>
+      <span class="txt">
+        <span class="nm">{{ .Params.name }}</span>
+        <span class="desc">{{ .Params.card }}</span>
+        <span class="sims">{{ .Params.sims }}</span>
+      </span>
+      <span class="go" aria-hidden="true">→</span>
+    </a>
+    {{- end }}
+  </div>
+</section>
+
+<section class="dark-panel">
+  <div class="sec-head">
+    <span class="num">{{ len .Params.basic }} widgets</span>
+    <h2>Basic</h2>
+  </div>
+  <div class="wcards wcards--basic">
+    {{- range .Params.basic }}
+    {{- $img := imageConfig (printf "static/assets/widgets/%s.webp" .image) }}
+    <a class="wcard" href="{{ printf "features/#%s" .anchor | absURL }}">
+      <span class="stage">
+        <img src="{{ printf "assets/widgets/%s.webp" .image | absURL }}" alt="{{ .alt }}" width="{{ $img.Width }}" height="{{ $img.Height }}" style="width: {{ math.Round (div (float $img.Width) 2.5) }}px" loading="lazy" decoding="async">
+      </span>
+      <span class="txt">
+        <span class="nm">{{ .name }}</span>
+        <span class="desc">{{ .desc }}</span>
+      </span>
+    </a>
+    {{- end }}
+  </div>
+</section>
+
+<section class="dark-panel">
+  <div class="shell-narrow">
+    <div class="prose">{{ .Content }}</div>
+  </div>
+</section>
+{{ end }}

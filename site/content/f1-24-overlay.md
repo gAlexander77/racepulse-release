@@ -43,14 +43,14 @@ F1 24 supports 15 of the 16 RacePulse widgets:
 
 ### Advanced Widgets
 
-- **Telemetry Core** — Combined display with rev lights, gear, and readouts you choose, such as speed, RPM, position, time left, elapsed time, ERS, and lap count
-- **Inputs Telemetry** — Scrolling input graph with pedal bars, a steering wheel, gear, and speed
-- **Flat Track Map** — Every car on one line of the lap, with your position highlighted, sector lines, and yellow flag zones
-- **Relative** — Nearby drivers sorted by gap on track, with car numbers, country flags, and pit/out lap indicators
-- **Standings** — The whole field in six layouts, with gaps, best and last laps, pit stops, positions gained, and each car's tire (beta)
-- **Track Map** — The circuit's shape with its turns numbered, the turn you're coming to under it, and every car on it
-- **Lap Log** — Every lap you drive with its delta, sectors, and lap validity, under the session best and your best
-- **Flag Panel** — An LED flag box that lights with F1 24's flag: green, yellow (including a local yellow on your part of the track), blue, and SC and VSC under the safety car and virtual safety car. Run a second one with Flag Panel II.
+- **[Telemetry Core](/widgets/telemetry-core/)** — Combined display with rev lights, gear, and readouts you choose, such as speed, RPM, position, time left, elapsed time, ERS, and lap count
+- **[Inputs Telemetry](/widgets/inputs-telemetry/)** — Scrolling input graph with pedal bars, a steering wheel, gear, and speed
+- **[Flat Track Map](/widgets/flat-track-map/)** — Every car on one line of the lap, with your position highlighted, sector lines, and yellow flag zones
+- **[Relative](/widgets/relative/)** — Nearby drivers sorted by gap on track, with car numbers, country flags, and pit/out lap indicators
+- **[Standings](/widgets/standings/)** — The whole field in six layouts, with gaps, best and last laps, pit stops, positions gained, and each car's tire (beta)
+- **[Track Map](/widgets/track-map/)** — The circuit's shape with its turns numbered, the turn you're coming to under it, and every car on it
+- **[Lap Log](/widgets/lap-log/)** — Every lap you drive with its delta, sectors, and lap validity, under the session best and your best
+- **[Flag Panel](/widgets/flag-panel/)** — An LED flag box that lights with F1 24's flag: green, yellow (including a local yellow on your part of the track), blue, and SC and VSC under the safety car and virtual safety car. Run a second one with Flag Panel II.
 
 ### Not Available
 

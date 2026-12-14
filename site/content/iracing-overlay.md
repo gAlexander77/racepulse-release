@@ -47,14 +47,14 @@ iRacing has full support for all 16 RacePulse widgets:
 
 ### Advanced Widgets
 
-- **Telemetry Core** — All-in-one display with animated rev lights, gear, and readouts you choose, such as speed, RPM, race position, track temperature, elapsed time, and lap count
-- **Inputs Telemetry** — Live scrolling graph of throttle and brake inputs with pedal bars, gear, speed, and a steering wheel that uses your car's own steering lock. ABS can color the brake line.
-- **Flat Track Map** — Every car on one line of the lap, with class-colored markers, your position highlighted, and optional faster-class warnings and who's talking on the radio
-- **Relative** — Nearby drivers sorted by track proximity with live gap times, iRating, safety rating, license class, country flags, and pit/out lap indicators. Gaps between classes are measured on your class's lap, and a headset marks the driver talking on the radio.
-- **Standings** — The whole field by class in six layouts, with strength of field per class, gaps, best and last laps, pit stops, stints, and positions gained
-- **Track Map** — The circuit's shape with its turns numbered, the turn you're coming to under it, and every car on it
-- **Lap Log** — Every lap you drive with its delta, under the session best and your best
-- **Flag Panel** — An LED flag box that lights with iRacing's flag: green, yellow, blue, white on the last lap, red, black, the meatball, debris, checkered, and SC during a caution. Run a second one with Flag Panel II.
+- **[Telemetry Core](/widgets/telemetry-core/)** — All-in-one display with animated rev lights, gear, and readouts you choose, such as speed, RPM, race position, track temperature, elapsed time, and lap count
+- **[Inputs Telemetry](/widgets/inputs-telemetry/)** — Live scrolling graph of throttle and brake inputs with pedal bars, gear, speed, and a steering wheel that uses your car's own steering lock. ABS can color the brake line.
+- **[Flat Track Map](/widgets/flat-track-map/)** — Every car on one line of the lap, with class-colored markers, your position highlighted, and optional faster-class warnings and who's talking on the radio
+- **[Relative](/widgets/relative/)** — Nearby drivers sorted by track proximity with live gap times, iRating, safety rating, license class, country flags, and pit/out lap indicators. Gaps between classes are measured on your class's lap, and a headset marks the driver talking on the radio.
+- **[Standings](/widgets/standings/)** — The whole field by class in six layouts, with strength of field per class, gaps, best and last laps, pit stops, stints, and positions gained
+- **[Track Map](/widgets/track-map/)** — The circuit's shape with its turns numbered, the turn you're coming to under it, and every car on it
+- **[Lap Log](/widgets/lap-log/)** — Every lap you drive with its delta, under the session best and your best
+- **[Flag Panel](/widgets/flag-panel/)** — An LED flag box that lights with iRacing's flag: green, yellow, blue, white on the last lap, red, black, the meatball, debris, checkered, and SC during a caution. Run a second one with Flag Panel II.
 
 > **Note:** iRating, safety rating, license class, and who's talking are iRacing-only parts of Relative and Standings. Country flags come from each driver's profile flair. Projected iRating change is in beta.
 

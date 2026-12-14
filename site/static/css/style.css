@@ -852,7 +852,7 @@ footer.foot .grid {
   max-width: 1360px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr;
+  grid-template-columns: 1.5fr repeat(5, 1fr);
   gap: 40px;
 }
 footer.foot .brand-blk .word {
@@ -1583,3 +1583,147 @@ footer.foot h2 { color: var(--red-ink); }
 .stats .lbl,
 .panel .sec-head .num,
 .closer .btn-white { color: var(--red-2); }
+
+/* ───── WIDGET PICTURES (the Widgets section) ─────
+   Each picture is the widget alone, cut out with a clear background, so it
+   sits on a stage a little lighter than the page. */
+.shot {
+  margin: 28px 0;
+  padding: 32px 24px;
+  background: radial-gradient(90% 80% at 50% 45%, #1d1e23 0%, #111214 100%);
+  border: 1px solid var(--rule);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+.shot img,
+.prose .shot img { margin: 0; border: 0; height: auto; max-width: 100%; }
+.shot figcaption {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-align: center;
+}
+.shots { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0; }
+.shots .shot { margin: 0; flex: 1 1 140px; padding: 20px 12px; justify-content: center; }
+
+/* Every widget on one screen (the Widgets page). */
+.wscreen-panel { padding-top: 60px; padding-bottom: 60px; }
+.wscreen {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  max-width: 1360px;
+  margin: 0 auto;
+  background: radial-gradient(70% 70% at 50% 50%, #1d1e23 0%, #111214 100%);
+  border: 1px solid var(--rule);
+  overflow: hidden;
+}
+.wscreen img { position: absolute; height: auto; max-width: none; }
+.wscreen-note {
+  max-width: 1360px;
+  margin: 16px auto 0;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* A card for each widget (the Widgets page). */
+.wcards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 1360px;
+  margin: 0 auto;
+  border-left: 1px solid var(--rule);
+}
+.wcards .wcard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  transition: background 0.18s ease;
+}
+.wcards .wcard:hover { background: rgba(225,29,72,0.06); }
+.wcards .wcard:focus-visible { outline-offset: -2px; }
+.wcards .stage {
+  height: 320px;
+  padding: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(90% 80% at 50% 45%, #1d1e23 0%, #111214 100%);
+  border-bottom: 1px solid var(--rule);
+}
+.wcards .stage img { max-width: 100%; max-height: 100%; height: auto; object-fit: contain; }
+.wcards .txt { padding: 24px 28px 28px; display: flex; flex-direction: column; gap: 10px; }
+.wcards .nm {
+  font-family: var(--display);
+  font-size: 36px;
+  text-transform: uppercase;
+  line-height: 0.95;
+  color: var(--paper);
+}
+.wcards .desc { font-size: 15px; line-height: 1.5; color: var(--ink-2); max-width: 46ch; }
+.wcards .sims {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.wcards .go {
+  position: absolute;
+  right: 28px;
+  bottom: 28px;
+  font-family: var(--mono);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--paper);
+  transition: transform 0.18s ease, color 0.18s ease;
+}
+.wcards .wcard:hover .go,
+.wcards .wcard:focus-visible .go { transform: translateX(6px); color: var(--red-ink); }
+.wcards--basic { grid-template-columns: repeat(4, 1fr); }
+.wcards--basic .stage { height: 200px; padding: 20px; }
+.wcards--basic .nm { font-size: 26px; }
+.wcards--basic .desc { font-size: 13px; }
+@media (max-width: 980px) {
+  .wcards { grid-template-columns: 1fr; }
+  .wcards--basic { grid-template-columns: repeat(2, 1fr); }
+  .wcards .stage { height: 260px; padding: 20px; }
+  .wcards--basic .stage { height: 170px; }
+}
+@media (max-width: 540px) {
+  .shot { padding: 20px 12px; }
+  .wcards .stage { height: 200px; padding: 16px; }
+  .wcards--basic .stage { height: 150px; }
+  .wcards .nm { font-size: 28px; }
+  .wcards--basic .nm { font-size: 20px; }
+  .wcards .txt { padding: 18px 16px 22px; }
+  .wcards .go { right: 16px; bottom: 22px; }
+}
+
+/* The home page's Advanced cells link to their widget's page. */
+.widgets-grid a.cell { transition: background 0.18s ease; }
+.widgets-grid a.cell:hover { background: rgba(225,29,72,0.06); }
+.widgets-grid a.cell .go {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  font-family: var(--mono);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--black);
+  transition: transform 0.18s ease, color 0.18s ease;
+}
+.widgets-grid a.cell:hover .go,
+.widgets-grid a.cell:focus-visible .go { transform: translateX(6px); color: var(--red); }
+
+/* A three-part crumb (a page inside a section) wraps on a narrow phone instead of running off the screen. */
+.page-hero .eyebrow .crumb { flex-wrap: wrap; row-gap: 4px; }
+.page-hero .eyebrow .red-bar { flex: none; }
