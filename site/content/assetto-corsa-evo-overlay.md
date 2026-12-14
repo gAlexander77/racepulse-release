@@ -34,7 +34,7 @@ EVO publishes its telemetry from game version 0.6 onwards, and only once a sessi
 
 ## Available Widgets for Assetto Corsa EVO
 
-Assetto Corsa EVO supports 12 of the 15 RacePulse widgets:
+Assetto Corsa EVO supports 13 of the 16 RacePulse widgets:
 
 ### Core Widgets
 
@@ -51,8 +51,9 @@ Assetto Corsa EVO supports 12 of the 15 RacePulse widgets:
 
 - **Telemetry Core** — All-in-one display with rev lights, gear, and readouts you choose, such as speed, RPM, position, brake bias, TC and ABS settings, water temperature, and laps of fuel. EVO doesn't send elapsed session time, so that reading shows a dash.
 - **Inputs Telemetry** — Live scrolling graph of throttle and brake inputs with pedal bars, gear, speed, and a steering wheel that turns as far as your car's wheel does. ABS can color the brake line.
+- **Track Map** — The circuit's shape with its turns numbered, the turn you're coming to under it, and your car on it (EVO doesn't send the other cars)
 - **Lap Log** — Every lap you drive with its delta and lap validity, under your best lap. EVO doesn't send sector times, so Lap Log has no sector columns in EVO.
-- **Flag Panel** — An LED flag box that lights with EVO's flag: green, yellow, blue, white, red, black, the meatball, debris (red and yellow stripes), and checkered. Run a second one with Flag Panel 2.
+- **Flag Panel** — An LED flag box that lights with EVO's flag: green, yellow, blue, white, red, black, the meatball, debris (red and yellow stripes), and checkered. Run a second one with Flag Panel II.
 
 ### Not Available
 
@@ -95,7 +96,7 @@ RacePulse supports the original Assetto Corsa and Assetto Corsa Competizione too
 ## Why RacePulse for Assetto Corsa EVO
 
 - **Free** — No subscription, no paid features
-- **Single executable** — One 21MB file, no installer needed
+- **Single executable** — One 26MB file, no installer needed
 - **No mods** — Nothing to install inside EVO, no in-game apps, no dashboards to import
 - **Lightweight** — Minimal resource usage, won't impact your FPS
 - **Multi-sim** — Same overlay app works across iRacing, ACC, Assetto Corsa, Le Mans Ultimate, F1 25, and F1 24

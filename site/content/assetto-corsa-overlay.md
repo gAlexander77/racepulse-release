@@ -33,7 +33,7 @@ No setup inside Assetto Corsa or its launcher is required. AC is detected once a
 
 ## Available Widgets for Assetto Corsa
 
-Assetto Corsa supports 11 of the 15 RacePulse widgets:
+Assetto Corsa supports 12 of the 16 RacePulse widgets:
 
 ### Core Widgets
 
@@ -49,8 +49,9 @@ Assetto Corsa supports 11 of the 15 RacePulse widgets:
 
 - **Telemetry Core** — All-in-one display with rev lights, gear, and readouts you choose, such as speed, RPM, position, track temperature, and lap count. AC doesn't send elapsed session time, so that reading shows a dash.
 - **Inputs Telemetry** — Live scrolling graph of throttle and brake inputs with pedal bars, a steering wheel, gear, and speed
+- **Track Map** — The circuit's shape with its turns numbered, the turn you're coming to under it, and your car on it (Assetto Corsa doesn't send the other cars)
 - **Lap Log** — Every lap you drive with its delta and sectors, under your best lap, with the track's readable name
-- **Flag Panel** — An LED flag box that lights with Assetto Corsa's flag: green, yellow, blue, white, black, the meatball, and checkered. Run a second one with Flag Panel 2.
+- **Flag Panel** — An LED flag box that lights with Assetto Corsa's flag: green, yellow, blue, white, black, the meatball, and checkered. Run a second one with Flag Panel II.
 
 ### Not Available
 
@@ -98,7 +99,7 @@ RacePulse supports Assetto Corsa Competizione too. See the [ACC overlay page](/a
 ## Why RacePulse for Assetto Corsa
 
 - **Free** — No subscription, no paid features
-- **Single executable** — One 21MB file, no installer needed
+- **Single executable** — One 26MB file, no installer needed
 - **VR overlays** — Your widgets in your headset through SteamVR (experimental). See the [VR Guide](/vr/)
 - **No plugin setup** — No launcher apps, no scripts, no dashboards to import
 - **Lightweight** — Minimal resource usage, won't impact your FPS

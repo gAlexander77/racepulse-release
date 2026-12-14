@@ -25,7 +25,7 @@ RacePulse keeps your settings so they're there if you come back. To remove them 
 
 | Folder or file | What's in it |
 | --- | --- |
-| `%USERPROFILE%\.racepulse` | Your settings, widget layouts, VR layouts, recorded sessions, and RacePulse's random installation ID |
+| `%USERPROFILE%\.racepulse` | Your settings, widget layouts, VR layouts, the laps Sessions saved (if you turned on Record sessions) and laps you saved as files, and RacePulse's random installation ID |
 | `%APPDATA%\RacePulse.exe` | The window's browser data. If you renamed `RacePulse.exe`, this folder has the name you gave it. |
 | `%LOCALAPPDATA%\RacePulse\VR` | VR widget files, if you used VR widgets |
 | `%APPDATA%\RacePulse\overlay_layout.json` | A layout file from older versions |

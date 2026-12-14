@@ -2,6 +2,48 @@
 
 All notable changes to RacePulse releases are documented here.
 
+## [v0.5.0] — 2026-12-13
+
+RacePulse 0.5.0 adds Sessions, a page that saves your laps and shows where you gain and lose time, and the Track Map, a widget with the circuit's real turns. Both are free.
+
+### New
+
+- **Sessions (experimental):** a new page in the side menu for the laps you drive. It starts off: turn on **Record sessions** on the Sessions page or in Settings › Sessions, and RacePulse saves each complete lap on your PC. Nothing is sent anywhere, and out laps and in laps aren't saved. The page's header says whether recording is on. See the [Sessions page](https://racepulse.racing/sessions/).
+  - **Your laps by track and car,** in sessions with the newest open. Your best lap is at the top, with a switch to your best possible lap from your best sectors.
+  - **Open a lap** to compare it with your reference lap or any other lap. RacePulse says where the time went, and each turn shows what it cost or gained: braking point, slowest speed, full throttle, and exit speed, as bars or a table.
+  - **Charts** of speed, throttle, brake, steering, and gear along the lap, beside the track map. Drag across a chart to zoom into a stretch, or pick S1, S2, or S3; Escape or **Whole lap** goes back.
+  - **Open a session** to see every lap in one table with its sectors, gap, fuel, top speed, and tires, the session's best in purple, and the lap times as dots.
+  - **Tags** mark a lap the sim marked invalid (ACC, F1, and Assetto Corsa EVO), a lap where you left the track (iRacing, Le Mans Ultimate, and Assetto Corsa), and a lap on a wet track.
+  - **Save as a file:** a `.lap` file for another RacePulse driver, or a spreadsheet (CSV) with a row for each meter. **Import a lap** opens `.lap` files.
+  - **Settings › Sessions** shows how much space your laps take and deletes sessions, some or all, asking first. A two-minute lap takes about 50 KB.
+  - **Your way:** lost and gained time in orange and blue instead of red and green, and metric or imperial units.
+- **Your reference lap in Inputs Telemetry:** turn on **Show Reference Lap** to see your reference lap's throttle and brake behind your own as you drive, at the same place on track. **Show Time to Reference** shows how far ahead or behind you are, and **Look Ahead** shows what the reference lap does in the next 1 to 3 seconds, so you see its braking point coming. **Reference Lap** picks your reference lap, this session's fastest, or your last lap. Your reference lap is your fastest valid lap on the track in that car, or the one you choose on the Sessions page.
+- **Track Map (Advanced widget):** the circuit's shape with its turns numbered, the turn you're coming to under it, and every car on it. More than 500 layouts are built in for iRacing, Assetto Corsa, Assetto Corsa Competizione, Le Mans Ultimate, Assetto Corsa EVO, F1 25, and F1 24. On a track RacePulse doesn't know, it draws the map from a lap you saved, without turn numbers.
+  - **Settings:** track line and outline width and color, text size, car marker size and your marker's color, what each car's marker shows (position, class position, number, or initials), which classes show, marks for the leader and lapped cars, yellow flags (Le Mans Ultimate and F1), and sector lines (iRacing, Le Mans Ultimate, and F1).
+  - **Floating:** at Background Opacity 0 its frame goes too, so the map floats over the game.
+  - **Arranging:** with no game running, it shows Spa-Francorchamps while you arrange your widgets, so you can place and size it.
+
+### Improved
+
+- **Flag Panel I and II:** Flag Panel and Flag Panel 2 are now called Flag Panel I and Flag Panel II. With the side menu collapsed, their flags show I and II.
+- **Side menu:** new icons for Sessions and the Track Map. With the menu collapsed, a short line separates the pages, the Advanced widgets, and the Basic widgets.
+- **Small windows:** pages, menus, and charts fit and can be scrolled to at every window size down to 800 × 600, with the side menu open or collapsed.
+
+### Fixed
+
+- Updating RacePulse turned off every widget that was on. From this version, updating leaves them as they were.
+- A saved widget layout could be lost if another program held RacePulse's settings file while it started. RacePulse now says so and keeps your layout.
+- **F1 25 and F1 24:** when another app held the game's telemetry port, finding the game automatically said no game was running instead of naming the port. **Disconnect** now lets go of the port.
+- **Dashboards:** with its port busy, the browser view could come back at the next start after showing as off.
+
+### Good to know
+
+- This update is installed by your current version, which still turns your widgets off while it updates. Turn them back on, or pick your layout from the layout picker in the bottom bar.
+- Inputs Telemetry's reference lap and the Track Map on a track RacePulse doesn't know need a saved lap, so they have nothing to show until **Record sessions** is on and you've driven a lap.
+- Assetto Corsa EVO's free roam sends no lap data, so it saves no laps. Assetto Corsa lists two layouts of the same track together. Le Mans Ultimate's sector times can differ from the game's by up to about two tenths of a second.
+
+Sessions is experimental. If something looks wrong, please [open an issue on GitHub](https://github.com/gAlexander77/racepulse-release/issues) with the sim, the track, and what you saw.
+
 ## [v0.4.7] — 2026-12-07
 
 RacePulse 0.4.7 tells you when another app is taking F1's telemetry, and fixes VR widgets that could stop showing in the headset.

@@ -29,7 +29,7 @@ If Windows Firewall asks to allow RacePulse, click Allow. RacePulse only listens
 
 ## Available Widgets for F1 24
 
-F1 24 supports 14 of the 15 RacePulse widgets:
+F1 24 supports 15 of the 16 RacePulse widgets:
 
 ### Core Widgets
 
@@ -48,8 +48,9 @@ F1 24 supports 14 of the 15 RacePulse widgets:
 - **Flat Track Map** — Every car on one line of the lap, with your position highlighted, sector lines, and yellow flag zones
 - **Relative** — Nearby drivers sorted by gap on track, with car numbers, country flags, and pit/out lap indicators
 - **Standings** — The whole field in six layouts, with gaps, best and last laps, pit stops, positions gained, and each car's tire (beta)
+- **Track Map** — The circuit's shape with its turns numbered, the turn you're coming to under it, and every car on it
 - **Lap Log** — Every lap you drive with its delta, sectors, and lap validity, under the session best and your best
-- **Flag Panel** — An LED flag box that lights with F1 24's flag: green, yellow (including a local yellow on your part of the track), blue, and SC and VSC under the safety car and virtual safety car. Run a second one with Flag Panel 2.
+- **Flag Panel** — An LED flag box that lights with F1 24's flag: green, yellow (including a local yellow on your part of the track), blue, and SC and VSC under the safety car and virtual safety car. Run a second one with Flag Panel II.
 
 ### Not Available
 
@@ -91,7 +92,7 @@ RacePulse supports both F1 24 and F1 25 simultaneously. If you have both games i
 ## Why RacePulse for F1 24
 
 - **Free** — No cost, no subscription, no feature limits
-- **Single executable** — 21MB `.exe`, no installer needed
+- **Single executable** — 26MB `.exe`, no installer needed
 - **Simple setup** — Enable UDP telemetry once in F1 24 and forget about it
 - **Lightweight** — Won't impact your game performance
 - **Multi-sim** — Same app works with iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, and F1 25

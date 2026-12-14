@@ -4,7 +4,7 @@ subtitle: "How RacePulse handles data — a clear split between the desktop app 
 description: "RacePulse privacy policy: the desktop app keeps racing telemetry local and collects only limited app usage analytics; the website uses GoatCounter and Google Analytics for traffic analytics."
 ---
 
-**Last updated: October 17, 2026**
+**Last updated: December 13, 2026**
 
 RacePulse is an independent, free sim racing telemetry overlay tool. This policy explains what happens to data in two separate places: the **RacePulse desktop app** and the **RacePulse website** (racepulse.racing). They are not the same, and they are described separately below.
 
@@ -21,6 +21,8 @@ RacePulse does not sell, rent, or trade personal data to anyone.
 ### Racing telemetry is processed locally
 
 RacePulse processes racing telemetry locally on your device, reading it from your sim's Windows shared memory or from localhost UDP. RacePulse **does not upload** racing telemetry, lap times, racing inputs, session recordings, driver names, iRacing IDs, or detailed driving data to RacePulse servers.
+
+Sessions saves your laps only after you turn on **Record sessions**, on the Sessions page or in Settings › Sessions. It's off until you do. Saved laps stay in `%USERPROFILE%\.racepulse` on your PC, and Settings › Sessions deletes them. A lap you save as a file goes in the `lap-exports` folder in `%USERPROFILE%\.racepulse` and leaves your PC only if you send it. A `.lap` file carries your in-game driver name.
 
 ### Limited app usage analytics
 
