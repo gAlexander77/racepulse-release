@@ -10,6 +10,8 @@
 
 RacePulse gives you real-time telemetry overlays for sim racing. Lightweight, modular widgets that float over your game for speed, throttle/brake inputs, lap times, fuel, standings, and more. Auto-detects iRacing, Assetto Corsa Competizione, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, F1 25, and F1 24. Single `.exe`, no installer.
 
+**Main Application**
+
 ![RacePulse Preview](site/static/assets/application-preview.gif)
 
 If RacePulse improves your setup, please consider giving this repo a star. It helps more sim racers discover the project.
