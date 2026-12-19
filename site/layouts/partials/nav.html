@@ -1,4 +1,4 @@
-<nav class="bar">
+<nav class="bar" aria-label="Main">
   <a class="brand" href="{{ .Site.BaseURL }}">
     <span class="word">RACE<i>PULSE</i></span>
     <svg class="mark" viewBox="0 0 92 92" fill="currentColor" aria-hidden="true">
@@ -12,6 +12,9 @@
     {{ end }}
   </ul>
   <a class="btn btn--primary" href="{{ .Site.Params.downloadURL }}" data-download-location="nav_desktop">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/>
+    </svg>
     Download
   </a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-mobile" aria-label="Toggle navigation menu">
@@ -42,6 +45,13 @@
     }
     btn.addEventListener('click', function () {
       setOpen(!menu.classList.contains('open'));
+    });
+    window.matchMedia('(max-width: 1040px)').addEventListener('change', function () { setOpen(false); });
+    document.addEventListener('click', function (e) {
+      if (!menu.contains(e.target) && !btn.contains(e.target)) setOpen(false);
+    });
+    document.addEventListener('focusin', function (e) {
+      if (!menu.contains(e.target) && e.target !== btn) setOpen(false);
     });
     menu.addEventListener('click', function (e) {
       if (e.target.tagName === 'A') setOpen(false);

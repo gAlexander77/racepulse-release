@@ -34,17 +34,6 @@ That's the whole setup. RacePulse reads the shared memory interface built into L
 
 LMU supports all 16 RacePulse widgets:
 
-### Core Widgets
-
-- **Speed** — Live speed in KPH or MPH
-- **Gear** — Large gear indicator for peripheral visibility
-- **RPM** — The number, or a row of rev lights
-- **Lap Times** — Current lap, last lap, and personal best
-- **Delta** — Real-time delta to best lap using sector split comparison
-- **Inputs** — Throttle, brake, and clutch as vertical bars
-- **Fuel** — Fuel remaining with estimated laps of fuel, plus optional fuel to finish and fuel to add
-- **G-Force** — 2D lateral and longitudinal G-force visualization
-
 ### Advanced Widgets
 
 - **[Telemetry Core](/widgets/telemetry-core/)** — Combined display with rev lights, gear, and readouts you choose, such as speed, RPM, position, class position, time left, ERS, and track temperature
@@ -57,6 +46,17 @@ LMU supports all 16 RacePulse widgets:
 - **[Flag Panel](/widgets/flag-panel/)** — An LED flag box that lights with LMU's flag: green, yellow (including a local yellow on your part of the track), blue, checkered, and FCY during a full course yellow. Run a second one with Flag Panel II.
 
 > **Note:** On LMU online servers, Relative and Standings show each driver's country flag. LMU sends no nationality in single-player sessions, so those show no flags.
+
+### Core Widgets
+
+- **Speed** — Live speed in KPH or MPH
+- **Gear** — Large gear indicator for peripheral visibility
+- **RPM** — The number, or a row of rev lights
+- **Lap Times** — Current lap, last lap, and personal best
+- **Delta** — Real-time delta to best lap using sector split comparison
+- **Inputs** — Throttle, brake, and clutch as vertical bars
+- **Fuel** — Fuel remaining with estimated laps of fuel, plus optional fuel to finish and fuel to add
+- **G-Force** — 2D lateral and longitudinal G-force visualization
 
 ## LMU-Specific Telemetry
 

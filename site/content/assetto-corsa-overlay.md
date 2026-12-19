@@ -35,6 +35,14 @@ No setup inside Assetto Corsa or its launcher is required. AC is detected once a
 
 Assetto Corsa supports 12 of the 16 RacePulse widgets:
 
+### Advanced Widgets
+
+- **[Telemetry Core](/widgets/telemetry-core/)** — All-in-one display with rev lights, gear, and readouts you choose, such as speed, RPM, position, track temperature, and lap count. AC doesn't send elapsed session time, so that reading shows a dash.
+- **[Inputs Telemetry](/widgets/inputs-telemetry/)** — Live scrolling graph of throttle and brake inputs with pedal bars, a steering wheel, gear, and speed
+- **[Track Map](/widgets/track-map/)** — The circuit's shape with its turns numbered, the turn you're coming to under it, and your car on it (Assetto Corsa doesn't send the other cars)
+- **[Lap Log](/widgets/lap-log/)** — Every lap you drive with its delta and sectors, under your best lap, with the track's readable name
+- **[Flag Panel](/widgets/flag-panel/)** — An LED flag box that lights with Assetto Corsa's flag: green, yellow, blue, white, black, the meatball, and checkered. Run a second one with Flag Panel II.
+
 ### Core Widgets
 
 - **Speed** — Live speed readout in KPH or MPH
@@ -44,14 +52,6 @@ Assetto Corsa supports 12 of the 16 RacePulse widgets:
 - **Inputs** — Throttle, brake, and clutch as vertical bars
 - **Fuel** — Fuel remaining with estimated laps
 - **G-Force** — 2D lateral and longitudinal G-force dot
-
-### Advanced Widgets
-
-- **[Telemetry Core](/widgets/telemetry-core/)** — All-in-one display with rev lights, gear, and readouts you choose, such as speed, RPM, position, track temperature, and lap count. AC doesn't send elapsed session time, so that reading shows a dash.
-- **[Inputs Telemetry](/widgets/inputs-telemetry/)** — Live scrolling graph of throttle and brake inputs with pedal bars, a steering wheel, gear, and speed
-- **[Track Map](/widgets/track-map/)** — The circuit's shape with its turns numbered, the turn you're coming to under it, and your car on it (Assetto Corsa doesn't send the other cars)
-- **[Lap Log](/widgets/lap-log/)** — Every lap you drive with its delta and sectors, under your best lap, with the track's readable name
-- **[Flag Panel](/widgets/flag-panel/)** — An LED flag box that lights with Assetto Corsa's flag: green, yellow, blue, white, black, the meatball, and checkered. Run a second one with Flag Panel II.
 
 ### Not Available
 

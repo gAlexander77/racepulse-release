@@ -1,0 +1,26 @@
+{{- /* These three pictures are the first things the homepage paints, so each is a lighter copy:
+       acc-overlay-preview.webp is the .jpg still as WebP (quality 80), and the -480w and -720w
+       widgets are the widgets/ originals at twice their largest size here (quality 88).
+       Make them again when an original changes. The .jpg stays for sharing and the game page. */}}
+<figure class="rig">
+  <div class="rig-stage">
+    <div class="monitor">
+      <video playsinline muted loop disablepictureinpicture disableremoteplayback preload="none" width="1280" height="720"
+             poster="{{ "assets/acc-overlay-preview.webp" | absURL }}"
+             aria-label="RacePulse Inputs Telemetry in Assetto Corsa Competizione at Spa-Francorchamps">
+        <source src="{{ "assets/acc-overlay-preview.mp4" | absURL }}" type="video/mp4">
+        <img src="{{ "assets/acc-overlay-preview.webp" | absURL }}" alt="RacePulse overlays in Assetto Corsa Competizione">
+      </video>
+    </div>
+    <img class="float track-map" src="{{ "assets/widgets/track-map-numbers-480w.webp" | absURL }}"
+         width="480" height="481" alt="RacePulse Track Map widget showing the turns and car numbers at Spa-Francorchamps">
+    <img class="float relative" src="{{ "assets/widgets/relative-720w.webp" | absURL }}"
+         width="720" height="319" alt="RacePulse Relative widget showing nearby drivers and their gaps in iRacing">
+  </div>
+  <figcaption>
+    <div class="rig-label">
+      <a href="{{ "acc-overlay/" | absURL }}">ACC footage</a>
+      <a href="{{ "features/#widget-support-by-game" | absURL }}">Sample widgets</a>
+    </div>
+  </figcaption>
+</figure>

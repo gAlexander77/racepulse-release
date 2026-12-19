@@ -110,6 +110,10 @@
   <link rel="preload" href="{{ "fonts/inter-tight-latin.woff2" | absURL }}" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="{{ "fonts/jetbrains-mono-latin.woff2" | absURL }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ "css/style.css" | absURL }}">
+  {{ if .IsHome }}
+    <link rel="preload" as="image" type="image/webp" fetchpriority="high" href="{{ "assets/acc-overlay-preview.webp" | absURL }}">
+    <link rel="stylesheet" href="{{ "css/home.css" | absURL }}">
+  {{ end }}
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -144,6 +148,9 @@
       });
     })();
   </script>
+  {{ if or .IsHome (in .RawContent "<video") }}
+    <script type="module" src="{{ "js/previews.js" | absURL }}"></script>
+  {{ end }}
   {{ partial "analytics.html" . }}
 </body>
 </html>

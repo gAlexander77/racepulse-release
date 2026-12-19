@@ -31,16 +31,6 @@ If Windows Firewall asks to allow RacePulse, click Allow. RacePulse only listens
 
 F1 24 supports 15 of the 16 RacePulse widgets:
 
-### Core Widgets
-
-- **Speed** — Live speed in KPH or MPH
-- **Gear** — Large gear indicator for peripheral visibility
-- **RPM** — The number, or a row of rev lights in F1's green, red, and blue if you like
-- **Lap Times** — Current lap, last lap, and personal best, with an optional strike-through when F1 invalidates your lap
-- **Inputs** — Throttle, brake, and clutch as vertical bars
-- **Fuel** — Fuel remaining with estimated laps
-- **G-Force** — 2D lateral and longitudinal G-force dot
-
 ### Advanced Widgets
 
 - **[Telemetry Core](/widgets/telemetry-core/)** — Combined display with rev lights, gear, and readouts you choose, such as speed, RPM, position, time left, elapsed time, ERS, and lap count
@@ -51,6 +41,16 @@ F1 24 supports 15 of the 16 RacePulse widgets:
 - **[Track Map](/widgets/track-map/)** — The circuit's shape with its turns numbered, the turn you're coming to under it, and every car on it
 - **[Lap Log](/widgets/lap-log/)** — Every lap you drive with its delta, sectors, and lap validity, under the session best and your best
 - **[Flag Panel](/widgets/flag-panel/)** — An LED flag box that lights with F1 24's flag: green, yellow (including a local yellow on your part of the track), blue, and SC and VSC under the safety car and virtual safety car. Run a second one with Flag Panel II.
+
+### Core Widgets
+
+- **Speed** — Live speed in KPH or MPH
+- **Gear** — Large gear indicator for peripheral visibility
+- **RPM** — The number, or a row of rev lights in F1's green, red, and blue if you like
+- **Lap Times** — Current lap, last lap, and personal best, with an optional strike-through when F1 invalidates your lap
+- **Inputs** — Throttle, brake, and clutch as vertical bars
+- **Fuel** — Fuel remaining with estimated laps
+- **G-Force** — 2D lateral and longitudinal G-force dot
 
 ### Not Available
 

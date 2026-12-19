@@ -212,8 +212,8 @@ Yes. From version 0.4.1, RacePulse can show its widgets inside your VR headset i
 
 RacePulse has **16 overlay widgets**:
 
-- **Core (8):** Speed, Gear, RPM, Lap Times, Delta, Inputs, Fuel, G-Force (listed as Basic in the app)
 - **Advanced (8):** Telemetry Core (all-in-one display), Inputs Telemetry (scrolling input graph), Flat Track Map (car positions), Track Map (the circuit with its turns and cars), Relative (nearby drivers with gaps), Standings (the whole field by class, in six layouts), Lap Log (every lap with its delta), Flag Panel (an LED flag box; turn on Flag Panel II for a second one)
+- **Core (8):** Speed, Gear, RPM, Lap Times, Delta, Inputs, Fuel, G-Force (listed as Basic in the app)
 
 See the full [features page](/features/) for details on each widget.
 
