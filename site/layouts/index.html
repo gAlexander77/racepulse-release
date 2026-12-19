@@ -117,7 +117,7 @@
         <source src="{{ "assets/application-preview.mp4" | absURL }}?v={{ .Site.Params.videoUploadDate }}" type="video/mp4">
         <img src="{{ "assets/application-preview.gif" | absURL }}?v={{ .Site.Params.videoUploadDate }}"
              alt="RacePulse widget gallery with live previews of sim racing telemetry overlays, their on/off switches, and Customize buttons"
-             width="1000" height="540">
+             width="1000" height="540" loading="lazy">
       </video>
       <figcaption>
         <span>Telemetry overlay for sim racers</span>
@@ -152,6 +152,7 @@
       "label" "RacePulse Standings, Flat Map, and Inputs Telemetry widgets running together as overlays in Le Mans Ultimate at Laguna Seca")
     (dict
       "id" "preview-acc" "game" "ACC" "guide" "acc-overlay/" "clip" "acc-overlay-preview"
+      "poster" "assets/acc-overlay-preview.webp"
       "caption" "Inputs Telemetry · Spa-Francorchamps"
       "label" "RacePulse Inputs Telemetry in Assetto Corsa Competizione at Spa-Francorchamps")
     (dict

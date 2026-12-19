@@ -3,14 +3,26 @@
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
 const clips = document.querySelectorAll('main video');
 const visible = new Set();
+const stills = new WeakMap();
 
-function syncPlayback(clip) {
-  if (visible.has(clip) && !motion.matches && !navigator.connection?.saveData) {
-    clip.muted = true;
-    clip.play().catch(() => {});
-  } else {
-    clip.pause();
+// A clip waits for its own poster. On a slow connection the video would otherwise download
+// alongside the still, and the still is what the visitor sees first.
+function stillLoaded(clip) {
+  if (!stills.has(clip)) {
+    const still = new Image();
+    still.src = clip.poster;
+    stills.set(clip, still.decode().catch(() => {}));  // a missing poster must not hold the clip
   }
+  return stills.get(clip);
+}
+
+async function syncPlayback(clip) {
+  const wanted = () => visible.has(clip) && !motion.matches && !navigator.connection?.saveData;
+  if (!wanted()) return clip.pause();
+  await stillLoaded(clip);
+  if (!wanted()) return;
+  clip.muted = true;
+  clip.play().catch(() => {});
 }
 
 if ('IntersectionObserver' in window) {
