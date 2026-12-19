@@ -34,17 +34,6 @@ That's it. No shared memory plugins to install, no ports to configure, no config
 
 iRacing has full support for all 16 RacePulse widgets:
 
-### Core Widgets
-
-- **Speed** — Live speed in KPH or MPH, with optional session top speed and pit limiter state
-- **Gear** — Large, bold gear indicator visible in peripheral vision
-- **RPM** — The number, or a row of rev lights that scale to each car's redline
-- **Lap Times** — Current lap, last lap, and personal best
-- **Delta** — Real-time delta to your best lap (green = faster, red = slower), with dashes while iRacing marks the delta invalid
-- **Inputs** — Throttle, brake, and clutch as vertical bars
-- **Fuel** — Fuel remaining with estimated laps of fuel, plus optional fuel to finish and fuel to add
-- **G-Force** — 2D lateral and longitudinal G-force dot
-
 ### Advanced Widgets
 
 - **[Telemetry Core](/widgets/telemetry-core/)** — All-in-one display with animated rev lights, gear, and readouts you choose, such as speed, RPM, race position, track temperature, elapsed time, and lap count
@@ -57,6 +46,17 @@ iRacing has full support for all 16 RacePulse widgets:
 - **[Flag Panel](/widgets/flag-panel/)** — An LED flag box that lights with iRacing's flag: green, yellow, blue, white on the last lap, red, black, the meatball, debris, checkered, and SC during a caution. Run a second one with Flag Panel II.
 
 > **Note:** iRating, safety rating, license class, and who's talking are iRacing-only parts of Relative and Standings. Country flags come from each driver's profile flair. Projected iRating change is in beta.
+
+### Core Widgets
+
+- **Speed** — Live speed in KPH or MPH, with optional session top speed and pit limiter state
+- **Gear** — Large, bold gear indicator visible in peripheral vision
+- **RPM** — The number, or a row of rev lights that scale to each car's redline
+- **Lap Times** — Current lap, last lap, and personal best
+- **Delta** — Real-time delta to your best lap (green = faster, red = slower), with dashes while iRacing marks the delta invalid
+- **Inputs** — Throttle, brake, and clutch as vertical bars
+- **Fuel** — Fuel remaining with estimated laps of fuel, plus optional fuel to finish and fuel to add
+- **G-Force** — 2D lateral and longitudinal G-force dot
 
 ## Customization
 

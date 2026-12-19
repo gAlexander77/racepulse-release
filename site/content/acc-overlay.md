@@ -35,6 +35,14 @@ No plugins to enable, no ports to configure. ACC can't be detected from the main
 
 ACC supports 13 of the 16 RacePulse widgets:
 
+### Advanced Widgets
+
+- **[Telemetry Core](/widgets/telemetry-core/)** — Combined display with rev lights, gear, and readouts you choose, such as speed, RPM, position, track temperature, and lap count. ACC doesn't send elapsed session time, so that reading shows a dash.
+- **[Inputs Telemetry](/widgets/inputs-telemetry/)** — Scrolling input graph with pedal bars, a steering wheel, gear, and speed. ABS can color the brake line.
+- **[Track Map](/widgets/track-map/)** — The circuit's shape with its turns numbered, the turn you're coming to under it, and your car on it (the other cars show in iRacing, LMU, and F1)
+- **[Lap Log](/widgets/lap-log/)** — Every lap you drive with its delta, sectors, and lap validity, under your best lap
+- **[Flag Panel](/widgets/flag-panel/)** — An LED flag box that lights with ACC's flag: green, yellow, blue, white, red, black, the meatball, and checkered. Run a second one with Flag Panel II.
+
 ### Core Widgets
 
 - **Speed** — Live speed in KPH or MPH
@@ -45,14 +53,6 @@ ACC supports 13 of the 16 RacePulse widgets:
 - **Inputs** — Throttle, brake, and clutch as vertical bars
 - **Fuel** — Fuel remaining with estimated laps of fuel
 - **G-Force** — 2D lateral and longitudinal G-force visualization
-
-### Advanced Widgets
-
-- **[Telemetry Core](/widgets/telemetry-core/)** — Combined display with rev lights, gear, and readouts you choose, such as speed, RPM, position, track temperature, and lap count. ACC doesn't send elapsed session time, so that reading shows a dash.
-- **[Inputs Telemetry](/widgets/inputs-telemetry/)** — Scrolling input graph with pedal bars, a steering wheel, gear, and speed. ABS can color the brake line.
-- **[Track Map](/widgets/track-map/)** — The circuit's shape with its turns numbered, the turn you're coming to under it, and your car on it (the other cars show in iRacing, LMU, and F1)
-- **[Lap Log](/widgets/lap-log/)** — Every lap you drive with its delta, sectors, and lap validity, under your best lap
-- **[Flag Panel](/widgets/flag-panel/)** — An LED flag box that lights with ACC's flag: green, yellow, blue, white, red, black, the meatball, and checkered. Run a second one with Flag Panel II.
 
 ### Partial Support
 

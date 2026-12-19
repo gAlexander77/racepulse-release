@@ -25,42 +25,6 @@ RacePulse auto-detects the running game and begins capturing telemetry. Multiple
 - Real-time update pipeline for responsive overlays
 - Automatic game detection — no manual game selection required
 
-## Core Widgets
-
-Standalone, always-on-top widget overlays that float over your game. The app lists these eight under Basic.
-
-### Speed
-
-Live speed in KPH or MPH, as a number or a small pill. Optional top speed for the session and a pit limiter state.
-
-### Gear
-
-Large, bold indicator visible in peripheral vision, with its own colors for neutral and reverse.
-
-### RPM
-
-The number (7840 or 7.8k), or a row of 8 to 15 rev lights with the number under them. The pit limiter can flash every light together.
-
-### Lap Times
-
-Current, last, and best lap, in rows, with a large current lap, or on one line. Optional last-vs-best and a 5-second hold of the lap you just finished.
-
-### Delta
-
-Real-time delta to best lap (green = faster, red = slower). iRacing, Le Mans Ultimate, ACC, and Assetto Corsa EVO.
-
-### Inputs
-
-Throttle, brake, and clutch as vertical bars, with percentages.
-
-### Fuel
-
-Fuel left and laps left, with fuel use averaged over your recent laps (pit and refueling laps are left out). Optional fuel per lap, a fuel bar, fuel to finish, a SAFE, TIGHT, or SHORT status, and fuel to add at your next stop.
-
-### G-Force
-
-2D lateral and longitudinal G-force visualization, with rings at 1 g and 2 g, a fading trail, and optional peaks for the lap.
-
 ## Advanced Widgets
 
 Each of these has its own page with pictures, and all 16 widgets are on [Widgets](/widgets/).
@@ -115,15 +79,51 @@ An LED flag box that lights with the flag the sim is showing you, like a hardwar
 
 More about the [Flag Panel](/widgets/flag-panel/), with a picture of every flag.
 
+## Core Widgets
+
+Standalone, always-on-top widget overlays that float over your game. The app lists these eight under Basic.
+
+### Speed
+
+Live speed in KPH or MPH, as a number or a small pill. Optional top speed for the session and a pit limiter state.
+
+### Gear
+
+Large, bold indicator visible in peripheral vision, with its own colors for neutral and reverse.
+
+### RPM
+
+The number (7840 or 7.8k), or a row of 8 to 15 rev lights with the number under them. The pit limiter can flash every light together.
+
+### Lap Times
+
+Current, last, and best lap, in rows, with a large current lap, or on one line. Optional last-vs-best and a 5-second hold of the lap you just finished.
+
+### Delta
+
+Real-time delta to best lap (green = faster, red = slower). iRacing, Le Mans Ultimate, ACC, and Assetto Corsa EVO.
+
+### Inputs
+
+Throttle, brake, and clutch as vertical bars, with percentages.
+
+### Fuel
+
+Fuel left and laps left, with fuel use averaged over your recent laps (pit and refueling laps are left out). Optional fuel per lap, a fuel bar, fuel to finish, a SAFE, TIGHT, or SHORT status, and fuel to add at your next stop.
+
+### G-Force
+
+2D lateral and longitudinal G-force visualization, with rings at 1 g and 2 g, a fading trail, and optional peaks for the lap.
+
 ## Widget Support by Game
 
 | Widget | iRacing | Le Mans Ultimate | F1 25 / F1 24 | ACC | Assetto Corsa | Assetto Corsa EVO |
 | --- | --- | --- | --- | --- | --- | --- |
-| Speed, Gear, RPM, Lap Times, Inputs, Fuel, G-Force | Yes | Yes | Yes | Yes | Yes | Yes |
-| Delta | Yes | Yes | No | Yes | No | Yes |
 | Telemetry Core, Inputs Telemetry, Lap Log, Flag Panel | Yes | Yes | Yes | Yes | Yes | Yes |
 | Flat Track Map, Relative, Standings | Yes | Yes | Yes | No | No | No |
 | Track Map | Yes | Yes | Yes | Your car only | Your car only | Your car only |
+| Speed, Gear, RPM, Lap Times, Inputs, Fuel, G-Force | Yes | Yes | Yes | Yes | Yes | Yes |
+| Delta | Yes | Yes | No | Yes | No | Yes |
 
 F1 and Assetto Corsa don't send a live delta, so Delta isn't offered there. Some settings also depend on the game, such as iRating and license in Relative (iRacing only). Each widget card shows the sims it works in, and settings that only some sims support are marked with those sims.
 

@@ -277,6 +277,10 @@
   <div class="shell-narrow">
     <div class="feat-list">
       <div class="row">
+        <div class="ttl">Advanced widgets</div>
+        <div class="desc">Standings shows the whole field by class in six layouts. Lap Log keeps every lap with its delta. Relative shows nearby drivers, gaps, and country flags. Flag Panel lights up with the flag like an LED flag box. Track Map draws the circuit with its turns. Telemetry Core, Inputs Telemetry, and Flat Track Map round it out.</div>
+      </div>
+      <div class="row">
         <div class="ttl">Modular widgets</div>
         <div class="desc">Speed, gear, RPM, delta, inputs, fuel, G-force, and more. Each one is an independent window you can move anywhere on screen.</div>
       </div>
@@ -295,10 +299,6 @@
       <div class="row">
         <div class="ttl">Every sim, one app</div>
         <div class="desc">Launch any supported game and RacePulse picks it up automatically. One app, every title, no profiles to juggle.</div>
-      </div>
-      <div class="row">
-        <div class="ttl">Advanced widgets</div>
-        <div class="desc">Standings shows the whole field by class in six layouts. Lap Log keeps every lap with its delta. Relative shows nearby drivers, gaps, and country flags. Flag Panel lights up with the flag like an LED flag box. Track Map draws the circuit with its turns. Telemetry Core, Inputs Telemetry, and Flat Track Map round it out.</div>
       </div>
       <div class="row">
         <div class="ttl">{{ .Site.Params.downloadSizeMB }}&nbsp;MB. That's&nbsp;it.</div>
@@ -320,15 +320,8 @@
     <h2>16 Widgets</h2>
   </div>
 
-  <div class="widgets-grid">
-    {{ partial "home-widget.html" (dict "link" "features/#speed" "image" "speed" "name" "Speed" "desc" "Live speed readout in your choice of units.") }}
-    {{ partial "home-widget.html" (dict "link" "features/#gear" "image" "gear" "name" "Gear" "desc" "Big, easy-to-read gear indicator.") }}
-    {{ partial "home-widget.html" (dict "link" "features/#rpm" "image" "rpm" "name" "RPM" "desc" "The number, or a row of rev lights.") }}
-    {{ partial "home-widget.html" (dict "link" "features/#lap-times" "image" "lap-times" "name" "Lap times" "desc" "Current, last, and best lap.") }}
-    {{ partial "home-widget.html" (dict "link" "features/#delta" "image" "delta" "name" "Delta" "desc" "Are you up or down on your best? See it live.") }}
-    {{ partial "home-widget.html" (dict "link" "features/#inputs" "image" "inputs" "name" "Inputs" "desc" "Live throttle, brake, and clutch bars.") }}
-    {{ partial "home-widget.html" (dict "link" "features/#fuel" "image" "fuel" "name" "Fuel" "desc" "Fuel left, laps left, and what to add to finish.") }}
-    {{ partial "home-widget.html" (dict "link" "features/#g-force" "image" "g-force" "name" "G-Force" "desc" "Watch your cornering and braking forces.") }}
+  <h3 class="widget-group" id="advanced-widgets">Advanced</h3>
+  <div class="widgets-grid" role="group" aria-labelledby="advanced-widgets">
     {{ partial "home-widget.html" (dict "link" "widgets/telemetry-core/" "image" "telemetry-core" "name" "Telemetry Core" "desc" "Rev lights, gear, and the readings you pick in one view.") }}
     {{ partial "home-widget.html" (dict "link" "widgets/inputs-telemetry/" "image" "inputs-telemetry" "name" "Inputs Telemetry" "desc" "Scrolling graph of your pedal traces, with a steering wheel.") }}
     {{ partial "home-widget.html" (dict "link" "widgets/flat-track-map/" "image" "flat-track-map" "name" "Flat Track Map" "desc" "Every car on one line of the lap, across or down the screen.") }}
@@ -337,6 +330,18 @@
     {{ partial "home-widget.html" (dict "link" "widgets/standings/" "image" "standings" "name" "Standings" "desc" "The whole field by class, in six layouts.") }}
     {{ partial "home-widget.html" (dict "link" "widgets/lap-log/" "image" "lap-log" "name" "Lap Log" "desc" "Every lap with its delta, under your best and the session best.") }}
     {{ partial "home-widget.html" (dict "link" "widgets/flag-panel/" "image" "flag-panel-yellow" "name" "Flag Panel" "desc" "An LED flag box that lights with the flag. Run two.") }}
+  </div>
+
+  <h3 class="widget-group" id="basic-widgets">Basic</h3>
+  <div class="widgets-grid widgets-grid--basic" role="group" aria-labelledby="basic-widgets">
+    {{ partial "home-widget.html" (dict "link" "features/#speed" "image" "speed" "name" "Speed" "desc" "Live speed readout in your choice of units.") }}
+    {{ partial "home-widget.html" (dict "link" "features/#gear" "image" "gear" "name" "Gear" "desc" "Big, easy-to-read gear indicator.") }}
+    {{ partial "home-widget.html" (dict "link" "features/#rpm" "image" "rpm" "name" "RPM" "desc" "The number, or a row of rev lights.") }}
+    {{ partial "home-widget.html" (dict "link" "features/#lap-times" "image" "lap-times" "name" "Lap times" "desc" "Current, last, and best lap.") }}
+    {{ partial "home-widget.html" (dict "link" "features/#delta" "image" "delta" "name" "Delta" "desc" "Are you up or down on your best? See it live.") }}
+    {{ partial "home-widget.html" (dict "link" "features/#inputs" "image" "inputs" "name" "Inputs" "desc" "Live throttle, brake, and clutch bars.") }}
+    {{ partial "home-widget.html" (dict "link" "features/#fuel" "image" "fuel" "name" "Fuel" "desc" "Fuel left, laps left, and what to add to finish.") }}
+    {{ partial "home-widget.html" (dict "link" "features/#g-force" "image" "g-force" "name" "G-Force" "desc" "Watch your cornering and braking forces.") }}
   </div>
 </section>
 
