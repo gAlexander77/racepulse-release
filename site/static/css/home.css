@@ -51,7 +51,8 @@
   font: 650 13px/1 var(--mono);
   letter-spacing: .17em;
 }
-.hero-kicker svg { color: var(--red); margin-left: 14px; }
+/* The blip's spike is taller than the line's box, as it is in the logo. */
+.hero-kicker svg { color: var(--red); margin-left: 14px; overflow: visible; }
 .hero .line {
   display: block;
   transform: skewX(-7deg);
