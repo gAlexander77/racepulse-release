@@ -74,7 +74,7 @@
 </header>
 
 {{- /* Keep poster, source and fallback markup. Playback respects motion preferences. */}}
-{{ $content := replace .Content "playsinline autoplay muted loop preload=\"metadata\"" "playsinline controls muted loop preload=\"none\"" | safeHTML }}
+{{ $content := replace .Content "playsinline autoplay muted loop preload=\"metadata\"" "playsinline muted loop disablepictureinpicture disableremoteplayback preload=\"none\"" | safeHTML }}
 <section class="dark-panel">
   {{ if $hasToc }}
     <div class="content-with-toc">

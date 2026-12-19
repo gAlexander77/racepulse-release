@@ -1,31 +1,38 @@
-// Start the main preview when it comes into view. Only resume a clip if
-// we paused it ourselves, leaving the viewer's own pause choice intact.
+// Loop the visible previews in place. Leave the poster in place if autoplay
+// is blocked or the visitor has requested reduced motion or data usage.
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
 const clips = document.querySelectorAll('main video');
-if ('IntersectionObserver' in window && clips.length) {
-  const resume = new WeakSet();
-  if (!motion.matches && !navigator.connection?.saveData) {
-    for (const clip of document.querySelectorAll('.rig video, .prose video, #preview-0 video')) {
-      resume.add(clip);
-    }
+const visible = new Set();
+
+function syncPlayback(clip) {
+  if (visible.has(clip) && !motion.matches && !navigator.connection?.saveData) {
+    clip.muted = true;
+    clip.play().catch(() => {});
+  } else {
+    clip.pause();
   }
+}
+
+if ('IntersectionObserver' in window) {
   const observer = new IntersectionObserver(entries => {
-    for (const entry of entries) {
-      const clip = entry.target;
-      if (entry.isIntersecting) {
-        if (resume.delete(clip)) clip.play().catch(() => {});
-      } else if (!clip.paused) {
-        if (!clip.closest('[hidden]')) resume.add(clip);
-        clip.pause();
-      }
-    }
-  }, { threshold: 0.15 });
-  for (const clip of clips) observer.observe(clip);
-  motion.addEventListener('change', () => {
-    if (!motion.matches) return;
-    for (const clip of clips) {
-      resume.delete(clip);
-      clip.pause();
+    for (const { target, isIntersecting } of entries) {
+      if (isIntersecting) visible.add(target);
+      else visible.delete(target);
+      syncPlayback(target);
     }
   });
+  for (const clip of clips) observer.observe(clip);
+} else {
+  for (const clip of clips) {
+    visible.add(clip);
+    syncPlayback(clip);
+  }
+}
+motion.addEventListener('change', () => visible.forEach(syncPlayback));
+
+const stage = document.querySelector('.rig-stage');
+if (stage) {
+  const footage = stage.querySelector('video');
+  footage.addEventListener('playing', () => stage.classList.add('playing'));
+  footage.addEventListener('pause', () => stage.classList.remove('playing'));
 }
