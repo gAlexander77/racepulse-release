@@ -73,20 +73,25 @@
   </div>
 </header>
 
-<section class="dark-panel" style="padding-top: 80px;">
+{{- /* Keep poster, source and fallback markup. Playback respects motion preferences. */}}
+{{ $content := replace .Content "playsinline autoplay muted loop preload=\"metadata\"" "playsinline controls muted loop preload=\"none\"" | safeHTML }}
+<section class="dark-panel">
   {{ if $hasToc }}
     <div class="content-with-toc">
-      <div class="prose">{{ .Content }}</div>
+      <div class="prose">{{ $content }}</div>
       <aside class="toc" aria-label="On this page">
         <details open>
           <summary>On this page</summary>
           {{ .TableOfContents }}
         </details>
       </aside>
+      <script>
+        if (matchMedia("(max-width: 980px)").matches) document.querySelector(".content-with-toc > .toc details").open = false;
+      </script>
     </div>
   {{ else }}
     <div class="shell-narrow">
-      <div class="prose">{{ .Content }}</div>
+      <div class="prose">{{ $content }}</div>
     </div>
   {{ end }}
 </section>

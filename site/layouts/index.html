@@ -15,23 +15,101 @@
   }
 }
 </script>
-<div class="scroll-progress" aria-hidden="true"></div>
-
-<!-- ═══ HERO ═══ -->
 <header class="hero">
-  <div class="hero-eyebrow">
-    <span class="red-bar"></span>
-    <span>Telemetry overlay for sim racers</span>
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <h1>
+        <span class="hero-kicker">Real-time
+          <svg viewBox="0 0 122 20" width="122" height="20" fill="none" aria-hidden="true">
+            <path d="M0 10h26l4-5 5 12L41 1l4 12 4-3h73" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </span>
+        <span class="line">Sim racing</span>
+        <span class="line accent">Telemetry</span>
+        <span class="line">Overlays.</span>
+      </h1>
+      <p class="hero-lede">Lightweight, modular telemetry widgets that float over your game. Speed, inputs, lap times, fuel — everything you need at a glance.</p>
+      <div class="hero-actions">
+        <a class="btn btn--primary" href="{{ .Site.Params.downloadURL }}" data-download-location="home_hero">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true">
+            <path d="M0 0h8.25v8.25H0zm9.75 0H18v8.25H9.75zM0 9.75h8.25V18H0zm9.75 0H18V18H9.75z"/>
+          </svg>
+          Download free
+        </a>
+        <a class="btn btn--ghost" href="#previews">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M4 2.5v13L15 9Z"/></svg>
+          App preview
+        </a>
+      </div>
+      <p class="hero-info">Windows 10 / 11 <span>·</span> {{ .Site.Params.downloadSizeMB }} MB <span>·</span> v{{ .Site.Params.appVersion }}</p>
+    </div>
+    {{ partial "rig.html" . }}
   </div>
+</header>
 
-  <div class="hero-headline">
-    <h1>
-      <span class="line line-1">Real-time</span>
-      <span class="line line-2">sim&nbsp;racing</span>
-      <span class="line line-3"><span class="accent">telemetry</span> overlays.</span>
-    </h1>
-    <div class="hero-headline-frame">
-      <video playsinline autoplay muted loop preload="metadata" width="1280" height="690"
+<section class="stats" aria-label="At a glance">
+  <div class="stats-inner">
+    <a href="#games">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="17"/><circle cx="20" cy="20" r="3"/>
+        <path d="M4 16c8-5 24-5 32 0M4 20c9 0 13 5 13 16m6 0c0-11 4-16 13-16M20 3v5"/>
+      </svg>
+      <span><b>7</b> Games supported</span>
+    </a>
+    <a href="{{ "widgets/" | absURL }}">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M4 4h13v13H4zM23 4h13v13H23zM4 23h13v13H4zM23 23h13v13H23z"/>
+      </svg>
+      <span><b>16</b> Overlay widgets</span>
+    </a>
+    <a href="#requirements">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M20 3v22m-9-9 9 9 9-9M5 26v9h30v-9"/>
+      </svg>
+      <span><b>{{ .Site.Params.downloadSizeMB }}<small> MB</small></b> Download size</span>
+    </a>
+    <a href="{{ "install/" | absURL }}">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <path d="m3 20 17-17h16v16L19 36Z"/><circle cx="28" cy="11" r="2.5"/>
+      </svg>
+      <span><b>$0</b> Free, no account</span>
+    </a>
+  </div>
+</section>
+
+<section id="previews" class="panel previews" aria-labelledby="gallery-heading">
+  <div class="preview-copy">
+    <div class="sec-head">
+      <span class="num">In action</span>
+      <h2 id="gallery-heading">Inside RacePulse</h2>
+    </div>
+    <div class="preview-choices" role="group" aria-label="Choose a video preview" hidden>
+      <button type="button" aria-controls="preview-0" aria-pressed="true">
+        <span>01</span> Widget gallery
+        <svg viewBox="0 0 12 14" width="12" height="14" fill="currentColor" aria-hidden="true"><path d="M1 1v12l10-6Z"/></svg>
+      </button>
+      <button type="button" aria-controls="preview-1" aria-pressed="false">
+        <span>02</span> Widget customization
+        <svg viewBox="0 0 12 14" width="12" height="14" fill="currentColor" aria-hidden="true"><path d="M1 1v12l10-6Z"/></svg>
+      </button>
+      <button type="button" aria-controls="preview-2" aria-pressed="false">
+        <span>03</span> iRacing
+        <svg viewBox="0 0 12 14" width="12" height="14" fill="currentColor" aria-hidden="true"><path d="M1 1v12l10-6Z"/></svg>
+      </button>
+      <button type="button" aria-controls="preview-3" aria-pressed="false">
+        <span>04</span> Le Mans Ultimate
+        <svg viewBox="0 0 12 14" width="12" height="14" fill="currentColor" aria-hidden="true"><path d="M1 1v12l10-6Z"/></svg>
+      </button>
+      <button type="button" aria-controls="preview-4" aria-pressed="false">
+        <span>05</span> Virtual reality
+        <svg viewBox="0 0 12 14" width="12" height="14" fill="currentColor" aria-hidden="true"><path d="M1 1v12l10-6Z"/></svg>
+      </button>
+    </div>
+    <a class="text-link" href="{{ "features/" | absURL }}">See what's inside →</a>
+  </div>
+  <div class="preview-stage">
+    <figure id="preview-0">
+      <video playsinline controls muted loop preload="none" width="1280" height="690"
              poster="{{ "assets/application-preview.jpg" | absURL }}?v={{ .Site.Params.videoUploadDate }}"
              aria-label="RacePulse widget gallery with live previews of sim racing telemetry overlays, their on/off switches, and Customize buttons">
         <source src="{{ "assets/application-preview.mp4" | absURL }}?v={{ .Site.Params.videoUploadDate }}" type="video/mp4">
@@ -39,128 +117,79 @@
              alt="RacePulse widget gallery with live previews of sim racing telemetry overlays, their on/off switches, and Customize buttons"
              width="1000" height="540">
       </video>
-    </div>
-  </div>
-
-  <div class="hero-meta">
-    <div>
-      <p class="hero-lede">
-        Lightweight, modular telemetry widgets that float over your game.
-        Speed, inputs, lap times, fuel — everything you need at a glance.
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn--primary" href="{{ .Site.Params.downloadURL }}" data-download-location="home_hero">
-          Download free <span class="arrow">↓</span>
-        </a>
-        <a class="btn btn--ghost" href="{{ "features/" | absURL }}">
-          See what's inside
-        </a>
-        <span class="price"><b>FREE</b> &middot; {{ .Site.Params.downloadSizeMB }}&nbsp;MB &middot; WINDOWS</span>
-      </div>
-    </div>
-
-    <aside class="hero-side">
-      <div class="k">Supports</div>
-      <div class="games">
-        iRacing &middot; ACC &middot; AC<br>
-        Assetto Corsa EVO<br>
-        Le Mans Ultimate<br>
-        F1 25 &middot; F1 24
-      </div>
-    </aside>
-  </div>
-</header>
-
-<!-- ═══ STATS ═══ -->
-<section class="stats reveal-stagger" aria-label="At a glance">
-  <div>
-    <div class="lbl">Games supported</div>
-    <div class="num tabular" data-count="7">7</div>
-    <div class="sub">All your favorite sims</div>
-  </div>
-  <div>
-    <div class="lbl">Overlay widgets</div>
-    <div class="num tabular" data-count="16">16</div>
-    <div class="sub">Mix and match what you need</div>
-  </div>
-  <div>
-    <div class="lbl">Download size</div>
-    <div class="num tabular" data-count="{{ .Site.Params.downloadSizeMB }}">{{ .Site.Params.downloadSizeMB }}<small>MB</small></div>
-    <div class="sub">One file, no installer</div>
-  </div>
-  <div>
-    <div class="lbl">Price</div>
-    <div class="num tabular" data-count="0" data-prefix="$">$0</div>
-    <div class="sub">Free, no account</div>
-  </div>
-</section>
-
-<!-- ═══ ON THE TRACK ═══ -->
-<section class="dark-panel">
-  <div class="sec-head reveal">
-    <span class="num">In action</span>
-    <h2>On the Track</h2>
-  </div>
-
-  <div class="shell-narrow">
-    <div class="duo reveal-stagger">
-      <figure>
-        <video playsinline autoplay muted loop preload="metadata" width="896" height="504"
-               poster="{{ "assets/iracing-overlay-preview.jpg" | absURL }}"
-               aria-label="RacePulse Relative, Standings, Flat Map, and Inputs Telemetry widgets running together as overlays in iRacing at Oschersleben">
-          <source src="{{ "assets/iracing-overlay-preview.mp4" | absURL }}" type="video/mp4">
-          <img src="{{ "assets/iracing-overlay-preview.gif" | absURL }}"
-               alt="RacePulse Relative, Standings, Flat Map, and Inputs Telemetry widgets running together as overlays in iRacing at Oschersleben"
-               width="896" height="504" loading="lazy">
-        </video>
-        <figcaption>
-          <span>Relative · Standings · Flat Map · Inputs</span>
-          <span class="ctx">iRacing</span>
-        </figcaption>
-      </figure>
-      <figure>
-        <video playsinline autoplay muted loop preload="metadata" width="896" height="504"
-               poster="{{ "assets/lmu-overlay-preview.jpg" | absURL }}"
-               aria-label="RacePulse Standings, Flat Map, and Inputs Telemetry widgets running together as overlays in Le Mans Ultimate at Laguna Seca">
-          <source src="{{ "assets/lmu-overlay-preview.mp4" | absURL }}" type="video/mp4">
-          <img src="{{ "assets/lmu-overlay-preview.gif" | absURL }}"
-               alt="RacePulse Standings, Flat Map, and Inputs Telemetry widgets running together as overlays in Le Mans Ultimate at Laguna Seca"
-               width="896" height="504" loading="lazy">
-        </video>
-        <figcaption>
-          <span>Standings · Flat Map · Inputs</span>
-          <span class="ctx">Le Mans Ultimate</span>
-        </figcaption>
-      </figure>
-    </div>
-    <div class="duo single narrow reveal">
-      <figure>
-        <video playsinline autoplay muted loop preload="metadata" width="1280" height="720"
-               poster="{{ "assets/vr-overlay-preview.jpg" | absURL }}"
-               aria-label="RacePulse Relative, Standings, Inputs Telemetry, Lap Log, and Flat Map widgets in a VR headset in iRacing">
-          <source src="{{ "assets/vr-overlay-teaser.av1.mp4" | absURL }}" type='video/mp4; codecs="av01.0.05M.08"'>
-          <source src="{{ "assets/vr-overlay-teaser.mp4" | absURL }}" type="video/mp4">
-          <img src="{{ "assets/vr-overlay-preview.jpg" | absURL }}"
-               alt="RacePulse Relative, Standings, Inputs Telemetry, Lap Log, and Flat Map widgets in a VR headset in iRacing"
-               width="1280" height="720" loading="lazy">
-        </video>
-        <figcaption>
-          <span>Widgets in your VR headset</span>
-          <a class="ctx" href="{{ "vr/" | absURL }}">VR guide →</a>
-        </figcaption>
-      </figure>
-    </div>
+      <figcaption>
+        <span>RacePulse widget gallery</span>
+        <span class="ctx">Application</span>
+      </figcaption>
+    </figure>
+    <figure id="preview-1">
+      <video playsinline controls muted loop preload="none" width="1600" height="1000"
+             poster="{{ "assets/widget-customization-preview.jpg" | absURL }}?v={{ .Site.Params.videoUploadDate }}"
+             aria-label="RacePulse widget customization: changing Inputs Telemetry settings updates its live preview">
+        <source src="{{ "assets/widget-customization-preview.mp4" | absURL }}?v={{ .Site.Params.videoUploadDate }}" type="video/mp4">
+        <img src="{{ "assets/widget-customization-preview.gif" | absURL }}?v={{ .Site.Params.videoUploadDate }}"
+             alt="RacePulse widget customization: changing Inputs Telemetry settings updates its live preview"
+             width="1000" height="626" loading="lazy">
+      </video>
+      <figcaption>
+        <span>Per-widget customization</span>
+        <span class="ctx">Settings</span>
+      </figcaption>
+    </figure>
+    <figure id="preview-2">
+      <video playsinline controls muted loop preload="none" width="896" height="504"
+             poster="{{ "assets/iracing-overlay-preview.jpg" | absURL }}"
+             aria-label="RacePulse Relative, Standings, Flat Map, and Inputs Telemetry widgets running together as overlays in iRacing at Oschersleben">
+        <source src="{{ "assets/iracing-overlay-preview.mp4" | absURL }}" type="video/mp4">
+        <img src="{{ "assets/iracing-overlay-preview.gif" | absURL }}"
+             alt="RacePulse Relative, Standings, Flat Map, and Inputs Telemetry widgets running together as overlays in iRacing at Oschersleben"
+             width="896" height="504" loading="lazy">
+      </video>
+      <figcaption>
+        <span>Relative · Standings · Flat Map · Inputs</span>
+        <span class="ctx"><a href="{{ "iracing-overlay/" | absURL }}">iRacing →</a></span>
+      </figcaption>
+    </figure>
+    <figure id="preview-3">
+      <video playsinline controls muted loop preload="none" width="896" height="504"
+             poster="{{ "assets/lmu-overlay-preview.jpg" | absURL }}"
+             aria-label="RacePulse Standings, Flat Map, and Inputs Telemetry widgets running together as overlays in Le Mans Ultimate at Laguna Seca">
+        <source src="{{ "assets/lmu-overlay-preview.mp4" | absURL }}" type="video/mp4">
+        <img src="{{ "assets/lmu-overlay-preview.gif" | absURL }}"
+             alt="RacePulse Standings, Flat Map, and Inputs Telemetry widgets running together as overlays in Le Mans Ultimate at Laguna Seca"
+             width="896" height="504" loading="lazy">
+      </video>
+      <figcaption>
+        <span>Standings · Flat Map · Inputs</span>
+        <span class="ctx"><a href="{{ "lmu-overlay/" | absURL }}">Le Mans Ultimate →</a></span>
+      </figcaption>
+    </figure>
+    <figure id="preview-4">
+      <video playsinline controls muted loop preload="none" width="1280" height="720"
+             poster="{{ "assets/vr-overlay-preview.jpg" | absURL }}"
+             aria-label="RacePulse Relative, Standings, Inputs Telemetry, Lap Log, and Flat Map widgets in a VR headset in iRacing">
+        <source src="{{ "assets/vr-overlay-teaser.av1.mp4" | absURL }}" type='video/mp4; codecs="av01.0.05M.08"'>
+        <source src="{{ "assets/vr-overlay-teaser.mp4" | absURL }}" type="video/mp4">
+        <img src="{{ "assets/vr-overlay-preview.jpg" | absURL }}"
+             alt="RacePulse Relative, Standings, Inputs Telemetry, Lap Log, and Flat Map widgets in a VR headset in iRacing"
+             width="1280" height="720" loading="lazy">
+      </video>
+      <figcaption>
+        <span>Widgets in your VR headset</span>
+        <span class="ctx"><a href="{{ "vr/" | absURL }}">VR guide →</a></span>
+      </figcaption>
+    </figure>
   </div>
 </section>
 
 <!-- ═══ HOW IT WORKS ═══ -->
-<section class="howto" aria-label="How it works">
+<section class="panel howto" aria-label="How it works">
   <div class="shell-narrow">
-    <div class="howto-head reveal">
-      <span class="eyebrow">Get started</span>
+    <div class="sec-head">
+      <span class="num">Get started</span>
       <h2>Frictionless setup.</h2>
     </div>
-    <ol class="steps reveal-stagger">
+    <ol class="steps">
       <li>
         <span class="step-num" aria-hidden="true">01</span>
         <h3>Download</h3>
@@ -181,90 +210,102 @@
 </section>
 
 <!-- ═══ SUPPORTED GAMES ═══ -->
-<section class="panel">
-  <div class="sec-head reveal">
+<section class="panel" id="games">
+  <div class="sec-head">
     <span class="num">Compatibility</span>
     <h2>Supported Games</h2>
   </div>
 
-  <div class="sims-grid reveal-stagger">
+  <div class="sims-grid">
     <a class="sim" href="{{ "iracing-overlay/" | absURL }}">
+      <img src="{{ (.Site.GetPage "/iracing-overlay").Params.ogImage | absURL }}" alt="" loading="lazy" decoding="async">
       <span class="badge">Plug &amp; play</span>
       <span class="go" aria-hidden="true">→</span>
       <span class="name">iRacing</span>
     </a>
     <a class="sim" href="{{ "acc-overlay/" | absURL }}">
+      <img src="{{ (.Site.GetPage "/acc-overlay").Params.ogImage | absURL }}" alt="" loading="lazy" decoding="async">
       <span class="badge">Plug &amp; play</span>
       <span class="go" aria-hidden="true">→</span>
       <span class="name">ACC</span>
     </a>
     <a class="sim" href="{{ "assetto-corsa-overlay/" | absURL }}">
+      <img src="{{ (.Site.GetPage "/assetto-corsa-overlay").Params.ogImage | absURL }}" alt="" loading="lazy" decoding="async">
       <span class="badge">Plug &amp; play</span>
       <span class="go" aria-hidden="true">→</span>
       <span class="name">Assetto Corsa</span>
     </a>
     <a class="sim" href="{{ "assetto-corsa-evo-overlay/" | absURL }}">
+      <img src="{{ (.Site.GetPage "/assetto-corsa-evo-overlay").Params.ogImage | absURL }}" alt="" loading="lazy" decoding="async">
       <span class="badge">Plug &amp; play</span>
       <span class="go" aria-hidden="true">→</span>
       <span class="name">Assetto Corsa EVO</span>
     </a>
     <a class="sim" href="{{ "lmu-overlay/" | absURL }}">
+      <img src="{{ (.Site.GetPage "/lmu-overlay").Params.ogImage | absURL }}" alt="" loading="lazy" decoding="async">
       <span class="badge cfg">One-step setup</span>
       <span class="go" aria-hidden="true">→</span>
       <span class="name">Le Mans Ultimate</span>
     </a>
     <a class="sim" href="{{ "f1-25-overlay/" | absURL }}">
+      <img src="{{ (.Site.GetPage "/f1-25-overlay").Params.ogImage | absURL }}" alt="" loading="lazy" decoding="async">
       <span class="badge cfg">One-step setup</span>
       <span class="go" aria-hidden="true">→</span>
       <span class="name">F1 25</span>
     </a>
     <a class="sim" href="{{ "f1-24-overlay/" | absURL }}">
+      <img src="{{ (.Site.GetPage "/f1-24-overlay").Params.ogImage | absURL }}" alt="" loading="lazy" decoding="async">
       <span class="badge cfg">One-step setup</span>
       <span class="go" aria-hidden="true">→</span>
       <span class="name">F1 24</span>
+    </a>
+    <a class="sim sim-guide" href="{{ "install/" | absURL }}">
+      <span class="badge">Get started</span>
+      <span class="go" aria-hidden="true">→</span>
+      <span class="name">Install guide</span>
     </a>
   </div>
 </section>
 
 <!-- ═══ CORE FEATURES ═══ -->
-<section class="dark-panel">
-  <div class="sec-head reveal">
+<section class="panel">
+  <div class="sec-head">
     <span class="num">What you get</span>
     <h2>Core Features</h2>
   </div>
 
   <div class="shell-narrow">
-    <div class="feat-list reveal-stagger">
+    <div class="feat-list">
       <div class="row">
-        <div class="ttl">Modular<br>widgets</div>
+        <div class="ttl">Modular widgets</div>
         <div class="desc">Speed, gear, RPM, delta, inputs, fuel, G-force, and more. Each one is an independent window you can move anywhere on screen.</div>
       </div>
       <div class="row">
-        <div class="ttl">Customization<br>that sticks</div>
+        <div class="ttl">Customization that sticks</div>
         <div class="desc">Switch units, pick what each widget shows, and see it in a live preview before you race. Your setup is remembered next time you launch.</div>
       </div>
       <div class="row">
-        <div class="ttl">Widget<br>layouts</div>
+        <div class="ttl">Widget layouts</div>
         <div class="desc">Save the widgets on screen as a layout, with their places, sizes, and settings, and switch layouts from the bottom bar. Layouts remember the monitors they were saved on.</div>
       </div>
       <div class="row">
-        <div class="ttl">Out of<br>your way</div>
+        <div class="ttl">Out of your way</div>
         <div class="desc">Lock widgets for racing and your clicks go straight to the game. With Only show with telemetry on, they hide when no game is sending data and come back when it returns.</div>
       </div>
       <div class="row">
-        <div class="ttl">Every sim,<br>one app</div>
+        <div class="ttl">Every sim, one app</div>
         <div class="desc">Launch any supported game and RacePulse picks it up automatically. One app, every title, no profiles to juggle.</div>
       </div>
       <div class="row">
-        <div class="ttl">Advanced<br>widgets</div>
+        <div class="ttl">Advanced widgets</div>
         <div class="desc">Standings shows the whole field by class in six layouts. Lap Log keeps every lap with its delta. Relative shows nearby drivers, gaps, and country flags. Flag Panel lights up with the flag like an LED flag box. Track Map draws the circuit with its turns. Telemetry Core, Inputs Telemetry, and Flat Track Map round it out.</div>
       </div>
       <div class="row">
-        <div class="ttl">{{ .Site.Params.downloadSizeMB }}&nbsp;MB.<br>That's&nbsp;it.</div>
+        <div class="ttl">{{ .Site.Params.downloadSizeMB }}&nbsp;MB. That's&nbsp;it.</div>
         <div class="desc">No installer, no extra software, nothing running in the background. Just one small file you double-click.</div>
       </div>
       <div class="row">
-        <div class="ttl">Sessions</div>
+        <a class="ttl" href="{{ "sessions/" | absURL }}">Sessions →</a>
         <div class="desc">Turn on Record sessions and RacePulse saves your laps on your PC. Compare any two and see where the time went, turn by turn.</div>
         <div class="soon-tag">Experimental</div>
       </div>
@@ -273,68 +314,41 @@
 </section>
 
 <!-- ═══ 16 WIDGETS ═══ -->
-<section class="panel">
-  <div class="sec-head reveal">
+<section class="panel" id="widgets">
+  <div class="sec-head">
     <span class="num"><a href="{{ "widgets/" | absURL }}">Every widget →</a></span>
     <h2>16 Widgets</h2>
   </div>
 
-  <div class="widgets-grid reveal-stagger">
-    <div class="cell"><span class="nm">Speed</span><span class="desc">Live speed readout in your choice of units.</span></div>
-    <div class="cell"><span class="nm">Gear</span><span class="desc">Big, easy-to-read gear indicator.</span></div>
-    <div class="cell"><span class="nm">RPM</span><span class="desc">The number, or a row of rev lights.</span></div>
-    <div class="cell"><span class="nm">Lap&nbsp;times</span><span class="desc">Current, last, and best lap.</span></div>
-    <div class="cell"><span class="nm">Delta</span><span class="desc">Are you up or down on your best? See it live.</span></div>
-    <div class="cell"><span class="nm">Inputs</span><span class="desc">Live throttle, brake, and clutch bars.</span></div>
-    <div class="cell"><span class="nm">Fuel</span><span class="desc">Fuel left, laps left, and what to add to finish.</span></div>
-    <div class="cell"><span class="nm">G-Force</span><span class="desc">Watch your cornering and braking forces.</span></div>
-    <a class="cell" href="{{ "widgets/telemetry-core/" | absURL }}"><span class="go" aria-hidden="true">→</span><span class="nm">Telemetry<br>Core</span><span class="desc">Rev lights, gear, and the readings you pick in one view.</span></a>
-    <a class="cell" href="{{ "widgets/inputs-telemetry/" | absURL }}"><span class="go" aria-hidden="true">→</span><span class="nm">Inputs<br>Telemetry</span><span class="desc">Scrolling graph of your pedal traces, with a steering wheel.</span></a>
-    <a class="cell" href="{{ "widgets/flat-track-map/" | absURL }}"><span class="go" aria-hidden="true">→</span><span class="nm">Flat Track<br>Map</span><span class="desc">Every car on one line of the lap, across or down the screen.</span></a>
-    <a class="cell" href="{{ "widgets/track-map/" | absURL }}"><span class="go" aria-hidden="true">→</span><span class="nm">Track<br>Map</span><span class="desc">The circuit, its turns numbered, and the cars on it.</span></a>
-    <a class="cell" href="{{ "widgets/relative/" | absURL }}"><span class="go" aria-hidden="true">→</span><span class="nm">Relative</span><span class="desc">Nearby drivers, their gaps, and who's catching you.</span></a>
-    <a class="cell" href="{{ "widgets/standings/" | absURL }}"><span class="go" aria-hidden="true">→</span><span class="nm">Standings</span><span class="desc">The whole field by class, in six layouts.</span></a>
-    <a class="cell" href="{{ "widgets/lap-log/" | absURL }}"><span class="go" aria-hidden="true">→</span><span class="nm">Lap&nbsp;Log</span><span class="desc">Every lap with its delta, under your best and the session best.</span></a>
-    <a class="cell" href="{{ "widgets/flag-panel/" | absURL }}"><span class="go" aria-hidden="true">→</span><span class="nm">Flag<br>Panel</span><span class="desc">An LED flag box that lights with the flag. Run two.</span></a>
-  </div>
-</section>
-
-<!-- ═══ WIDGET CUSTOMIZATION ═══ -->
-<section class="dark-panel">
-  <div class="sec-head reveal">
-    <span class="num">Make it yours</span>
-    <h2>Widget Customization</h2>
-  </div>
-
-  <div class="shell-narrow">
-    <div class="duo single reveal">
-      <figure>
-        <video playsinline autoplay muted loop preload="metadata" width="1600" height="1000"
-               poster="{{ "assets/widget-customization-preview.jpg" | absURL }}?v={{ .Site.Params.videoUploadDate }}"
-               aria-label="RacePulse widget customization: changing Inputs Telemetry settings updates its live preview">
-          <source src="{{ "assets/widget-customization-preview.mp4" | absURL }}?v={{ .Site.Params.videoUploadDate }}" type="video/mp4">
-          <img src="{{ "assets/widget-customization-preview.gif" | absURL }}?v={{ .Site.Params.videoUploadDate }}"
-               alt="RacePulse widget customization: changing Inputs Telemetry settings updates its live preview"
-               width="1000" height="626" loading="lazy">
-        </video>
-        <figcaption>
-          <span>Per-widget customization</span>
-          <span class="ctx">Settings</span>
-        </figcaption>
-      </figure>
-    </div>
+  <div class="widgets-grid">
+    {{ partial "home-widget.html" (dict "link" "features/#speed" "image" "speed" "name" "Speed" "desc" "Live speed readout in your choice of units.") }}
+    {{ partial "home-widget.html" (dict "link" "features/#gear" "image" "gear" "name" "Gear" "desc" "Big, easy-to-read gear indicator.") }}
+    {{ partial "home-widget.html" (dict "link" "features/#rpm" "image" "rpm" "name" "RPM" "desc" "The number, or a row of rev lights.") }}
+    {{ partial "home-widget.html" (dict "link" "features/#lap-times" "image" "lap-times" "name" "Lap times" "desc" "Current, last, and best lap.") }}
+    {{ partial "home-widget.html" (dict "link" "features/#delta" "image" "delta" "name" "Delta" "desc" "Are you up or down on your best? See it live.") }}
+    {{ partial "home-widget.html" (dict "link" "features/#inputs" "image" "inputs" "name" "Inputs" "desc" "Live throttle, brake, and clutch bars.") }}
+    {{ partial "home-widget.html" (dict "link" "features/#fuel" "image" "fuel" "name" "Fuel" "desc" "Fuel left, laps left, and what to add to finish.") }}
+    {{ partial "home-widget.html" (dict "link" "features/#g-force" "image" "g-force" "name" "G-Force" "desc" "Watch your cornering and braking forces.") }}
+    {{ partial "home-widget.html" (dict "link" "widgets/telemetry-core/" "image" "telemetry-core" "name" "Telemetry Core" "desc" "Rev lights, gear, and the readings you pick in one view.") }}
+    {{ partial "home-widget.html" (dict "link" "widgets/inputs-telemetry/" "image" "inputs-telemetry" "name" "Inputs Telemetry" "desc" "Scrolling graph of your pedal traces, with a steering wheel.") }}
+    {{ partial "home-widget.html" (dict "link" "widgets/flat-track-map/" "image" "flat-track-map" "name" "Flat Track Map" "desc" "Every car on one line of the lap, across or down the screen.") }}
+    {{ partial "home-widget.html" (dict "link" "widgets/track-map/" "image" "track-map" "name" "Track Map" "desc" "The circuit, its turns numbered, and the cars on it.") }}
+    {{ partial "home-widget.html" (dict "link" "widgets/relative/" "image" "relative" "name" "Relative" "desc" "Nearby drivers, their gaps, and who's catching you.") }}
+    {{ partial "home-widget.html" (dict "link" "widgets/standings/" "image" "standings" "name" "Standings" "desc" "The whole field by class, in six layouts.") }}
+    {{ partial "home-widget.html" (dict "link" "widgets/lap-log/" "image" "lap-log" "name" "Lap Log" "desc" "Every lap with its delta, under your best and the session best.") }}
+    {{ partial "home-widget.html" (dict "link" "widgets/flag-panel/" "image" "flag-panel-yellow" "name" "Flag Panel" "desc" "An LED flag box that lights with the flag. Run two.") }}
   </div>
 </section>
 
 <!-- ═══ REQUIREMENTS ═══ -->
-<section class="dark-panel">
-  <div class="sec-head reveal">
+<section class="panel" id="requirements">
+  <div class="sec-head">
     <span class="num">Setup</span>
     <h2>What you need</h2>
   </div>
 
   <div class="shell-narrow">
-    <div class="req-list reveal-stagger">
+    <div class="req-list">
       <div class="row">
         <div class="k">Operating system</div>
         <div class="v">Windows 10 / 11</div>
@@ -366,18 +380,17 @@
 
 <!-- ═══ CLOSER ═══ -->
 <section class="closer">
-  <div class="closer-grid reveal-stagger">
+  <div class="closer-grid">
     <h2>
-      Ready<br>
-      to&nbsp;<em>drive?</em>
+      Ready to&nbsp;<em>drive?</em>
     </h2>
     <div class="closer-side">
       <p>Grab the executable, drop it anywhere, launch your sim. Overlays appear in under a minute.</p>
       <div class="closer-actions">
-        <a class="btn btn-white" href="{{ .Site.Params.downloadURL }}" data-download-location="home_closer">
+        <a class="btn btn--primary" href="{{ .Site.Params.downloadURL }}" data-download-location="home_closer">
           Download · {{ .Site.Params.downloadSizeMB }}&nbsp;MB
         </a>
-        <a class="btn btn-dark" href="{{ .Site.Params.releaseURL }}">
+        <a class="btn btn--ghost" href="{{ .Site.Params.releaseURL }}">
           All releases <span class="arrow">→</span>
         </a>
       </div>
@@ -385,94 +398,5 @@
   </div>
 </section>
 
-<script>
-  (function () {
-    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var supportsIO = 'IntersectionObserver' in window;
-
-    /* --- In-view reveals --- */
-    var revealEls = document.querySelectorAll('.reveal, .reveal-stagger');
-    if (revealEls.length) {
-      if (!supportsIO || reduced) {
-        revealEls.forEach(function (el) { el.classList.add('is-visible'); });
-      } else {
-        var revealObserver = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('is-visible');
-              revealObserver.unobserve(entry.target);
-            }
-          });
-        }, { rootMargin: '0px 0px -80px 0px', threshold: 0.08 });
-        revealEls.forEach(function (el) { revealObserver.observe(el); });
-      }
-    }
-
-    /* --- Scroll progress bar --- */
-    var bar = document.querySelector('.scroll-progress');
-    if (bar && !reduced) {
-      var ticking = false;
-      function updateBar() {
-        var h = document.documentElement;
-        var max = h.scrollHeight - h.clientHeight;
-        var p = max > 0 ? h.scrollTop / max : 0;
-        bar.style.transform = 'scaleX(' + p + ')';
-        ticking = false;
-      }
-      window.addEventListener('scroll', function () {
-        if (!ticking) { requestAnimationFrame(updateBar); ticking = true; }
-      }, { passive: true });
-      updateBar();
-    }
-
-    /* --- Stats counter --- */
-    var nums = document.querySelectorAll('.stats .num[data-count]');
-    if (nums.length && supportsIO && !reduced) {
-      function animateCount(el) {
-        var target = parseInt(el.dataset.count, 10);
-        if (isNaN(target)) return;
-        var prefix = el.dataset.prefix || '';
-        var suffix = el.dataset.suffix || '';
-        var smallEl = el.querySelector('small');
-        var smallHTML = smallEl ? smallEl.outerHTML : '';
-        var duration = 1500;
-        var start = performance.now();
-        function tick(now) {
-          var t = Math.min((now - start) / duration, 1);
-          var eased = 1 - Math.pow(1 - t, 3);
-          var value = Math.round(target * eased);
-          el.innerHTML = prefix + value + suffix + smallHTML;
-          if (t < 1) requestAnimationFrame(tick);
-        }
-        requestAnimationFrame(tick);
-      }
-      var countObserver = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            animateCount(entry.target);
-            countObserver.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.4 });
-      nums.forEach(function (n) { countObserver.observe(n); });
-    }
-
-    /* --- Sim card subtle 3D tilt --- */
-    var canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-    if (canHover && !reduced) {
-      document.querySelectorAll('.sims-grid .sim').forEach(function (card) {
-        card.addEventListener('mousemove', function (e) {
-          var rect = card.getBoundingClientRect();
-          var x = (e.clientX - rect.left) / rect.width - 0.5;
-          var y = (e.clientY - rect.top) / rect.height - 0.5;
-          card.style.transform =
-            'perspective(900px) rotateY(' + (x * 4).toFixed(2) + 'deg) rotateX(' + (-y * 4).toFixed(2) + 'deg) translateZ(0)';
-        });
-        card.addEventListener('mouseleave', function () {
-          card.style.transform = '';
-        });
-      });
-    }
-  })();
-</script>
+<script type="module" src="{{ "js/home.js" | absURL }}"></script>
 {{ end }}

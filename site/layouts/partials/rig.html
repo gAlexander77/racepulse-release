@@ -1,0 +1,32 @@
+<figure class="rig">
+  <div class="rig-stage">
+    <div class="monitor">
+      <video playsinline muted loop controls preload="none" width="1280" height="720"
+             poster="{{ "assets/acc-overlay-preview.jpg" | absURL }}"
+             aria-label="RacePulse Inputs Telemetry in Assetto Corsa Competizione at Spa-Francorchamps">
+        <source src="{{ "assets/acc-overlay-preview.mp4" | absURL }}" type="video/mp4">
+        <img src="{{ "assets/acc-overlay-preview.jpg" | absURL }}" alt="RacePulse overlays in Assetto Corsa Competizione">
+      </video>
+    </div>
+    <img class="float timing" src="{{ "assets/widgets/lap-times.webp" | absURL }}"
+         width="336" height="174" alt="Lap times widget with current, last and best lap">
+    <img class="float core" src="{{ "assets/widgets/telemetry-core.webp" | absURL }}"
+         width="895" height="359" alt="Telemetry Core widget with rev lights, speed, gear and RPM">
+  </div>
+  <figcaption>
+    <a href="{{ "acc-overlay/" | absURL }}"><span>ACC</span> Spa-Francorchamps</a>
+    <div class="rig-controls" hidden>
+      <button type="button" aria-label="Play preview" class="playback">
+        <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor" aria-hidden="true">
+          <path class="play" d="M4 2v16l14-8Z"/>
+          <path class="pause" d="M4 2h4v16H4zm8 0h4v16h-4z"/>
+        </svg>
+      </button>
+      <button type="button" aria-label="Full screen preview" class="expand" hidden>
+        <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/>
+        </svg>
+      </button>
+    </div>
+  </figcaption>
+</figure>
