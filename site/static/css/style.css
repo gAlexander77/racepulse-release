@@ -132,16 +132,38 @@ nav.bar {
   background: var(--black);
   border-bottom: 1px solid var(--rule);
 }
-.brand { display: inline-flex; align-items: center; gap: 10px; }
-.brand .word {
-  font-family: var(--display);
-  font-size: 26px;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--paper);
+/* The wordmark, as in the app's title bar: Inter Tight at its heaviest, slanted
+   and widened, with the pulse icon in the same group. Transforms don't take
+   layout space, so the box reserves 7.75em for what is drawn. */
+.rp-brand {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 7.75em;
+  line-height: 1;
 }
-.brand .word i { font-style: normal; color: var(--red); }
-.brand .mark { width: 22px; height: 22px; color: var(--red); }
+.rp-word {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  white-space: nowrap;
+  font: 950 1em/1 'Inter Tight', sans-serif;
+  letter-spacing: -0.016em;
+  color: #fff;
+  position: relative;
+  left: 0.032895em;
+  transform: skewX(-14deg) scaleX(1.13);
+}
+.rp-pulse, .rp-mark { color: var(--red); }
+.rp-mark {
+  display: block;
+  flex: none;
+  width: 0.759211em;
+  height: 0.759211em;
+  margin-left: 0.176316em;
+  transform: skewX(8deg);
+}
+.brand { font-size: 24px; }
 nav.bar ul {
   display: flex; gap: 6px; list-style: none; margin: 0; padding: 0;
   justify-content: center;
@@ -322,14 +344,7 @@ footer.foot .grid {
   grid-template-columns: 1.5fr repeat(5, 1fr);
   gap: 24px;
 }
-footer.foot .brand-blk .word {
-  font-family: var(--display);
-  font-size: 38px;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
-  color: var(--paper);
-}
-footer.foot .brand-blk .word .accent { color: var(--red); }
+footer.foot .brand-blk .rp-brand { font-size: 34px; }
 footer.foot .brand-blk p {
   margin: 18px 0 24px;
   line-height: 1.55;
@@ -1006,8 +1021,7 @@ footer .btn:focus-visible { outline-color: #fff; outline-offset: 4px; }
   .back-top { position: static; align-self: flex-end; margin: 0 var(--edge) 24px; }
 }
 @media (max-width: 540px) {
-  .brand .word { font-size: 22px; }
-  .brand .mark { width: 18px; height: 18px; }
+  .brand { font-size: 20px; }
 }
 @media (max-width: 385px) {
   nav.bar { grid-template-columns: 1fr auto; }
