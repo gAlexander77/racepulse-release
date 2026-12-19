@@ -1,0 +1,12 @@
+{{- $path := printf "assets/%s" .clip -}}
+<figure id="{{ .id }}">
+  <video playsinline muted loop disablepictureinpicture disableremoteplayback preload="none"
+         width="1280" height="720" poster="{{ printf "%s.jpg" $path | absURL }}" aria-label="{{ .label }}">
+    <source src="{{ printf "%s.mp4" $path | absURL }}" type="video/mp4">
+    <img src="{{ printf "%s.gif" $path | absURL }}" alt="{{ .label }}" width="896" height="504" loading="lazy">
+  </video>
+  <figcaption>
+    <span>{{ .caption }}</span>
+    <span class="ctx"><a href="{{ .guide | absURL }}">{{ .game }} →</a></span>
+  </figcaption>
+</figure>
