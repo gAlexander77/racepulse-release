@@ -1013,6 +1013,10 @@ footer .btn:focus-visible { outline-color: #fff; outline-offset: 4px; }
   nav.bar { grid-template-columns: 1fr auto; }
   nav.bar > .btn { display: none; }
 }
+/* Pages cross-fade into each other where the browser supports it. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+}
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     transition-duration: 0s !important;

@@ -1,19 +1,28 @@
 {{ define "main" }}
+{{- /* The hero clip first (rig.html), then the app preview that opens the Widget Customization panel. */}}
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "VideoObject",
-  "name": "RacePulse — real-time sim racing telemetry overlays",
-  "description": {{ .Site.Params.description | jsonify | safeJS }},
-  "thumbnailUrl": "{{ "assets/application-preview.jpg" | absURL }}?v={{ .Site.Params.videoUploadDate }}",
-  "contentUrl": "{{ "assets/application-preview.mp4" | absURL }}?v={{ .Site.Params.videoUploadDate }}",
-  "uploadDate": "{{ .Site.Params.videoUploadDate }}",
-  "publisher": {
-    "@type": "Organization",
-    "name": "RacePulse",
-    "url": "{{ .Site.BaseURL }}"
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "name": "RacePulse telemetry overlay in Assetto Corsa Competizione",
+    "description": "The RacePulse Inputs Telemetry widget showing throttle, brake, gear, speed, and steering as an overlay in Assetto Corsa Competizione at Spa-Francorchamps.",
+    "thumbnailUrl": "{{ "assets/acc-overlay-preview.jpg" | absURL }}",
+    "contentUrl": "{{ "assets/acc-overlay-preview.mp4" | absURL }}",
+    "uploadDate": "{{ (.Site.GetPage "/acc-overlay").Params.videoUploadDate }}",
+    "publisher": { "@id": "{{ .Site.BaseURL }}#organization" }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "name": "RacePulse — real-time sim racing telemetry overlays",
+    "description": {{ .Site.Params.description | jsonify | safeJS }},
+    "thumbnailUrl": "{{ "assets/application-preview.jpg" | absURL }}?v={{ .Site.Params.videoUploadDate }}",
+    "contentUrl": "{{ "assets/application-preview.mp4" | absURL }}?v={{ .Site.Params.videoUploadDate }}",
+    "uploadDate": "{{ .Site.Params.videoUploadDate }}",
+    "publisher": { "@id": "{{ .Site.BaseURL }}#organization" }
   }
-}
+]
 </script>
 <header class="hero">
   <div class="hero-inner">
@@ -21,7 +30,7 @@
       <h1>
         <span class="hero-kicker">Real-time
           <svg viewBox="0 0 122 20" width="122" height="20" fill="none" aria-hidden="true">
-            <path d="M0 10h26l4-5 5 12L41 1l4 12 4-3h73" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M0 10h26l4-5 5 12L41 1l4 12 4-3h73" stroke="currentColor" stroke-width="1.5" pathLength="1"/>
           </svg>
         </span>
         <span class="line">Sim racing</span>

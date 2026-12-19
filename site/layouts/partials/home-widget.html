@@ -1,7 +1,7 @@
 <a class="cell" href="{{ .link | absURL }}">
   <span class="go" aria-hidden="true">→</span>
   <span class="sample">
-    <img src="{{ printf "assets/widgets/%s.webp" .image | absURL }}" alt="" loading="lazy" decoding="async">
+    <img src="{{ printf "assets/widgets/%s.webp" .image | absURL }}" alt="RacePulse {{ .name }} widget" loading="lazy" decoding="async">
   </span>
   <span class="nm">{{ .name }}</span>
   <span class="desc">{{ .desc }}</span>
