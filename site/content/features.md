@@ -8,13 +8,13 @@ ogImage: "assets/widget-customization-preview.jpg"
 
 ## Supported Games
 
-- **iRacing** — Automatic detection via Windows shared memory. No configuration needed.
-- **Assetto Corsa Competizione** — Automatic detection via shared memory once you load into a session. ACC can't be detected from the main menu.
-- **Assetto Corsa** — Automatic detection via shared memory once a session is loaded. AC's main menu runs in a separate launcher, so it isn't detected there.
-- **Assetto Corsa EVO** — Automatic detection via the game's own shared memory once a session is loaded, from game version 0.6. Nothing to install or turn on in the game.
-- **Le Mans Ultimate** — Automatic detection via the game's built-in shared memory (enable Plugins in LMU settings once).
-- **F1 25** — UDP telemetry. Turn it on in the game's Telemetry Settings and send it to one of RacePulse's ports: 22025, 22024, 22023, or 20777.
-- **F1 24** — UDP telemetry, set up the same way as F1 25.
+- **[iRacing](/iracing-overlay/)** — Automatic detection via Windows shared memory. No configuration needed.
+- **[Assetto Corsa Competizione](/acc-overlay/)** — Automatic detection via shared memory once you load into a session. ACC can't be detected from the main menu.
+- **[Assetto Corsa](/assetto-corsa-overlay/)** — Automatic detection via shared memory once a session is loaded. AC's main menu runs in a separate launcher, so it isn't detected there.
+- **[Assetto Corsa EVO](/assetto-corsa-evo-overlay/)** — Automatic detection via the game's own shared memory once a session is loaded, from game version 0.6. Nothing to install or turn on in the game.
+- **[Le Mans Ultimate](/lmu-overlay/)** — Automatic detection via the game's built-in shared memory (enable Plugins in LMU settings once).
+- **[F1 25](/f1-25-overlay/)** — UDP telemetry. Turn it on in the game's Telemetry Settings and send it to one of RacePulse's ports: 22025, 22024, 22023, or 20777.
+- **[F1 24](/f1-24-overlay/)** — UDP telemetry, set up the same way as F1 25.
 
 RacePulse auto-detects the running game and begins capturing telemetry. Multiple game support means you can switch between sims without reconfiguring, and the connection pill at the top of the window can also pick a sim by hand. Most widgets work in every supported game. A few need data that only some sims send; see [Widget Support by Game](#widget-support-by-game).
 

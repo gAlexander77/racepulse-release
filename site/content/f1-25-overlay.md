@@ -1,7 +1,8 @@
 ---
 title: "Free F1 25 Overlay"
-subtitle: "Lightweight telemetry overlay for F1 25 with automatic UDP detection, 14 customizable widgets, and simple one-time setup."
-description: "Free F1 25 telemetry overlay with real-time speed, RPM, inputs, lap times, relative, fuel, G-force, and track map widgets. Enable UDP telemetry and go."
+seoTitle: "Free F1 25 Overlay and UDP Telemetry Setup"
+subtitle: "See live standings, pedal inputs and a track map in F1 25. RacePulse reads UDP telemetry from the base game and the 2026 Season Pack."
+description: "Set up a free F1 25 overlay for standings, pedal inputs and a track map. Find the UDP port and format for the base game and the 2026 Season Pack."
 ogImage: "assets/f1-25-overlay-preview.jpg"
 videoUploadDate: "2026-12-04"
 ---
@@ -32,6 +33,8 @@ Setup takes less than a minute: enable UDP telemetry in F1 25's settings, launch
 > **First time only:** You need to enable UDP telemetry in F1 25 once. After that, the setting persists across game restarts. RacePulse listens on all four ports at once, so any of them works.
 
 > **If it doesn't connect:** another app may be using that port. Pick another of RacePulse's ports in the game, or close the other app.
+
+**Seeing F1 24 in RacePulse while driving F1 25?** RacePulse identifies the game by its UDP format. Open **Settings > Telemetry Settings** and change **UDP Format** from 2024 to **2025**, or to **2026** if you’re using the 2026 Season Pack.
 
 If Windows Firewall prompts you to allow RacePulse network access, click Allow. RacePulse only listens for UDP packets — it does not upload your racing data anywhere.
 

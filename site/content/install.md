@@ -1,7 +1,8 @@
 ---
 title: "Installation"
+seoTitle: "Download and Set Up Sim Racing Overlays"
 subtitle: "Download, launch, and configure RacePulse in under a minute. Setup guides for iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, F1 25, and F1 24."
-description: "Install RacePulse in under a minute with step-by-step setup for iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, and Le Mans Ultimate shared memory and F1 25/F1 24 UDP telemetry."
+description: "Download RacePulse for Windows and set up your first sim racing overlay. Find game settings, F1 UDP ports and help getting widgets to appear on track."
 ogImage: "assets/application-preview.jpg"
 ---
 

@@ -1,7 +1,8 @@
 ---
 title: "FAQ"
+seoTitle: "Sim Racing Overlay FAQ and Troubleshooting"
 subtitle: "Frequently asked questions about RacePulse — setup, supported games, widgets, troubleshooting, and more."
-description: "Answers to common questions about RacePulse: free sim racing telemetry overlay for iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, F1 25, and F1 24."
+description: "Find out why RacePulse can't detect your sim or why an overlay disappears. Check game compatibility, widget settings and SteamVR support on Windows."
 ogImage: "assets/application-preview.jpg"
 ---
 

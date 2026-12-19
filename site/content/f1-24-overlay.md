@@ -1,7 +1,8 @@
 ---
 title: "Free F1 24 Overlay"
-subtitle: "Lightweight telemetry overlay for F1 24 with automatic UDP detection, 14 customizable widgets, and simple one-time setup."
-description: "Free F1 24 telemetry overlay with real-time speed, RPM, inputs, lap times, relative, fuel, G-force, and track map widgets. Enable UDP telemetry and go."
+seoTitle: "Free F1 24 Telemetry Overlay and Track Map"
+subtitle: "Follow nearby cars on the track map and see your pedal inputs and lap times in F1 24. Enable UDP telemetry once to connect RacePulse."
+description: "Add a free track map, timing tower and pedal overlay to F1 24 on Windows. Follow the UDP setup steps and see which widgets work while you race."
 ogImage: "assets/application-preview.jpg"
 ---
 
@@ -87,7 +88,7 @@ Every widget is independently configurable:
 
 ## Still Playing F1 24?
 
-RacePulse supports both F1 24 and F1 25 simultaneously. If you have both games installed, RacePulse will connect to whichever one is actively broadcasting telemetry. There is no manual game selection — detection is fully automatic.
+Keep **UDP Format** set to **2024** in F1 24. If you also drive in F1 25, use the [F1 25 UDP setup guide](/f1-25-overlay/#setup) to select the format for that game. RacePulse uses the packet format to identify which sim is sending telemetry.
 
 ## Why RacePulse for F1 24
 

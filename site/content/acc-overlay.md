@@ -1,8 +1,8 @@
 ---
 title: "Free ACC Overlay"
-seoTitle: "Free ACC Overlay: Assetto Corsa Competizione Telemetry"
-subtitle: "Lightweight telemetry overlay for Assetto Corsa Competizione with automatic shared memory detection, 12 customizable widgets, and zero configuration."
-description: "Free ACC telemetry overlay with real-time speed, RPM, inputs, lap times, delta, fuel, G-force, and lap log widgets for Assetto Corsa Competizione. No plugins needed."
+seoTitle: "Free ACC Overlay for Assetto Corsa Competizione"
+subtitle: "See your throttle and brake traces, lap delta and fuel as you drive in Assetto Corsa Competizione. Load into a session and RacePulse connects automatically."
+description: "See pedal inputs, ABS activity and live lap delta in Assetto Corsa Competizione. Download the free ACC overlay for Windows and start a practice session."
 ogImage: "assets/acc-overlay-preview.jpg"
 videoUploadDate: "2026-12-04"
 ---
@@ -18,7 +18,7 @@ RacePulse is a free, standalone telemetry overlay for Assetto Corsa Competizione
   </video>
 </div>
 
-Unlike overlay tools that require importing dashboard layouts or installing additional software, RacePulse works immediately. ACC exposes three shared memory buffers (Physics, Graphics, and Static) while you're in a session, and RacePulse reads them directly at up to 60Hz.
+The Spa clip shows the Inputs Telemetry overlay in ACC. The red brake trace lets you see how gradually you release the pedal into a corner. The green trace shows when you pick up the throttle. To see your own traces, turn on [Inputs Telemetry](/widgets/inputs-telemetry/) in RacePulse. In ACC the brake line can also change color when ABS engages.
 
 ## Setup
 
