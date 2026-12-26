@@ -26,14 +26,14 @@ Inputs Telemetry draws your throttle and brake as a scrolling graph, beside your
 
 ## Drive against your reference lap
 
-{{< shot "inputs-telemetry-reference" "RacePulse Inputs Telemetry widget with the reference lap's throttle and brake as dashed lines behind your own, carrying on to the right of a thin line that marks now, and the time to the reference lap, plus 0.96, in red at the top left" "Show Reference Lap on, with Look Ahead at 2 s" >}}
+{{< shot "inputs-telemetry-reference" "RacePulse Inputs Telemetry widget with the reference lap's throttle and brake as dashed lines behind your own, carrying on to the right of a thin line that marks now, and the time to the reference lap, plus 0.96, in red at the top left" "Show Reference Lap and Show Time to Reference on, with Look Ahead at 2 s" >}}
 
 - **Show Reference Lap** draws your reference lap's throttle and brake as dashed lines behind your own, at the same place on track.
-- **Show Time to Reference** shows how far ahead or behind you are, at the top left of the graph: green ahead, red behind.
-- **Look Ahead** shows what the reference lap does in the next 1 to 3 seconds, to the right of a line that marks now, so you see its braking point coming.
+- **Show Time to Reference** shows how far ahead or behind you are, at the top left of the graph: green ahead, red behind. It is off until you turn it on.
+- **Look Ahead** shows what the reference lap does in the next 1 to 3 seconds, to the right of a line that marks now, so you see its braking point coming. It is 2 seconds unless you change it.
 - **Reference Lap** picks your reference lap, this session's fastest, or your last lap.
 
-Your reference lap is your fastest valid lap on the track in that car, or the lap you chose with **Use as reference** in [Sessions](/sessions/). That can be a lap another RacePulse driver sent you.
+Your reference lap is your fastest valid lap on the track in that car, or the lap you chose with **Set as reference** in [Sessions](/sessions/). That can be a lap another RacePulse driver sent you.
 
 Sessions is experimental and off until you turn on **Record sessions**, so the reference lap has nothing to show until that is on and you've driven a lap.
 
@@ -50,12 +50,13 @@ Everything below is on Inputs Telemetry's Customize page, where a live preview s
 
 ## Which sims
 
-Inputs Telemetry works in every supported sim: [iRacing](/iracing-overlay/), [Le Mans Ultimate](/lmu-overlay/), [F1 25](/f1-25-overlay/), [F1 24](/f1-24-overlay/), [ACC](/acc-overlay/), [Assetto Corsa](/assetto-corsa-overlay/), and [Assetto Corsa EVO](/assetto-corsa-evo-overlay/).
+Inputs Telemetry works in every supported sim: [iRacing](/iracing-overlay/), [Le Mans Ultimate](/lmu-overlay/), [F1 25](/f1-25-overlay/), [F1 24](/f1-24-overlay/), [ACC](/acc-overlay/), [Assetto Corsa](/assetto-corsa-overlay/), [Assetto Corsa EVO](/assetto-corsa-evo-overlay/), and [Assetto Corsa Rally](/assetto-corsa-rally-overlay/).
 
-| | iRacing | Le Mans Ultimate | F1&nbsp;25 / F1&nbsp;24 | ACC | Assetto Corsa | Assetto Corsa EVO |
-| --- | --- | --- | --- | --- | --- | --- |
-| Graph, pedal bars, gear, speed, steering wheel | Yes | Yes | Yes | Yes | Yes | Yes |
-| ABS color on the brake line | Yes | No | No | Yes | No | Yes |
+| | iRacing | Le Mans Ultimate | F1&nbsp;25 / F1&nbsp;24 | ACC | Assetto Corsa | Assetto Corsa EVO | Assetto Corsa Rally |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Graph, pedal bars, gear, speed, steering wheel | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+| Reference lap | Yes | Yes | Yes | Yes | Yes | Yes | No |
+| ABS color on the brake line | Yes | No | No | Yes | No | Yes | No |
 
 With **Steering Lock** on Auto, the wheel turns as far as your car's wheel does in iRacing, Le Mans Ultimate, and Assetto Corsa EVO. In the other sims Auto uses 540°, or choose 360° to 1080° to match your own wheel.
 
@@ -65,7 +66,7 @@ With **Steering Lock** on Auto, the wheel turns as far as your car's wheel does 
 2. In **All widgets**, turn on **Inputs Telemetry** and drag it where you want it. You don't need a game running.
 3. Choose **Lock for racing** in the bottom bar, so your clicks go to the game, and start your sim.
 
-iRacing, ACC, Assetto Corsa, and Assetto Corsa EVO need no setup. Le Mans Ultimate and F1 each need one setting turned on in the game, once: see the [Le Mans Ultimate](/lmu-overlay/#setup) and [F1 25](/f1-25-overlay/#setup) pages.
+iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, and Assetto Corsa Rally need no setup. Le Mans Ultimate and F1 each need one setting turned on in the game, once: see the [Le Mans Ultimate](/lmu-overlay/#setup) and [F1 25](/f1-25-overlay/#setup) pages.
 
 ## Questions
 

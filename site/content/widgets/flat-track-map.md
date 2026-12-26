@@ -59,7 +59,7 @@ Flat Track Map works in [iRacing](/iracing-overlay/), [Le Mans Ultimate](/lmu-ov
 
 In Le Mans Ultimate, RacePulse learns the sector lines as cars cross each one. In F1 and in single-class sessions, the other cars are gray.
 
-Flat Track Map needs data about every car, which ACC, Assetto Corsa, and Assetto Corsa EVO don't send. If you start one of them with Flat Track Map on, the widget hides and RacePulse says why. It comes back in the same place when you switch to a sim that supports it.
+Flat Track Map needs data about every car, which ACC, Assetto Corsa, Assetto Corsa EVO, and Assetto Corsa Rally don't send. If you start one of them with Flat Track Map on, the widget hides and RacePulse says why. It comes back in the same place when you switch to a sim that supports it.
 
 ## Turn it on
 

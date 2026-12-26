@@ -99,7 +99,7 @@ RacePulse supports the original Assetto Corsa and Assetto Corsa Competizione too
 - **Single executable** — One 26MB file, no installer needed
 - **No mods** — Nothing to install inside EVO, no in-game apps, no dashboards to import
 - **Lightweight** — Minimal resource usage, won't impact your FPS
-- **Multi-sim** — Same overlay app works across iRacing, ACC, Assetto Corsa, Le Mans Ultimate, F1 25, and F1 24
+- **Multi-sim** — Same overlay app works across iRacing, ACC, Assetto Corsa, Assetto Corsa Rally, Le Mans Ultimate, F1 25, and F1 24
 
 ---
 

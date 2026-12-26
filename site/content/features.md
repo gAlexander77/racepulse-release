@@ -1,7 +1,7 @@
 ---
 title: "Features"
 seoTitle: "Sim Racing Overlay Widgets & Features"
-subtitle: "16 overlay widgets, per-widget customization, widget layouts, multi-game support, and lap analysis in Sessions for iRacing, Assetto Corsa Competizione, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, F1 25, and F1 24."
+subtitle: "16 overlay widgets, per-widget customization, widget layouts, multi-game support, and lap analysis in Sessions for iRacing, Assetto Corsa Competizione, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, F1 25, and F1 24, plus Assetto Corsa Rally."
 description: "RacePulse features: 16 free sim racing overlay widgets, including Relative, Standings, Inputs Telemetry, Track Map, Fuel, Delta, Lap Log, and an LED Flag Panel."
 ogImage: "assets/widget-customization-preview.jpg"
 ---
@@ -12,6 +12,7 @@ ogImage: "assets/widget-customization-preview.jpg"
 - **Assetto Corsa Competizione** — Automatic detection via shared memory once you load into a session. ACC can't be detected from the main menu.
 - **Assetto Corsa** — Automatic detection via shared memory once a session is loaded. AC's main menu runs in a separate launcher, so it isn't detected there.
 - **Assetto Corsa EVO** — Automatic detection via the game's own shared memory once a session is loaded, from game version 0.6. Nothing to install or turn on in the game.
+- **Assetto Corsa Rally** — Automatic detection via shared memory while you drive a stage. Nothing to install or turn on in the game.
 - **Le Mans Ultimate** — Automatic detection via the game's built-in shared memory (enable Plugins in LMU settings once).
 - **F1 25** — UDP telemetry. Turn it on in the game's Telemetry Settings and send it to one of RacePulse's ports: 22025, 22024, 22023, or 20777.
 - **F1 24** — UDP telemetry, set up the same way as F1 25.
@@ -49,7 +50,7 @@ More about the [Flat Track Map overlay](/widgets/flat-track-map/), with pictures
 
 ### Track Map
 
-The circuit's shape with its turns numbered, the turn you're coming to under it, and every car on it. More than 500 layouts are built in; on a track RacePulse doesn't know, it draws the map from a lap you saved in Sessions, without turn numbers. Track line and outline width and color, text size, car marker size, and your marker's color; car markers with position, class position, number, or initials; leader and lapped-car marks, yellow flags (LMU and F1), and sector lines (iRacing, LMU, and F1). At Background Opacity 0 the map floats with no frame. Works in every supported game; the other cars show in iRacing, LMU, and F1.
+The circuit's shape with its turns numbered, the turn you're coming to under it, and every car on it. More than 500 layouts are built in; on a track RacePulse doesn't know, it draws the map from a lap you saved in Sessions, without turn numbers. Track line and outline width and color, text size, car marker size, and your marker's color; car markers with position, class position, number, or initials; leader and lapped-car marks, yellow flags (LMU and F1), and sector lines (iRacing, LMU, and F1). At Background Opacity 0 the map floats with no frame. Works in every supported game but Assetto Corsa Rally; the other cars show in iRacing, LMU, and F1.
 
 More about the [Track Map overlay](/widgets/track-map/), with pictures.
 
@@ -75,7 +76,7 @@ More about the [Lap Log overlay](/widgets/lap-log/), with pictures.
 
 ### Flag Panel
 
-An LED flag box that lights with the flag the sim is showing you, like a hardware flag box on your rig. Yellow and red flash, blue flashes slower, the checkered flag is a checkerboard, and the safety car, virtual safety car, and full course yellow show as SC, VSC, and FCY. When two flags are out, the more urgent one shows. Choose an 8 × 8, 16 × 8, or 16 × 16 grid, round or square LEDs, glow, brightness, and how fast it flashes, or Steady for no flashing at all. Green shows for 3 seconds by default, and by default the panel hides while no flag is out. Turn on **Flag Panel II** for a second panel with its own place and settings, for example one on each side of the screen. Works in every supported game; the Customize page previews every flag and shows which sims send it.
+An LED flag box that lights with the flag the sim is showing you, like a hardware flag box on your rig. Yellow and red flash, blue flashes slower, the checkered flag is a checkerboard, and the safety car, virtual safety car, and full course yellow show as SC, VSC, and FCY. When two flags are out, the more urgent one shows. Choose an 8 × 8, 16 × 8, or 16 × 16 grid, round or square LEDs, glow, brightness, and how fast it flashes, or Steady for no flashing at all. Green shows for 3 seconds by default, and by default the panel hides while no flag is out. Turn on **Flag Panel II** for a second panel with its own place and settings, for example one on each side of the screen. Works in every supported game but Assetto Corsa Rally; the Customize page previews every flag and shows which sims send it.
 
 More about the [Flag Panel](/widgets/flag-panel/), with a picture of every flag.
 
@@ -117,15 +118,17 @@ Fuel left and laps left, with fuel use averaged over your recent laps (pit and r
 
 ## Widget Support by Game
 
-| Widget | iRacing | Le Mans Ultimate | F1 25 / F1 24 | ACC | Assetto Corsa | Assetto Corsa EVO |
-| --- | --- | --- | --- | --- | --- | --- |
-| Telemetry Core, Inputs Telemetry, Lap Log, Flag Panel | Yes | Yes | Yes | Yes | Yes | Yes |
-| Flat Track Map, Relative, Standings | Yes | Yes | Yes | No | No | No |
-| Track Map | Yes | Yes | Yes | Your car only | Your car only | Your car only |
-| Speed, Gear, RPM, Lap Times, Inputs, Fuel, G-Force | Yes | Yes | Yes | Yes | Yes | Yes |
-| Delta | Yes | Yes | No | Yes | No | Yes |
+| Widget | iRacing | Le Mans Ultimate | F1 25 / F1 24 | ACC | Assetto Corsa | Assetto Corsa EVO | Assetto Corsa Rally |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Telemetry Core, Inputs Telemetry | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+| Lap Log, Flag Panel | Yes | Yes | Yes | Yes | Yes | Yes | No |
+| Flat Track Map, Relative, Standings | Yes | Yes | Yes | No | No | No | No |
+| Track Map | Yes | Yes | Yes | Your car only | Your car only | Your car only | No |
+| Speed, Gear, RPM, Lap Times, Inputs, G-Force | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+| Fuel | Yes | Yes | Yes | Yes | Yes | Yes | No |
+| Delta | Yes | Yes | No | Yes | No | Yes | No |
 
-F1 and Assetto Corsa don't send a live delta, so Delta isn't offered there. Some settings also depend on the game, such as iRating and license in Relative (iRacing only). Each widget card shows the sims it works in, and settings that only some sims support are marked with those sims.
+F1 and Assetto Corsa don't send a live delta, so Delta isn't offered there. In Assetto Corsa Rally, Lap Times shows the stage clock. Some settings also depend on the game, such as iRating and license in Relative (iRacing only). Each widget card shows the sims it works in, and settings that only some sims support are marked with those sims.
 
 Each sim sends its own set of flags, so the Flag Panel shows what that sim reports: for example, F1 has the safety car and virtual safety car, Le Mans Ultimate the full course yellow, and iRacing a caution, the meatball, and debris.
 
@@ -190,8 +193,8 @@ Show your widgets inside your VR headset in iRacing, ACC, Assetto Corsa, and Le 
 Save your laps and see where you gain and lose time. Free, and on your PC only. The [Sessions page](/sessions/) has the details.
 
 - **Off until you turn it on:** turn on **Record sessions** on the Sessions page or in Settings › Sessions, and RacePulse saves each complete lap. Out laps and in laps aren't saved, and nothing is uploaded.
-- **Your laps by track and car,** in sessions, with your best lap and your best possible lap from your best sectors
-- **Compare any two laps:** where the time went, each turn's braking point, slowest speed, full throttle, and exit speed, and charts of speed, throttle, brake, steering, and gear beside the track map, with zoom
+- **Your laps by track and car,** in a strip across the top, with your best lap and your best possible lap from your best sectors
+- **Compare any two laps:** where the time went, each turn's braking point, slowest speed, full throttle, and exit speed, and charts of speed, throttle, brake, steering, and gear beside a track map that shows where you lost and gained, with zoom
 - **A whole session in one table:** every lap's sectors, gap, fuel, top speed, and tires
 - **Your reference lap in Inputs Telemetry:** its throttle and brake behind yours as you drive, the gap to it, and what it does next
 - **Save as a file:** a `.lap` file for another RacePulse driver, or a spreadsheet (CSV); **Import a lap** opens `.lap` files

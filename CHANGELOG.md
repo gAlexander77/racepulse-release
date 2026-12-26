@@ -2,6 +2,49 @@
 
 All notable changes to RacePulse releases are documented here.
 
+## [v0.6.0] — 2026-12-25
+
+RacePulse 0.6.0 adds Assetto Corsa Rally, puts your lap on one screen in Sessions, and makes the side menu calmer.
+
+### New
+
+- **Assetto Corsa Rally:** drive a stage and RacePulse connects by itself, with nothing to set up. Eight widgets work: Speed, Gear, RPM, Inputs, G-Force, Lap Times (the stage clock), Telemetry Core, and Inputs Telemetry. The Telemetry dashboard works too. See the [Assetto Corsa Rally page](https://racepulse.racing/assetto-corsa-rally-overlay/).
+- **Sessions on one screen (experimental):** the whole page is new, and everything it did before is still there.
+  - **Your laps in a strip across the top,** in the order you drove them, with your best and best possible time.
+  - **The map and the charts side by side.** The map shows where you lost and gained time, with a ring for the reference car. Your turns are a strip above the charts: stronger red where a turn cost more, green where you gained.
+  - **Drag across a chart to zoom,** as before. It now also says how long that part is and what it cost you.
+  - **Set a lap as your reference** by right-clicking it. When another lap is your reference, **Set all-time best as reference** goes back to your fastest.
+  - **Compare with a lap from another day,** which now shows its day instead of a lap number. The list is sorted by session.
+- **Your first lap in Sessions:** with **Record sessions** on, the lap draws itself on the page while you drive it. The page says what RacePulse is waiting for and, if a lap isn't saved, why. A small note over the game says the same until your first lap is saved.
+
+### Improved
+
+- **Side menu:** more room, a red tint on the page you're on, and one Experimental heading. A crossed-out eye marks a widget that's hidden for now, and a "no" sign marks one the connected game can't feed. Fold the menu with the tab on its edge; the names then show as soon as you point at an icon.
+- **Your reference lap in Inputs Telemetry** is drawn 2 seconds ahead unless you choose another **Look Ahead**, so you see its braking point before you get there. **Show Time to Reference** is off until you turn it on.
+- **In VR,** Inputs Telemetry shows your reference lap and the Track Map shows the track.
+- **Sharper drawing:** Inputs Telemetry, the Flag Panel, and the Sessions charts stay sharp at every size.
+- **Connection menu:** the games are always in the same order.
+- A new desktop icon and a new RacePulse wordmark.
+
+### Fixed
+
+- **Sessions:** if the game stuttered, a lap could be saved with a time that was too fast, even as your best lap.
+- **Sessions:** restarting on lap 1 in Assetto Corsa, ACC, or Assetto Corsa EVO could join two attempts into one lap.
+- **Sessions:** after a spin in Le Mans Ultimate or ACC, the gap to the other lap could be wrong for the rest of the lap.
+- **Sessions:** a lap file you deleted in File Explorer stayed in the list.
+- **Inputs Telemetry:** the graph could show more seconds than its **Graph Length**, and the time to your reference could jump just after the line on short laps, and at Silverstone in ACC.
+- **Assetto Corsa and ACC:** RacePulse could stay connected after you closed the game while another Assetto Corsa game was open.
+- **Le Mans Ultimate and Assetto Corsa EVO:** RacePulse could disconnect while the game was still running.
+- Opening a widget from another page showed All widgets first, and long widget names were cut short on narrow cards.
+
+### Good to know
+
+- Assetto Corsa Rally doesn't send laps, positions, flags, or other cars, so the other widgets and Sessions aren't available in it. VR widgets aren't either.
+- If you already saved **Look Ahead** in Inputs Telemetry, your choice stays. **Show Time to Reference** goes back to off only if your reference lap was off too.
+- A lap that was already saved with a time that's too fast keeps it. Delete the lap in Sessions if it looks too good to be true.
+
+Something not right? Please [open an issue on GitHub](https://github.com/gAlexander77/racepulse-release/issues) with the game, the track, and what you saw.
+
 ## [v0.5.0] — 2026-12-13
 
 RacePulse 0.5.0 adds Sessions, a page that saves your laps and shows where you gain and lose time, and the Track Map, a widget with the circuit's real turns. Both are free.

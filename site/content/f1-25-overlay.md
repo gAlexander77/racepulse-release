@@ -105,7 +105,7 @@ All widgets are independently customizable:
 - **Single executable** — 26MB `.exe`, no installer or dependencies
 - **One-time setup** — Enable UDP telemetry once in F1 25, done forever
 - **Lightweight** — Minimal resource footprint alongside the game
-- **Multi-sim** — Same app also works with iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, and F1 24
+- **Multi-sim** — Same app also works with iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, Assetto Corsa Rally, Le Mans Ultimate, and F1 24
 
 ---
 

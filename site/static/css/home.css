@@ -409,7 +409,7 @@
 .sim .name, .sim .badge { position: relative; }
 .sim:hover img { opacity: .88; }
 
-.sim-guide { background: linear-gradient(115deg, #3f0e1a, #180b10); }
+.sim-guide { grid-column: 1 / -1; min-height: 120px; background: linear-gradient(115deg, #3f0e1a, #180b10); }
 .go {
   position: absolute;
   top: 18px;

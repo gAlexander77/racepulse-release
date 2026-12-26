@@ -48,7 +48,7 @@ Save the widgets on screen as a [widget layout](/features/#widget-layouts) to ke
 
 ## Which sims
 
-Most widgets work in all seven supported sims: iRacing, Assetto Corsa Competizione, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, F1 25, and F1 24. Relative, Standings, and Flat Track Map need data about every car, which iRacing, Le Mans Ultimate, and F1 send. [Widget Support by Game](/features/#widget-support-by-game) has the full table.
+Most widgets work in seven sims: iRacing, Assetto Corsa Competizione, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, F1 25, and F1 24. Eight of them also work in [Assetto Corsa Rally](/assetto-corsa-rally-overlay/). Relative, Standings, and Flat Track Map need data about every car, which iRacing, Le Mans Ultimate, and F1 send. [Widget Support by Game](/features/#widget-support-by-game) has the full table.
 
 Widgets also show inside a VR headset in four sims. VR widgets are experimental; the [VR Guide](/vr/) has the setup.
 

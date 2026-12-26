@@ -95,7 +95,7 @@ RacePulse supports both F1 24 and F1 25 simultaneously. If you have both games i
 - **Single executable** — 26MB `.exe`, no installer needed
 - **Simple setup** — Enable UDP telemetry once in F1 24 and forget about it
 - **Lightweight** — Won't impact your game performance
-- **Multi-sim** — Same app works with iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, and F1 25
+- **Multi-sim** — Same app works with iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, Assetto Corsa Rally, Le Mans Ultimate, and F1 25
 
 ---
 
