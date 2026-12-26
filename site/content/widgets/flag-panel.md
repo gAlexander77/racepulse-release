@@ -93,7 +93,7 @@ Everything below is on the panel's Customize page. Pick a flag from the bar unde
 
 ## Which sims
 
-Flag Panel works in every sim RacePulse supports: [iRacing](/iracing-overlay/), [Le Mans Ultimate](/lmu-overlay/), [F1 25](/f1-25-overlay/), [F1 24](/f1-24-overlay/), [ACC](/acc-overlay/), [Assetto Corsa](/assetto-corsa-overlay/), and [Assetto Corsa EVO](/assetto-corsa-evo-overlay/). Each sends its own set of flags, listed under [Every flag](#every-flag).
+Flag Panel works in every sim RacePulse supports except Assetto Corsa Rally: [iRacing](/iracing-overlay/), [Le Mans Ultimate](/lmu-overlay/), [F1 25](/f1-25-overlay/), [F1 24](/f1-24-overlay/), [ACC](/acc-overlay/), [Assetto Corsa](/assetto-corsa-overlay/), and [Assetto Corsa EVO](/assetto-corsa-evo-overlay/). Each sends its own set of flags, listed under [Every flag](#every-flag).
 
 On the Customize page, hover a flag to see which sims send it. The flags a connected sim doesn't send are dimmed.
 

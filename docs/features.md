@@ -8,11 +8,12 @@ RacePulse is a desktop telemetry overlay application designed for sim racing. Th
 - **Assetto Corsa Competizione** — Automatic detection via shared memory once you load into a session. ACC can't be detected from the main menu.
 - **Assetto Corsa** — Automatic detection via shared memory once a session is loaded. AC's main menu runs in a separate launcher, so it isn't detected there.
 - **Assetto Corsa EVO** — Automatic detection via the game's own shared memory once a session is loaded, from game version 0.6. Nothing to install or turn on in the game.
+- **Assetto Corsa Rally** — Automatic detection via shared memory while you drive a stage. Nothing to install or turn on in the game.
 - **Le Mans Ultimate** — Automatic detection via the game's built-in shared memory (enable Plugins in LMU settings once).
 - **F1 25** — UDP telemetry. Turn it on in the game's Telemetry Settings and send it to one of RacePulse's ports: 22025, 22024, 22023, or 20777.
 - **F1 24** — UDP telemetry, set up the same way as F1 25.
 
-RacePulse auto-detects the running game and begins capturing telemetry. Multiple game support means you can switch between sims without reconfiguring, and the connection pill at the top of the window can also pick a sim by hand. Most widgets work in every supported game. A few need data that only some sims send; see [Widget Support by Game](#widget-support-by-game).
+RacePulse auto-detects the running game and begins capturing telemetry. Multiple game support means you can switch between sims without reconfiguring, and the connection pill at the top of the window can also pick a sim by hand. Most widgets work in every circuit game. A few need data that only some sims send; see [Widget Support by Game](#widget-support-by-game).
 
 ## Telemetry Capture
 
@@ -48,12 +49,14 @@ Country flags come from each driver's profile flair in iRacing, their nationalit
 
 ## Widget Support by Game
 
-| Widget | iRacing | Le Mans Ultimate | F1 25 / F1 24 | ACC | Assetto Corsa | Assetto Corsa EVO |
-| --- | --- | --- | --- | --- | --- | --- |
-| Speed, Gear, RPM, Lap Times, Inputs, Fuel, G-Force | Yes | Yes | Yes | Yes | Yes | Yes |
-| Delta | Yes | Yes | No | Yes | No | Yes |
-| Telemetry Core, Inputs Telemetry, Lap Log, Flag Panel | Yes | Yes | Yes | Yes | Yes | Yes |
-| Flat Track Map, Relative, Standings | Yes | Yes | Yes | No | No | No |
+| Widget | iRacing | Le Mans Ultimate | F1 25 / F1 24 | ACC | Assetto Corsa | Assetto Corsa EVO | Assetto Corsa Rally |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Speed, Gear, RPM, Lap Times, Inputs, G-Force | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+| Fuel | Yes | Yes | Yes | Yes | Yes | Yes | No |
+| Delta | Yes | Yes | No | Yes | No | Yes | No |
+| Telemetry Core, Inputs Telemetry | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+| Lap Log, Flag Panel | Yes | Yes | Yes | Yes | Yes | Yes | No |
+| Flat Track Map, Relative, Standings | Yes | Yes | Yes | No | No | No | No |
 
 F1 and Assetto Corsa don't send a live delta, so Delta isn't offered there. Some settings also depend on the game, such as iRating and license in Relative (iRacing only). Each widget card shows the sims it works in, and settings that only some sims support are marked with those sims.
 

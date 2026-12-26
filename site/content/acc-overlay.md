@@ -105,7 +105,7 @@ RacePulse supports the original Assetto Corsa and Assetto Corsa EVO too, each wi
 - **VR overlays** — Your widgets in your headset through SteamVR (experimental). See the [VR Guide](/vr/)
 - **Zero configuration** — No imports, no plugin setup, no dashboard files
 - **Lightweight** — Designed to run alongside demanding sims without impacting FPS
-- **Multi-sim support** — The same app works with iRacing, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, F1 25, and F1 24
+- **Multi-sim support** — The same app works with iRacing, Assetto Corsa, Assetto Corsa EVO, Assetto Corsa Rally, Le Mans Ultimate, F1 25, and F1 24
 
 ---
 

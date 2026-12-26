@@ -92,6 +92,10 @@ RacePulse reads these buffers directly. Each widget is a separate transparent, a
 
 RacePulse supports Assetto Corsa EVO too. EVO has its own shared memory, separate from the original game's, and RacePulse reads it from game version 0.6. See the [Assetto Corsa EVO overlay page](/assetto-corsa-evo-overlay/) for its setup and widgets.
 
+## Driving Assetto Corsa Rally?
+
+RacePulse supports Assetto Corsa Rally too, with eight widgets on a stage. See the [Assetto Corsa Rally overlay page](/assetto-corsa-rally-overlay/).
+
 ## Racing in Assetto Corsa Competizione?
 
 RacePulse supports Assetto Corsa Competizione too. See the [ACC overlay page](/acc-overlay/) for its setup and widgets.
@@ -103,7 +107,7 @@ RacePulse supports Assetto Corsa Competizione too. See the [ACC overlay page](/a
 - **VR overlays** — Your widgets in your headset through SteamVR (experimental). See the [VR Guide](/vr/)
 - **No plugin setup** — No launcher apps, no scripts, no dashboards to import
 - **Lightweight** — Minimal resource usage, won't impact your FPS
-- **Multi-sim** — Same overlay app works across iRacing, ACC, Assetto Corsa EVO, Le Mans Ultimate, F1 25, and F1 24
+- **Multi-sim** — Same overlay app works across iRacing, ACC, Assetto Corsa EVO, Assetto Corsa Rally, Le Mans Ultimate, F1 25, and F1 24
 
 ---
 

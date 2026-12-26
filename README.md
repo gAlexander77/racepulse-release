@@ -8,7 +8,7 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
 
-RacePulse gives you real-time telemetry overlays for sim racing. Lightweight, modular widgets that float over your game for speed, throttle/brake inputs, lap times, fuel, standings, and more. Auto-detects iRacing, Assetto Corsa Competizione, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, F1 25, and F1 24. Single `.exe`, no installer.
+RacePulse gives you real-time telemetry overlays for sim racing. Lightweight, modular widgets that float over your game for speed, throttle/brake inputs, lap times, fuel, standings, and more. Auto-detects iRacing, Assetto Corsa Competizione, Assetto Corsa, Assetto Corsa EVO, Assetto Corsa Rally, Le Mans Ultimate, F1 25, and F1 24. Single `.exe`, no installer.
 
 **Main Application**
 
@@ -24,7 +24,7 @@ If RacePulse improves your setup, please consider giving this repo a star. It he
 
 ## Free Features (Current)
 
-- iRacing, Assetto Corsa Competizione, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, F1 25, and F1 24 support with auto-detection
+- iRacing, Assetto Corsa Competizione, Assetto Corsa, Assetto Corsa EVO, Assetto Corsa Rally, Le Mans Ultimate, F1 25, and F1 24 support with auto-detection
 - 16 overlay widgets
   - Basic: Speed, Gear, RPM, Lap Times, Delta, Inputs, Fuel, and G-Force
   - Advanced: Telemetry Core, Inputs Telemetry, Flat Track Map, Track Map, Relative, Standings, Lap Log, and Flag Panel
@@ -44,7 +44,7 @@ If RacePulse improves your setup, please consider giving this repo a star. It he
 
 1. Download `RacePulse.exe` from [Releases](../../releases)
 2. Launch it (no install required)
-3. Start your sim (iRacing, ACC, AC, AC EVO, LMU, F1 25, or F1 24) and load into a session. RacePulse auto-connects. LMU and F1 need one in-game setting first; see [Supported Games](#supported-games).
+3. Start your sim (iRacing, ACC, AC, AC EVO, AC Rally, LMU, F1 25, or F1 24) and load into a session. RacePulse auto-connects. LMU and F1 need one in-game setting first; see [Supported Games](#supported-games).
 4. In **All widgets**, turn on the widgets you want, drag them into place, and choose **Lock for racing** in the bottom bar
 
 ## Preview
@@ -103,19 +103,20 @@ RacePulse also updates itself: it checks for new versions when it starts and off
 | **Assetto Corsa Competizione** | Shared memory | No configuration needed. Detected once you load into a session (not from the main menu)                 |
 | **Assetto Corsa**              | Shared memory | No configuration needed. Detected once a session is loaded (the main menu is a separate launcher)        |
 | **Assetto Corsa EVO**          | Shared memory | No configuration needed. Game version 0.6 or newer; detected once a session is loaded                   |
+| **Assetto Corsa Rally**        | Shared memory | No configuration needed. Sends data while you drive a stage                                             |
 | **Le Mans Ultimate**           | Shared memory | Enable Plugins in LMU's Gameplay settings; uses the built-in shared memory interface                    |
 | **F1 25**                      | UDP           | Enable UDP telemetry in game settings and set the port to 22025, 22024, 22023, or 20777 (format 2025)   |
 | **F1 24**                      | UDP           | Enable UDP telemetry in game settings and set the port to 22025, 22024, 22023, or 20777 (format 2024)   |
 
-Per-game guides: [iRacing](https://racepulse.racing/iracing-overlay/) · [ACC](https://racepulse.racing/acc-overlay/) · [Assetto Corsa](https://racepulse.racing/assetto-corsa-overlay/) · [Assetto Corsa EVO](https://racepulse.racing/assetto-corsa-evo-overlay/) · [Le Mans Ultimate](https://racepulse.racing/lmu-overlay/) · [F1 25](https://racepulse.racing/f1-25-overlay/) · [F1 24](https://racepulse.racing/f1-24-overlay/)
+Per-game guides: [iRacing](https://racepulse.racing/iracing-overlay/) · [ACC](https://racepulse.racing/acc-overlay/) · [Assetto Corsa](https://racepulse.racing/assetto-corsa-overlay/) · [Assetto Corsa EVO](https://racepulse.racing/assetto-corsa-evo-overlay/) · [Assetto Corsa Rally](https://racepulse.racing/assetto-corsa-rally-overlay/) · [Le Mans Ultimate](https://racepulse.racing/lmu-overlay/) · [F1 25](https://racepulse.racing/f1-25-overlay/) · [F1 24](https://racepulse.racing/f1-24-overlay/)
 
 RacePulse automatically detects which game is running and begins capturing telemetry. If F1 doesn't connect, another app may be using that port: pick another of these ports in the game.
 
-Relative, Standings, and Flat Track Map work in iRacing, Le Mans Ultimate, and F1. Delta works in iRacing, Le Mans Ultimate, ACC, and Assetto Corsa EVO. Every other widget works in all seven games; Track Map shows the other cars in iRacing, Le Mans Ultimate, and F1.
+Relative, Standings, and Flat Track Map work in iRacing, Le Mans Ultimate, and F1. Delta works in iRacing, Le Mans Ultimate, ACC, and Assetto Corsa EVO. Every other widget works in all of these games except Assetto Corsa Rally, which has eight: Speed, Gear, RPM, Lap Times (the stage clock), Inputs, G-Force, Telemetry Core, and Inputs Telemetry. Track Map shows the other cars in iRacing, Le Mans Ultimate, and F1.
 
 ## Core Features
 
-- Real-time racing telemetry overlays for iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, F1 25, and F1 24
+- Real-time racing telemetry overlays for iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, Assetto Corsa Rally, Le Mans Ultimate, F1 25, and F1 24
 - Modular widget system (speed, gear, RPM, delta, inputs, fuel, G-force, relative, standings, track map, lap log, flag panel, and more)
 - Per-widget customization with persistent settings
 - Widget layouts that remember their widgets, places, sizes, settings, and monitors

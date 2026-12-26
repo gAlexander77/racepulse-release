@@ -93,7 +93,7 @@ Standings works in [iRacing](/iracing-overlay/), [Le Mans Ultimate](/lmu-overlay
 
 In iRacing, **Show iRating Change (Beta)** also shows each driver's projected iRating gain or loss in races and qualifying.
 
-Standings needs data about every car, which ACC, Assetto Corsa, and Assetto Corsa EVO don't send. If you start one of them with Standings on, the widget hides and RacePulse says why. It comes back in the same place when you switch to a sim that supports it.
+Standings needs data about every car, which ACC, Assetto Corsa, Assetto Corsa EVO, and Assetto Corsa Rally don't send. If you start one of them with Standings on, the widget hides and RacePulse says why. It comes back in the same place when you switch to a sim that supports it.
 
 ## Turn it on
 

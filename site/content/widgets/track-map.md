@@ -54,7 +54,7 @@ With **Background Opacity** at 0 the frame goes too, so the map floats over the 
 
 ## Which sims
 
-Track Map works in every sim RacePulse supports: [iRacing](/iracing-overlay/), [Le Mans Ultimate](/lmu-overlay/), [F1 25](/f1-25-overlay/), [F1 24](/f1-24-overlay/), [ACC](/acc-overlay/), [Assetto Corsa](/assetto-corsa-overlay/), and [Assetto Corsa EVO](/assetto-corsa-evo-overlay/).
+Track Map works in every sim RacePulse supports except Assetto Corsa Rally: [iRacing](/iracing-overlay/), [Le Mans Ultimate](/lmu-overlay/), [F1 25](/f1-25-overlay/), [F1 24](/f1-24-overlay/), [ACC](/acc-overlay/), [Assetto Corsa](/assetto-corsa-overlay/), and [Assetto Corsa EVO](/assetto-corsa-evo-overlay/).
 
 | | iRacing | Le Mans Ultimate | F1&nbsp;25 / F1&nbsp;24 | ACC, Assetto Corsa, Assetto Corsa EVO |
 | --- | --- | --- | --- | --- |

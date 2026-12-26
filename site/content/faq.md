@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 subtitle: "Frequently asked questions about RacePulse — setup, supported games, widgets, troubleshooting, and more."
-description: "Answers to common questions about RacePulse: free sim racing telemetry overlay for iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate, F1 25, and F1 24."
+description: "Answers to common questions about RacePulse: free sim racing telemetry overlay for iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, Assetto Corsa Rally, Le Mans Ultimate, F1 25, and F1 24."
 ogImage: "assets/application-preview.jpg"
 ---
 
@@ -23,7 +23,7 @@ ogImage: "assets/application-preview.jpg"
       "name": "What sim racing games does RacePulse support?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "RacePulse supports seven games: iRacing, Assetto Corsa Competizione (ACC), Assetto Corsa, Assetto Corsa EVO, Le Mans Ultimate (LMU), F1 25, and F1 24. iRacing, ACC, AC, AC EVO, and LMU use Windows shared memory (LMU needs the Enable Plugins toggle turned on once, and AC EVO needs game version 0.6 or newer). F1 25 and F1 24 use UDP telemetry (one-time setting in the game)."
+        "text": "RacePulse supports eight games: iRacing, Assetto Corsa Competizione (ACC), Assetto Corsa, Assetto Corsa EVO, Assetto Corsa Rally, Le Mans Ultimate (LMU), F1 25, and F1 24. iRacing, ACC, AC, AC EVO, AC Rally, and LMU use Windows shared memory (LMU needs the Enable Plugins toggle turned on once, and AC EVO needs game version 0.6 or newer). F1 25 and F1 24 use UDP telemetry (one-time setting in the game)."
       }
     },
     {
@@ -36,10 +36,18 @@ ogImage: "assets/application-preview.jpg"
     },
     {
       "@type": "Question",
+      "name": "Does RacePulse support Assetto Corsa Rally?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, from RacePulse 0.6.0. It reads the shared memory the game publishes, with nothing to install or turn on. Drive a stage and RacePulse connects. 8 of the 16 widgets work: Speed, Gear, RPM, Lap Times (the stage clock), Inputs, G-Force, Telemetry Core, and Inputs Telemetry. The game doesn't send laps, flags, or other cars, so the other widgets, Sessions, and VR widgets aren't available in it."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Do I need to install plugins or configure anything?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No plugins to install for any game. For iRacing, ACC, Assetto Corsa, and Assetto Corsa EVO, RacePulse detects the game automatically via shared memory; ACC, Assetto Corsa, and Assetto Corsa EVO are detected once you load into a session. For Le Mans Ultimate, turn on Enable Plugins in Settings > Gameplay (one-time). RacePulse reads the shared memory interface built into the game. For F1 25 and F1 24, enable UDP Telemetry in the game's settings and set the UDP port to one RacePulse listens on: 22025, 22024, 22023, or 20777."
+        "text": "No plugins to install for any game. For iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, and Assetto Corsa Rally, RacePulse detects the game automatically via shared memory; ACC, Assetto Corsa, and Assetto Corsa EVO are detected once you load into a session, and Assetto Corsa Rally once you drive a stage. For Le Mans Ultimate, turn on Enable Plugins in Settings > Gameplay (one-time). RacePulse reads the shared memory interface built into the game. For F1 25 and F1 24, enable UDP Telemetry in the game's settings and set the UDP port to one RacePulse listens on: 22025, 22024, 22023, or 20777."
       }
     },
     {
@@ -71,7 +79,7 @@ ogImage: "assets/application-preview.jpg"
       "name": "What operating system does RacePulse run on?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "RacePulse runs on Windows 10 and Windows 11 (64-bit). iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, and Le Mans Ultimate support is Windows-only because those games use Windows shared memory. F1 25 and F1 24 use UDP which is cross-platform in principle, but the overlay windows currently require Windows."
+        "text": "RacePulse runs on Windows 10 and Windows 11 (64-bit). iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, Assetto Corsa Rally, and Le Mans Ultimate support is Windows-only because those games use Windows shared memory. F1 25 and F1 24 use UDP which is cross-platform in principle, but the overlay windows currently require Windows."
       }
     },
     {
@@ -146,7 +154,7 @@ No. RacePulse is a single portable executable, about 26MB. Download `RacePulse.e
 
 ### What operating system does RacePulse run on?
 
-Windows 10 and Windows 11 (64-bit). iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, and Le Mans Ultimate support is Windows-only because those games use Windows shared memory for telemetry. F1 25 and F1 24 use UDP which is cross-platform in principle, but the overlay windows currently require Windows.
+Windows 10 and Windows 11 (64-bit). iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, Assetto Corsa Rally, and Le Mans Ultimate support is Windows-only because those games use Windows shared memory for telemetry. F1 25 and F1 24 use UDP which is cross-platform in principle, but the overlay windows currently require Windows.
 
 ### How do I update RacePulse?
 
@@ -164,7 +172,7 @@ RacePulse has no installer, so there's no uninstaller either. If you used VR wid
 
 ### Is RacePulse allowed in online races and leagues?
 
-RacePulse gets its data from the telemetry each game makes available to other programs: shared memory in iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, and Le Mans Ultimate, and UDP telemetry in F1 25 and F1 24. It reads that data and never changes it.
+RacePulse gets its data from the telemetry each game makes available to other programs: shared memory in iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, Assetto Corsa Rally, and Le Mans Ultimate, and UDP telemetry in F1 25 and F1 24. It reads that data and never changes it.
 
 Rules on overlays and third-party tools vary between games, series, and organizers, and they can change. Don't use RacePulse where overlays or telemetry tools are prohibited, and if you're unsure, check with the organizer first. The [Terms of Use](/terms/) have the details.
 
@@ -174,12 +182,13 @@ Rules on overlays and third-party tools vary between games, series, and organize
 
 ### What sim racing games does RacePulse support?
 
-RacePulse supports seven games:
+RacePulse supports eight games:
 
 - [**iRacing**](/iracing-overlay/) — Windows shared memory, no setup needed
 - [**Assetto Corsa Competizione**](/acc-overlay/) — Windows shared memory, no setup needed; load into a session to be detected
 - [**Assetto Corsa**](/assetto-corsa-overlay/) — Windows shared memory, no setup needed; load into a session to be detected
 - [**Assetto Corsa EVO**](/assetto-corsa-evo-overlay/) — the game's own shared memory, no setup needed; game version 0.6 or newer, load into a session to be detected
+- [**Assetto Corsa Rally**](/assetto-corsa-rally-overlay/) — Windows shared memory, no setup needed; drive a stage to be detected
 - [**Le Mans Ultimate**](/lmu-overlay/) — built-in shared memory, enable Plugins in LMU settings once
 - [**F1 25**](/f1-25-overlay/) — UDP telemetry, enable in game settings once and pick one of RacePulse's ports
 - [**F1 24**](/f1-24-overlay/) — UDP telemetry, enable in game settings once and pick one of RacePulse's ports
@@ -188,9 +197,13 @@ RacePulse supports seven games:
 
 Yes, from RacePulse 0.4.5. RacePulse reads the shared memory built into Assetto Corsa EVO, from game version 0.6, with nothing to install or turn on in the game. Load into a session and it connects. 13 of the 16 widgets work in EVO, including Delta, Lap Log, Inputs Telemetry, and the Flag Panel. Relative, Standings, and Flat Track Map need other drivers' data that EVO doesn't share. See the [Assetto Corsa EVO page](/assetto-corsa-evo-overlay/).
 
+### Does RacePulse support Assetto Corsa Rally?
+
+Yes, from RacePulse 0.6.0. It reads the shared memory the game publishes, with nothing to install or turn on. Drive a stage and RacePulse connects. 8 of the 16 widgets work: Speed, Gear, RPM, Lap Times (the stage clock), Inputs, G-Force, Telemetry Core, and Inputs Telemetry. The game doesn't send laps, flags, or other cars, so the other widgets, Sessions, and VR widgets aren't available in it. See the [Assetto Corsa Rally page](/assetto-corsa-rally-overlay/).
+
 ### Do I need to install plugins or configure anything?
 
-For **iRacing, ACC, Assetto Corsa, and Assetto Corsa EVO** — no. RacePulse detects these games automatically via shared memory with zero configuration. ACC, Assetto Corsa, and Assetto Corsa EVO can't be detected from their main menus, so load into a session first.
+For **iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, and Assetto Corsa Rally** — no. RacePulse detects these games automatically via shared memory with zero configuration. ACC, Assetto Corsa, and Assetto Corsa EVO can't be detected from their main menus, so load into a session first. Assetto Corsa Rally sends data only while you drive a stage.
 
 For **Le Mans Ultimate** — one-time step: go to **Settings > Gameplay** and turn on **Enable Plugins**. RacePulse reads the shared memory interface built into the game, so there is no plugin DLL to install.
 
@@ -219,11 +232,12 @@ See the full [features page](/features/) for details on each widget.
 
 ### Do all widgets work with every game?
 
-Most widgets work across all seven supported games. The exceptions:
+Most widgets work in every circuit game. The exceptions:
 
 - **Relative, Standings, and Flat Track Map** — iRacing, Le Mans Ultimate, and F1 (they need data about every car that ACC, Assetto Corsa, and Assetto Corsa EVO don't send)
 - **Delta** — iRacing, Le Mans Ultimate, ACC, and Assetto Corsa EVO (F1 and Assetto Corsa don't send a live delta)
-- **Track Map** — every game; the other cars show in iRacing, Le Mans Ultimate, and F1
+- **Track Map** — every game but Assetto Corsa Rally; the other cars show in iRacing, Le Mans Ultimate, and F1
+- **Assetto Corsa Rally** — Speed, Gear, RPM, Lap Times (the stage clock), Inputs, G-Force, Telemetry Core, and Inputs Telemetry
 
 Some settings depend on the game too. iRating, license, and who's talking in Relative and Standings are iRacing only, and country flags show in iRacing, F1, and Le Mans Ultimate online servers. The app marks each widget and setting with the sims it works in.
 
@@ -289,6 +303,7 @@ RacePulse does not sell personal data and does not use analytics to collect raci
 
 - Make sure you are **in a session** (on track or in replay), not in the main menu — shared memory is only populated while on track
 - For **ACC, Assetto Corsa, and Assetto Corsa EVO**: they can't be detected from the main menu, so load into a session first. Assetto Corsa EVO needs game version 0.6 or newer.
+- For **Assetto Corsa Rally**: it sends data only while you drive a stage.
 - For **Le Mans Ultimate**: verify that **Settings > Gameplay > Enable Plugins** is turned on
 - For **F1 25/F1 24**: verify that **UDP Telemetry** is enabled and the **UDP Port** is 22025, 22024, 22023, or 20777. If it still doesn't connect, another app may be using that port; pick another of these ports in the game, or close the other app.
 - Check the connection pill at the top of RacePulse. It reads **LIVE** when telemetry arrives. If it reads **Not connected**, click it to auto-detect, or open its menu to pick your sim.

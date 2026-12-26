@@ -51,19 +51,20 @@ Everything below is on Telemetry Core's Customize page, where a live preview sho
 
 ## Which sims
 
-Telemetry Core works in every sim RacePulse supports: [iRacing](/iracing-overlay/), [Le Mans Ultimate](/lmu-overlay/), [F1 25](/f1-25-overlay/), [F1 24](/f1-24-overlay/), [ACC](/acc-overlay/), [Assetto Corsa](/assetto-corsa-overlay/), and [Assetto Corsa EVO](/assetto-corsa-evo-overlay/).
+Telemetry Core works in every sim RacePulse supports: [iRacing](/iracing-overlay/), [Le Mans Ultimate](/lmu-overlay/), [F1 25](/f1-25-overlay/), [F1 24](/f1-24-overlay/), [ACC](/acc-overlay/), [Assetto Corsa](/assetto-corsa-overlay/), [Assetto Corsa EVO](/assetto-corsa-evo-overlay/), and [Assetto Corsa Rally](/assetto-corsa-rally-overlay/).
 
 Some readings and options need data that only some sims send:
 
-| | iRacing | Le Mans Ultimate | F1&nbsp;25 / F1&nbsp;24 | ACC | Assetto Corsa | Assetto Corsa EVO |
-| --- | --- | --- | --- | --- | --- | --- |
-| Elapsed Time | Yes | Yes | Yes | No | No | No |
-| Class Position | Yes | Yes | No | No | No | No |
-| Delta to Best, the delta bar, and Water Temp | Yes | Yes | No | Yes | No | Yes |
-| Fuel Laps Left | No | No | Yes | Yes | No | Yes |
-| Brake Bias | No | Yes | No | No | Yes | Yes |
-| TC / ABS Levels | No | No | No | Yes | No | Yes |
-| ABS light | Yes | No | No | Yes | No | Yes |
+| | iRacing | Le Mans Ultimate | F1&nbsp;25 / F1&nbsp;24 | ACC | Assetto Corsa | Assetto Corsa EVO | Assetto Corsa Rally |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Position, laps, fuel, flags, and the pit limiter | Yes | Yes | Yes | Yes | Yes | Yes | No |
+| Elapsed Time | Yes | Yes | Yes | No | No | No | No |
+| Class Position | Yes | Yes | No | No | No | No | No |
+| Delta to Best, the delta bar, and Water Temp | Yes | Yes | No | Yes | No | Yes | No |
+| Fuel Laps Left | No | No | Yes | Yes | No | Yes | No |
+| Brake Bias | No | Yes | No | No | Yes | Yes | No |
+| TC / ABS Levels | No | No | No | Yes | No | Yes | No |
+| ABS light | Yes | No | No | Yes | No | Yes | No |
 
 ERS Battery shows the battery charge in F1 25 and F1 24.
 
@@ -73,7 +74,7 @@ ERS Battery shows the battery charge in F1 25 and F1 24.
 2. In **All widgets**, turn on **Telemetry Core** and drag it where you want it. You don't need a game running.
 3. Choose **Lock for racing** in the bottom bar, so your clicks go to the game, and start your sim.
 
-iRacing, ACC, Assetto Corsa, and Assetto Corsa EVO need no setup. Le Mans Ultimate and F1 each need one setting turned on in the game, once: see the [Le Mans Ultimate](/lmu-overlay/#setup) and [F1 25](/f1-25-overlay/#setup) pages.
+iRacing, ACC, Assetto Corsa, Assetto Corsa EVO, and Assetto Corsa Rally need no setup. Le Mans Ultimate and F1 each need one setting turned on in the game, once: see the [Le Mans Ultimate](/lmu-overlay/#setup) and [F1 25](/f1-25-overlay/#setup) pages.
 
 ## Questions
 
