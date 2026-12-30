@@ -61,3 +61,115 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Notify IndexNow
+        continue-on-error: true
+        env:
+          INDEXNOW_HOST: racepulse.racing
+          INDEXNOW_KEY: 56f9165e42144d40b9bd52ddadad0e40
+          INDEXNOW_KEY_LOCATION: https://racepulse.racing/56f9165e42144d40b9bd52ddadad0e40.txt
+          SITEMAP_URL: https://racepulse.racing/sitemap.xml
+          INDEXNOW_ENDPOINT: https://api.indexnow.org/indexnow
+        run: |
+          python3 <<'PY'
+          import json
+          import os
+          import sys
+          import time
+          import urllib.error
+          import urllib.request
+          import xml.etree.ElementTree as ET
+
+          host = os.environ["INDEXNOW_HOST"]
+          key = os.environ["INDEXNOW_KEY"]
+          key_location = os.environ["INDEXNOW_KEY_LOCATION"]
+          sitemap_url = os.environ["SITEMAP_URL"]
+          endpoint = os.environ["INDEXNOW_ENDPOINT"]
+          sitemap_ns = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+
+          def fetch(url, timeout=20):
+              req = urllib.request.Request(url, headers={"User-Agent": "racepulse-indexnow/1.0"})
+              with urllib.request.urlopen(req, timeout=timeout) as resp:
+                  return resp.read()
+
+          def retry(label, fn, attempts=8, delay=10):
+              last_error = None
+              for attempt in range(1, attempts + 1):
+                  try:
+                      return fn()
+                  except Exception as exc:
+                      last_error = exc
+                      print(f"{label} attempt {attempt}/{attempts} failed: {exc}")
+                      if attempt < attempts:
+                          time.sleep(delay)
+              raise RuntimeError(f"{label} failed after {attempts} attempts: {last_error}")
+
+          def wait_for_key():
+              body = fetch(key_location).decode("utf-8", "replace").strip()
+              if body != key:
+                  raise RuntimeError(f"key file content mismatch: {body!r}")
+              print(f"IndexNow key is live at {key_location}")
+              return body
+
+          def load_sitemap_urls():
+              xml_bytes = fetch(sitemap_url)
+              root = ET.fromstring(xml_bytes)
+              urls = []
+              seen = set()
+              for loc in list(root.iter(f"{sitemap_ns}loc")) + list(root.iter("loc")):
+                  url = (loc.text or "").strip()
+                  if not url or url in seen:
+                      continue
+                  if not url.startswith(f"https://{host}/") and url != f"https://{host}":
+                      print(f"Skipping off-host sitemap URL: {url}")
+                      continue
+                  seen.add(url)
+                  urls.append(url)
+              if not urls:
+                  raise RuntimeError("sitemap contained no <loc> URLs")
+              print(f"Parsed {len(urls)} URLs from {sitemap_url}")
+              return urls
+
+          def submit(urls):
+              payload = {
+                  "host": host,
+                  "key": key,
+                  "keyLocation": key_location,
+                  "urlList": urls,
+              }
+              data = json.dumps(payload).encode("utf-8")
+              req = urllib.request.Request(
+                  endpoint,
+                  data=data,
+                  method="POST",
+                  headers={
+                      "Content-Type": "application/json; charset=utf-8",
+                      "User-Agent": "racepulse-indexnow/1.0",
+                  },
+              )
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as resp:
+                      status = resp.getcode()
+                      body = resp.read().decode("utf-8", "replace")
+              except urllib.error.HTTPError as exc:
+                  status = exc.code
+                  body = exc.read().decode("utf-8", "replace")
+                  if status not in (200, 202):
+                      raise RuntimeError(f"IndexNow HTTP {status}: {body}") from exc
+              if status not in (200, 202):
+                  raise RuntimeError(f"IndexNow HTTP {status}: {body}")
+              print(f"IndexNow accepted {len(urls)} URLs with HTTP {status}")
+              if body:
+                  print(body)
+
+          try:
+              # GitHub Pages can take a short time to publish the new key and sitemap.
+              time.sleep(15)
+              retry("IndexNow key check", wait_for_key)
+              urls = retry("Sitemap fetch", load_sitemap_urls)
+              retry("IndexNow submit", lambda: submit(urls), attempts=4, delay=8)
+          except Exception as exc:
+              print(f"IndexNow notification failed: {exc}", file=sys.stderr)
+              sys.exit(1)
+          PY
+
