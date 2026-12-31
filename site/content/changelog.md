@@ -5,6 +5,24 @@ description: "Track RacePulse release history, feature additions, fixes, and tel
 ogImage: "assets/application-preview.jpg"
 ---
 
+## v0.6.1 <span class="changelog-date">2026-12-30</span>
+
+RacePulse 0.6.1 uses less memory and less of your processor. Your widgets look the same and still update up to 60 times a second.
+
+### Improved
+
+- **Memory stays level while you race.** With widgets open, RacePulse could climb by hundreds of megabytes during one race.
+- **Relative** needs about half the processor time. A change still shows right away; it just isn't redrawn when nothing in it changed.
+- **RacePulse's own window is lighter to leave open while you drive.** The live dot in the title bar, the "Waiting for telemetry" spinner, and the Sessions page while it records a lap look the same and need far less processor time. On a high refresh rate monitor the difference is largest.
+- **Widget previews in RacePulse's window hold still while another window is in front,** such as your game, and carry on when you click back into RacePulse.
+
+### Good to know
+
+- Only the previews hold still. Widgets over your game, dashboards, and VR widgets always keep moving.
+- There's nothing to set up. Your widgets, layouts, settings, and saved laps stay as they are.
+
+Something not right? Please [open an issue on GitHub](https://github.com/gAlexander77/racepulse-release/issues) with the game, the track, and what you saw.
+
 ## v0.6.0 <span class="changelog-date">2026-12-25</span>
 
 RacePulse 0.6.0 adds Assetto Corsa Rally, puts your lap on one screen in Sessions, and makes the side menu calmer.
